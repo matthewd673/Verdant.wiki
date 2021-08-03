@@ -1,0 +1,112 @@
+# class `Pathfinder`
+Namespace: *IsoEngine*
+
+```csharp
+public class Pathfinder
+```
+
+## Constructors
+### public `Pathfinder`
+```csharp
+public Pathfinder(int cellW, int cellH, int maxSeekDistance)
+```
+
+Parameter|Description
+---|---
+int  **`cellW`**
+int  **`cellH`**
+int  **`maxSeekDistance`**
+
+## Methods
+### List<Vec2> `UpdatePath`
+```csharp
+public List<Vec2> UpdatePath(Entity walker, Entity target, Collider walkerCollider, Collider targetCollider)
+```
+
+
+Generate a new path on the current path map with the specified walker and target Entities.
+
+
+**Returns:** A list of Vec2 points on the path (points are at the center of each PathCell, closest point to walker at index 0).
+
+Parameter|Description
+---|---
+Entity  **`walker`** | The walker Entity.
+Entity  **`target`** | The target Entity.
+Collider  **`walkerCollider`** | The specific Collider on the walker Entity to check against.
+Collider  **`targetCollider`** | The specific Collider on the target Entity to check against.
+
+### List<PathCell> `FindPath`
+```csharp
+List<PathCell> FindPath(Collider walkerCollider, Collider targetCollider)
+```
+
+
+Find a path between the origin and the target goal.
+
+
+**Returns:** A list of all PathCells in the path (closest point to target at index 0).
+
+Parameter|Description
+---|---
+Collider  **`walkerCollider`**
+Collider  **`targetCollider`**
+
+### int `CalculateH`
+```csharp
+int CalculateH(PathCell cell, PathCell goal)
+```
+
+
+Calcualte the h score of a cell.
+
+
+**Returns:** The h value.
+
+Parameter|Description
+---|---
+PathCell  **`cell`** | The cell to calculate for.
+PathCell  **`goal`** | The goal cell.
+
+### List<PathCell> `GetAdjacentCells`
+```csharp
+List<PathCell> GetAdjacentCells(PathCell focus, List<PathCell> open)
+```
+
+
+Get all walkable cells adjacent to a specified cell.
+
+
+**Returns:** A list of valid adjacent cells.
+
+Parameter|Description
+---|---
+PathCell  **`focus`** | The cell to search around.
+List<PathCell>  **`open`** | The list of currently-open cells.
+
+### void `BuildPathMap`
+```csharp
+public void BuildPathMap<T>(EntityManager entityManager) where T : Entity
+```
+
+
+Build the pathfinder's map of obstacles. Automatically built on construction.
+
+
+Type Parameter|Description
+---|---
+**`T`** | The type of Entity to treat as an obstacle.
+
+Parameter|Description
+---|---
+EntityManager  **`entityManager`** | The EntityManager to search for obstacles within.
+
+### void `Visualize`
+```csharp
+public void Visualize(Microsoft.Xna.Framework.Graphics.SpriteBatch spriteBatch)
+```
+
+Parameter|Description
+---|---
+Microsoft.Xna.Framework.Graphics.SpriteBatch  **`spriteBatch`**
+

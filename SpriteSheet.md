@@ -1,0 +1,135 @@
+# class `SpriteSheet`
+Namespace: *IsoEngine*
+
+```csharp
+public class SpriteSheet
+```
+
+## Constructors
+### public `SpriteSheet`
+```csharp
+public SpriteSheet(Texture2D sheetTexture, int spriteW, GraphicsDevice graphicsDevice)
+```
+
+
+Initialize a new SpriteSheet.
+
+
+Parameter|Description
+---|---
+Texture2D  **`sheetTexture`** | The Texture2D sheet of sprites. Sprites should be in one row, ordered left to right.
+int  **`spriteW`** | The width of each sprite.
+GraphicsDevice  **`graphicsDevice`** | The GraphicsDevice to use when cropping.
+
+### public `SpriteSheet`
+```csharp
+public SpriteSheet(Texture2D sheetTexture, int spriteW, int spriteH, GraphicsDevice graphicsDevice)
+```
+
+
+Initialize a new 2D SpriteSheet.
+
+
+Parameter|Description
+---|---
+Texture2D  **`sheetTexture`** | The Texture2D sheet of sprites. Sprites should be in a 2D grid of uniform rows and columns.
+int  **`spriteW`** | The width of each sprite.
+int  **`spriteH`** | The height of each sprite.
+GraphicsDevice  **`graphicsDevice`** | The GraphicsDevice to use when cropping.
+
+### public `SpriteSheet`
+```csharp
+public SpriteSheet(Texture2D[,] sprites)
+```
+
+
+Initialize a new SpriteSheet from an existing array of Texture2Ds.
+
+
+Parameter|Description
+---|---
+Texture2D[,]  **`sprites`** | The array of Texture2Ds to use.
+
+## Methods
+### Texture2D[,] `BuildTexture2DArray`
+```csharp
+public static Texture2D[,] BuildTexture2DArray(Texture2D sheetTexture, int spriteW, int spriteH, GraphicsDevice graphicsDevice)
+```
+
+
+Crop a single Texture2D sheet into a 2D array of sprites.
+
+
+**Returns:** A 2D array of all Texture2D sprites in the sheet.
+
+Parameter|Description
+---|---
+Texture2D  **`sheetTexture`** | The Texture2D sheet of sprites.
+int  **`spriteW`** | The width of each sprite in the sheet.
+int  **`spriteH`** | The height of each sprite in the sheet.
+GraphicsDevice  **`graphicsDevice`** | The GraphicsDevice to use when cropping.
+
+### Texture2D `Get`
+```csharp
+public Texture2D Get(int x)
+```
+
+
+Get the sprite at the x position in the first row.
+
+
+**Returns:** The Texture2D sprite located at the given coordinates.
+
+Parameter|Description
+---|---
+int  **`x`** | The x position of the sprite.
+
+### Texture2D `Get`
+```csharp
+public Texture2D Get(int x, int y)
+```
+
+
+Get the sprite at the x and y coordinates on the sheet.
+
+
+**Returns:** The Texture2D sprite located at the given coordinates.
+
+Parameter|Description
+---|---
+int  **`x`** | The x position of the sprite.
+int  **`y`** | The y position of the sprite.
+
+### int `GetSheetWidth`
+```csharp
+public int GetSheetWidth()
+```
+
+
+Get width of the sheet (the number of columns of sprites).
+
+
+**Returns:** The width of the sheet.
+
+### int `GetSheetHeight`
+```csharp
+public int GetSheetHeight()
+```
+
+
+Get the height of the sheet (the number of rows of sprites).
+
+
+**Returns:** The height of the sheet.
+
+### Texture2D[,] `GetFullSheet`
+```csharp
+public Texture2D[,] GetFullSheet()
+```
+
+
+Get a 2D array containing all sprites in the sheet.
+
+
+**Returns:** A 2D array of Texture2D sprites.
+
