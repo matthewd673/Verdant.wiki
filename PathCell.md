@@ -1,10 +1,12 @@
-# class `PathCell`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `PathCell`
 ```csharp
 public class PathCell
 ```
 
+**Navigate**
+- [Constructors](#constructors)
 ## Constructors
 ### public `PathCell`
 ```csharp
@@ -13,7 +15,7 @@ public PathCell(int x, int y)
 
 Parameter|Description
 ---|---
-int  **`x`**
-int  **`y`**
+int **`x`**
+int **`y`**
 
 ## Methods

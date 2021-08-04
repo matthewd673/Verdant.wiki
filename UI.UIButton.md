@@ -1,9 +1,13 @@
-# class `UIButton`
-Namespace: *IsoEngine.UI*
+**Namespace:** IsoEngine.UI
 
+# class `UIButton`
 ```csharp
 public class UIButton : UISprite
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `UIButton`
@@ -13,8 +17,8 @@ public UIButton(Texture2D sprite, Vec2 pos) : base(sprite, pos)
 
 Parameter|Description
 ---|---
-Texture2D  **`sprite`**
-Vec2  **`pos`**
+Texture2D **`sprite`**
+Vec2 **`pos`**
 
 ### public `UIButton`
 ```csharp
@@ -23,10 +27,10 @@ public UIButton(Texture2D sprite, Vec2 pos, int w, int h) : base(sprite, pos, w,
 
 Parameter|Description
 ---|---
-Texture2D  **`sprite`**
-Vec2  **`pos`**
-int  **`w`**
-int  **`h`**
+Texture2D **`sprite`**
+Vec2 **`pos`**
+int **`w`**
+int **`h`**
 
 ### public `UIButton`
 ```csharp
@@ -35,8 +39,8 @@ public UIButton(SpriteSheet sheet, Vec2 pos) : base(sheet, pos)
 
 Parameter|Description
 ---|---
-SpriteSheet  **`sheet`**
-Vec2  **`pos`**
+SpriteSheet **`sheet`**
+Vec2 **`pos`**
 
 ### public `UIButton`
 ```csharp
@@ -45,10 +49,10 @@ public UIButton(SpriteSheet sheet, Vec2 pos, int w, int h) : base(sheet, pos, w,
 
 Parameter|Description
 ---|---
-SpriteSheet  **`sheet`**
-Vec2  **`pos`**
-int  **`w`**
-int  **`h`**
+SpriteSheet **`sheet`**
+Vec2 **`pos`**
+int **`w`**
+int **`h`**
 
 ## Methods
 ### void `Update`
@@ -78,7 +82,7 @@ public void SetHoverAction(Action<UIButton> hoverAction)
 
 Parameter|Description
 ---|---
-Action<UIButton>  **`hoverAction`**
+Action<UIButton> **`hoverAction`**
 
 ### void `SetHoverExitAction`
 ```csharp
@@ -87,7 +91,7 @@ public void SetHoverExitAction(Action<UIButton> hoverExitAction)
 
 Parameter|Description
 ---|---
-Action<UIButton>  **`hoverExitAction`**
+Action<UIButton> **`hoverExitAction`**
 
 ### void `SetClickAction`
 ```csharp
@@ -96,5 +100,5 @@ public void SetClickAction(Action<UIButton> clickAction)
 
 Parameter|Description
 ---|---
-Action<UIButton>  **`clickAction`**
+Action<UIButton> **`clickAction`**
 

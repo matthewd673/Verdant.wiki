@@ -1,9 +1,13 @@
-# class `Scene`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `Scene`
 ```csharp
 public class Scene
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `Scene`
@@ -19,7 +23,7 @@ public void SetManager(SceneManager manager)
 
 Parameter|Description
 ---|---
-SceneManager  **`manager`**
+SceneManager **`manager`**
 
 ### SceneManager `GetManager`
 ```csharp

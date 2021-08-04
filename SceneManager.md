@@ -1,9 +1,13 @@
-# class `SceneManager`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `SceneManager`
 ```csharp
 public class SceneManager
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `SceneManager`
@@ -18,7 +22,7 @@ public SceneManager(Scene initialScene)
 
 Parameter|Description
 ---|---
-Scene  **`initialScene`**
+Scene **`initialScene`**
 
 ### public `SceneManager`
 ```csharp
@@ -27,7 +31,7 @@ public SceneManager(List<Scene> scenes)
 
 Parameter|Description
 ---|---
-List<Scene>  **`scenes`**
+List<Scene> **`scenes`**
 
 ### public `SceneManager`
 ```csharp
@@ -36,8 +40,8 @@ public SceneManager(List<Scene> scenes, Scene activeScene)
 
 Parameter|Description
 ---|---
-List<Scene>  **`scenes`**
-Scene  **`activeScene`**
+List<Scene> **`scenes`**
+Scene **`activeScene`**
 
 ## Methods
 ### void `AddScene`
@@ -47,7 +51,7 @@ public void AddScene(Scene s)
 
 Parameter|Description
 ---|---
-Scene  **`s`**
+Scene **`s`**
 
 ### Scene `GetActiveScene`
 ```csharp
@@ -61,5 +65,5 @@ public void SetActiveScene(Scene activeScene)
 
 Parameter|Description
 ---|---
-Scene  **`activeScene`**
+Scene **`activeScene`**
 

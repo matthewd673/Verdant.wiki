@@ -1,9 +1,14 @@
-# class `Animation`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `Animation`
 ```csharp
 public class Animation
 ```
+
+**Navigate**
+- [Structs](#structs)
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Structs
 ### struct `FrameSet`
@@ -22,9 +27,9 @@ Define a new FrameSet.
 
 Parameter|Description
 ---|---
-int  **`startFrame`** | The index (x-coordinate) of the first frame of animation.
-int  **`endFrame`** | The index (x-coordinate) of the last frame of animation.
-int  **`row`** = `0` | If using a SpriteSheet with multiple rows, the row to pull frames from (y-coordinate).
+int **`startFrame`** | The index (x-coordinate) of the first frame of animation.
+int **`endFrame`** | The index (x-coordinate) of the last frame of animation.
+int **`row`** = `0` | If using a SpriteSheet with multiple rows, the row to pull frames from (y-coordinate).
 
 ## Constructors
 ### public `Animation`
@@ -38,9 +43,9 @@ Initialize a new Animation.
 
 Parameter|Description
 ---|---
-SpriteSheet  **`sheet`** | The SpriteSheet of frames.
-int  **`frameDelay`** | The number of ticks between each frame.
-bool  **`looping`** = `true` | Determines if the Animation loops.
+SpriteSheet **`sheet`** | The SpriteSheet of frames.
+int **`frameDelay`** | The number of ticks between each frame.
+bool **`looping`** = `true` | Determines if the Animation loops.
 
 ### public `Animation`
 ```csharp
@@ -53,10 +58,10 @@ Initialize a new Animation.
 
 Parameter|Description
 ---|---
-SpriteSheet  **`sheet`** | The SpriteSheet of frames.
-FrameSet  **`frameSet`** | The subset of frames in the SpriteSheet to animate through.
-int  **`frameDelay`** | The number of ticks between each frame.
-bool  **`looping`** = `true` | Determines if the Animation loops.
+SpriteSheet **`sheet`** | The SpriteSheet of frames.
+FrameSet **`frameSet`** | The subset of frames in the SpriteSheet to animate through.
+int **`frameDelay`** | The number of ticks between each frame.
+bool **`looping`** = `true` | Determines if the Animation loops.
 
 ### public `Animation`
 ```csharp
@@ -69,11 +74,11 @@ Initialize a new Animation directly from a Texture2D sheet.
 
 Parameter|Description
 ---|---
-Texture2D  **`sheetTexture`** | The sheet texture to crop frames from. Frames must be in a single row.
-int  **`spriteW`** | The width of each sprite in the sheet.
-GraphicsDevice  **`graphicsDevice`** | The GraphicsDevice to use when cropping the sheet.
-int  **`frameDelay`** | The number of ticks between each frame.
-bool  **`looping`** = `true` | Determines if the Animation loops.
+Texture2D **`sheetTexture`** | The sheet texture to crop frames from. Frames must be in a single row.
+int **`spriteW`** | The width of each sprite in the sheet.
+GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping the sheet.
+int **`frameDelay`** | The number of ticks between each frame.
+bool **`looping`** = `true` | Determines if the Animation loops.
 
 ### public `Animation`
 ```csharp
@@ -86,12 +91,12 @@ Initialize a new Animation directly from a Texture2D sheet.
 
 Parameter|Description
 ---|---
-Texture2D  **`sheetTexture`** | The sheet texture to crop frames from. Frames must be in a single row.
-int  **`spriteW`** | The width of each sprite in the sheet.
-GraphicsDevice  **`graphicsDevice`** | The GraphicsDevice to use when cropping the sheet.
-FrameSet  **`frameSet`** | The subset of frames in the sheet to animate through.
-int  **`frameDelay`** | The number of ticks between each frame.
-bool  **`looping`** = `true` | Determines if the Animation loops.
+Texture2D **`sheetTexture`** | The sheet texture to crop frames from. Frames must be in a single row.
+int **`spriteW`** | The width of each sprite in the sheet.
+GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping the sheet.
+FrameSet **`frameSet`** | The subset of frames in the sheet to animate through.
+int **`frameDelay`** | The number of ticks between each frame.
+bool **`looping`** = `true` | Determines if the Animation loops.
 
 ## Methods
 ### Texture2D `Animate`
@@ -169,7 +174,7 @@ Manually set the index of the current frame of Animation, relative to the FrameS
 
 Parameter|Description
 ---|---
-int  **`index`** | The new frame index.
+int **`index`** | The new frame index.
 
 ### Texture2D `Get`
 ```csharp
@@ -184,7 +189,7 @@ Get the sprite at the specified index, relative to the FrameSet's start frame.
 
 Parameter|Description
 ---|---
-int  **`index`** | The frame index to pull from.
+int **`index`** | The frame index to pull from.
 
 ### Animation `Copy`
 ```csharp

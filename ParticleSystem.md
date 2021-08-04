@@ -1,9 +1,13 @@
-# class `ParticleSystem`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `ParticleSystem`
 ```csharp
 public class ParticleSystem : Entity
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `ParticleSystem`
@@ -13,9 +17,9 @@ public ParticleSystem(Vec2 pos, int particleSpreadRadius, bool autoRemove = true
 
 Parameter|Description
 ---|---
-Vec2  **`pos`**
-int  **`particleSpreadRadius`**
-bool  **`autoRemove`** = `true`
+Vec2 **`pos`**
+int **`particleSpreadRadius`**
+bool **`autoRemove`** = `true`
 
 ## Methods
 ### Vec2 `GetNewParticlePos`
@@ -30,7 +34,7 @@ public void AddParticle(Particle particle)
 
 Parameter|Description
 ---|---
-Particle  **`particle`**
+Particle **`particle`**
 
 ### void `Update`
 ```csharp
@@ -44,5 +48,5 @@ public override void Draw(SpriteBatch spriteBatch)
 
 Parameter|Description
 ---|---
-SpriteBatch  **`spriteBatch`**
+SpriteBatch **`spriteBatch`**
 

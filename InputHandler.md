@@ -1,9 +1,12 @@
-# class `InputHandler`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `InputHandler`
 ```csharp
 public static class InputHandler
 ```
+
+**Navigate**
+- [Methods](#methods)
 
 ### void `Update`
 ```csharp

@@ -1,9 +1,13 @@
-# class `UIManager`
-Namespace: *IsoEngine.UI*
+**Namespace:** IsoEngine.UI
 
+# class `UIManager`
 ```csharp
 public class UIManager
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `UIManager`
@@ -19,7 +23,7 @@ public void AddElement(UIElement e)
 
 Parameter|Description
 ---|---
-UIElement  **`e`**
+UIElement **`e`**
 
 ### void `AddElementRange`
 ```csharp
@@ -28,7 +32,7 @@ public void AddElementRange(List<UIElement> l)
 
 Parameter|Description
 ---|---
-List<UIElement>  **`l`**
+List<UIElement> **`l`**
 
 ### void `RemoveElement`
 ```csharp
@@ -37,7 +41,7 @@ public void RemoveElement(UIElement e)
 
 Parameter|Description
 ---|---
-UIElement  **`e`**
+UIElement **`e`**
 
 ### List<UIElement> `GetElements`
 ```csharp

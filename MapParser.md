@@ -1,9 +1,13 @@
-# class `MapParser`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `MapParser`
 ```csharp
 public class MapParser
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `MapParser`
@@ -18,8 +22,8 @@ public MapParser(int tileWidth, int tileHeight)
 
 Parameter|Description
 ---|---
-int  **`tileWidth`**
-int  **`tileHeight`**
+int **`tileWidth`**
+int **`tileHeight`**
 
 ## Methods
 ### char[,] `Parse`
@@ -35,7 +39,7 @@ Given the contents of a MapTools map file, returns a 2D array of characters to b
 
 Parameter|Description
 ---|---
-string  **`data`** | The data of the map file.
+string **`data`** | The data of the map file.
 
 ### void `DefineBuildAction`
 ```csharp
@@ -44,8 +48,8 @@ public void DefineBuildAction(char tileChar, Action<int, int> buildAction)
 
 Parameter|Description
 ---|---
-char  **`tileChar`**
-Action<int, int>  **`buildAction`**
+char **`tileChar`**
+Action<int, int> **`buildAction`**
 
 ### void `RemoveBuildAction`
 ```csharp
@@ -54,7 +58,7 @@ public void RemoveBuildAction(char tileChar)
 
 Parameter|Description
 ---|---
-char  **`tileChar`**
+char **`tileChar`**
 
 ### void `ClearBuildActions`
 ```csharp
@@ -68,5 +72,5 @@ public void BuildMap(char[,] mapData)
 
 Parameter|Description
 ---|---
-char[,]  **`mapData`**
+char[,] **`mapData`**
 

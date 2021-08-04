@@ -1,9 +1,13 @@
-# class `SpriteSheet`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `SpriteSheet`
 ```csharp
 public class SpriteSheet
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `SpriteSheet`
@@ -17,9 +21,9 @@ Initialize a new SpriteSheet.
 
 Parameter|Description
 ---|---
-Texture2D  **`sheetTexture`** | The Texture2D sheet of sprites. Sprites should be in one row, ordered left to right.
-int  **`spriteW`** | The width of each sprite.
-GraphicsDevice  **`graphicsDevice`** | The GraphicsDevice to use when cropping.
+Texture2D **`sheetTexture`** | The Texture2D sheet of sprites. Sprites should be in one row, ordered left to right.
+int **`spriteW`** | The width of each sprite.
+GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping.
 
 ### public `SpriteSheet`
 ```csharp
@@ -32,10 +36,10 @@ Initialize a new 2D SpriteSheet.
 
 Parameter|Description
 ---|---
-Texture2D  **`sheetTexture`** | The Texture2D sheet of sprites. Sprites should be in a 2D grid of uniform rows and columns.
-int  **`spriteW`** | The width of each sprite.
-int  **`spriteH`** | The height of each sprite.
-GraphicsDevice  **`graphicsDevice`** | The GraphicsDevice to use when cropping.
+Texture2D **`sheetTexture`** | The Texture2D sheet of sprites. Sprites should be in a 2D grid of uniform rows and columns.
+int **`spriteW`** | The width of each sprite.
+int **`spriteH`** | The height of each sprite.
+GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping.
 
 ### public `SpriteSheet`
 ```csharp
@@ -48,7 +52,7 @@ Initialize a new SpriteSheet from an existing array of Texture2Ds.
 
 Parameter|Description
 ---|---
-Texture2D[,]  **`sprites`** | The array of Texture2Ds to use.
+Texture2D[,] **`sprites`** | The array of Texture2Ds to use.
 
 ## Methods
 ### Texture2D[,] `BuildTexture2DArray`
@@ -64,10 +68,10 @@ Crop a single Texture2D sheet into a 2D array of sprites.
 
 Parameter|Description
 ---|---
-Texture2D  **`sheetTexture`** | The Texture2D sheet of sprites.
-int  **`spriteW`** | The width of each sprite in the sheet.
-int  **`spriteH`** | The height of each sprite in the sheet.
-GraphicsDevice  **`graphicsDevice`** | The GraphicsDevice to use when cropping.
+Texture2D **`sheetTexture`** | The Texture2D sheet of sprites.
+int **`spriteW`** | The width of each sprite in the sheet.
+int **`spriteH`** | The height of each sprite in the sheet.
+GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping.
 
 ### Texture2D `Get`
 ```csharp
@@ -82,7 +86,7 @@ Get the sprite at the x position in the first row.
 
 Parameter|Description
 ---|---
-int  **`x`** | The x position of the sprite.
+int **`x`** | The x position of the sprite.
 
 ### Texture2D `Get`
 ```csharp
@@ -97,8 +101,8 @@ Get the sprite at the x and y coordinates on the sheet.
 
 Parameter|Description
 ---|---
-int  **`x`** | The x position of the sprite.
-int  **`y`** | The y position of the sprite.
+int **`x`** | The x position of the sprite.
+int **`y`** | The y position of the sprite.
 
 ### int `GetSheetWidth`
 ```csharp

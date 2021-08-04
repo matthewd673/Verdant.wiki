@@ -1,9 +1,14 @@
-# class `AnimationStateMachine`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `AnimationStateMachine`
 ```csharp
 public class AnimationStateMachine
 ```
+
+**Navigate**
+- [Structs](#structs)
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Structs
 ### struct `AnimationState`
@@ -18,12 +23,12 @@ public AnimationState(Animation animation, int interruptFrame = -1, Action<strin
 
 Parameter|Description
 ---|---
-Animation  **`animation`**
-int  **`interruptFrame`** = `-1`
-Action<string, Animation>  **`startAction`** = `null`
-Action<string, Animation>  **`endAction`** = `null`
-bool  **`indefinite`** = `false`
-string  **`nextId`** = `""`
+Animation **`animation`**
+int **`interruptFrame`** = `-1`
+Action<string, Animation> **`startAction`** = `null`
+Action<string, Animation> **`endAction`** = `null`
+bool **`indefinite`** = `false`
+string **`nextId`** = `""`
 
 ## Constructors
 ### public `AnimationStateMachine`
@@ -48,13 +53,13 @@ Add a new Animation to the state machine, and define custom properties for it.
 
 Parameter|Description
 ---|---
-string  **`id`** | The ID of the Animation to be used when playing and queuing.
-Animation  **`animation`** | The Animation to add.
-            int  **`interruptFrame`** = `-1` | The earliest frame index that the Animation can be interrupted at.
-Action<string, Animation>  **`startAction`** = `null` | The Action that is invoked when the Animation is played.
-Action<string, Animation>  **`endAction`** = `null` | The Action that is invoked when the Animation ends.
-bool  **`indefinite`** = `false` | Determines if the Animation plays indefinitely (the state machine does not return to the default animation upon completion). If the Animation does not loop, the final frame will be rendered.
-string  **`nextId`** = `""` | The ID of an Animation to play upon completion.
+string **`id`** | The ID of the Animation to be used when playing and queuing.
+Animation **`animation`** | The Animation to add.
+int **`interruptFrame`** = `-1` | The earliest frame index that the Animation can be interrupted at.
+Action<string, Animation> **`startAction`** = `null` | The Action that is invoked when the Animation is played.
+Action<string, Animation> **`endAction`** = `null` | The Action that is invoked when the Animation ends.
+bool **`indefinite`** = `false` | Determines if the Animation plays indefinitely (the state machine does not return to the default animation upon completion). If the Animation does not loop, the final frame will be rendered.
+string **`nextId`** = `""` | The ID of an Animation to play upon completion.
 
 ### void `SetDefaultAnimation`
 ```csharp
@@ -67,7 +72,7 @@ Mark an Animation within the state machine as the default, which will be played 
 
 Parameter|Description
 ---|---
-string  **`id`** | The ID of the Animation to mark default.
+string **`id`** | The ID of the Animation to mark default.
 
 ### void `Play`
 ```csharp
@@ -80,8 +85,8 @@ Play the Animation with the given ID.
 
 Parameter|Description
 ---|---
-string  **`id`** | The ID of the Animation to play.
-bool  **`queueIfUninterruptable`** = `true` | If the current Animation cannot be interrupted, queue the given Animation to be played after.
+string **`id`** | The ID of the Animation to play.
+bool **`queueIfUninterruptable`** = `true` | If the current Animation cannot be interrupted, queue the given Animation to be played after.
 
 ### void `Queue`
 ```csharp
@@ -94,7 +99,7 @@ Queue the Animation with the given ID.
 
 Parameter|Description
 ---|---
-string  **`id`** | The ID of the Animation to queue.
+string **`id`** | The ID of the Animation to queue.
 
 ### void `ClearQueue`
 ```csharp

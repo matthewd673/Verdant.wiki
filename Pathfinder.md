@@ -1,9 +1,13 @@
-# class `Pathfinder`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `Pathfinder`
 ```csharp
 public class Pathfinder
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `Pathfinder`
@@ -13,9 +17,9 @@ public Pathfinder(int cellW, int cellH, int maxSeekDistance)
 
 Parameter|Description
 ---|---
-int  **`cellW`**
-int  **`cellH`**
-int  **`maxSeekDistance`**
+int **`cellW`**
+int **`cellH`**
+int **`maxSeekDistance`**
 
 ## Methods
 ### List<Vec2> `UpdatePath`
@@ -31,10 +35,10 @@ Generate a new path on the current path map with the specified walker and target
 
 Parameter|Description
 ---|---
-Entity  **`walker`** | The walker Entity.
-Entity  **`target`** | The target Entity.
-Collider  **`walkerCollider`** | The specific Collider on the walker Entity to check against.
-Collider  **`targetCollider`** | The specific Collider on the target Entity to check against.
+Entity **`walker`** | The walker Entity.
+Entity **`target`** | The target Entity.
+Collider **`walkerCollider`** | The specific Collider on the walker Entity to check against.
+Collider **`targetCollider`** | The specific Collider on the target Entity to check against.
 
 ### List<PathCell> `FindPath`
 ```csharp
@@ -49,8 +53,8 @@ Find a path between the origin and the target goal.
 
 Parameter|Description
 ---|---
-Collider  **`walkerCollider`**
-Collider  **`targetCollider`**
+Collider **`walkerCollider`**
+Collider **`targetCollider`**
 
 ### int `CalculateH`
 ```csharp
@@ -65,8 +69,8 @@ Calcualte the h score of a cell.
 
 Parameter|Description
 ---|---
-PathCell  **`cell`** | The cell to calculate for.
-PathCell  **`goal`** | The goal cell.
+PathCell **`cell`** | The cell to calculate for.
+PathCell **`goal`** | The goal cell.
 
 ### List<PathCell> `GetAdjacentCells`
 ```csharp
@@ -81,8 +85,8 @@ Get all walkable cells adjacent to a specified cell.
 
 Parameter|Description
 ---|---
-PathCell  **`focus`** | The cell to search around.
-List<PathCell>  **`open`** | The list of currently-open cells.
+PathCell **`focus`** | The cell to search around.
+List<PathCell> **`open`** | The list of currently-open cells.
 
 ### void `BuildPathMap`
 ```csharp
@@ -99,7 +103,7 @@ Type Parameter|Description
 
 Parameter|Description
 ---|---
-EntityManager  **`entityManager`** | The EntityManager to search for obstacles within.
+EntityManager **`entityManager`** | The EntityManager to search for obstacles within.
 
 ### void `Visualize`
 ```csharp
@@ -108,5 +112,5 @@ public void Visualize(Microsoft.Xna.Framework.Graphics.SpriteBatch spriteBatch)
 
 Parameter|Description
 ---|---
-Microsoft.Xna.Framework.Graphics.SpriteBatch  **`spriteBatch`**
+Microsoft.Xna.Framework.Graphics.SpriteBatch **`spriteBatch`**
 

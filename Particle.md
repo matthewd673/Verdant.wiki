@@ -1,9 +1,13 @@
-# class `Particle`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `Particle`
 ```csharp
 public class Particle : Entity
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `Particle`
@@ -13,11 +17,11 @@ public Particle(Texture2D sprite, Vec2 pos, int w, int h, int lifetime) : base(s
 
 Parameter|Description
 ---|---
-Texture2D  **`sprite`**
-Vec2  **`pos`**
-int  **`w`**
-int  **`h`**
-int  **`lifetime`**
+Texture2D **`sprite`**
+Vec2 **`pos`**
+int **`w`**
+int **`h`**
+int **`lifetime`**
 
 ## Methods
 ### void `Update`

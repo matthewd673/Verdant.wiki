@@ -1,9 +1,12 @@
-# class `EntityManager`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `EntityManager`
 ```csharp
 public class EntityManager
 ```
+
+**Navigate**
+- [Methods](#methods)
 
 ### void `AddEntity`
 ```csharp
@@ -16,7 +19,7 @@ Add an Entity to the manager, and mark this instance as its manager.
 
 Parameter|Description
 ---|---
-Entity  **`e`** | The Entity to add.
+Entity **`e`** | The Entity to add.
 
 ### void `AddEntityRange`
 ```csharp
@@ -29,7 +32,7 @@ Add a list of Entities to the manager, and mark this instance as the manager of 
 
 Parameter|Description
 ---|---
-List<Entity>  **`l`** | The list of Entities to add.
+List<Entity> **`l`** | The list of Entities to add.
 
 ### void `RemoveEntity`
 ```csharp
@@ -42,7 +45,7 @@ Remove an Entity from the list, and mark its manager as null.
 
 Parameter|Description
 ---|---
-Entity  **`e`** | The Entity to remove.
+Entity **`e`** | The Entity to remove.
 
 ### void `ForceApplyQueues`
 ```csharp
@@ -77,11 +80,11 @@ Get a list of all Entities currently colliding with the specified Entity.
 
 Parameter|Description
 ---|---
-Entity  **`e`** | The Entity used to check collisions. By default, all of the Entity's colliders will be checked.
-Collider  **`specificCollider`** = `null` | Specify a single collider to check against. Useful if the Entity has more than one Collider attached to it.
-bool  **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
-bool  **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
-Type  **`onlyType`** = `null` | Exclude all Entities from list that aren't of a specified type.
+Entity **`e`** | The Entity used to check collisions. By default, all of the Entity's colliders will be checked.
+Collider **`specificCollider`** = `null` | Specify a single collider to check against. Useful if the Entity has more than one Collider attached to it.
+bool **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
+bool **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
+Type **`onlyType`** = `null` | Exclude all Entities from list that aren't of a specified type.
 
 ### List<Entity> `CheckRectCollisions`
 ```csharp
@@ -96,14 +99,14 @@ Get a list of all Entities intersecting with a given rectangle.
 
 Parameter|Description
 ---|---
-float  **`x`** | The x coordinate of the rectangle.
-float  **`y`** | The y coordinate of the rectangle.
-int  **`w`** | The width of the rectangle.
-int  **`h`** | The height of the rectangle.
-bool  **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
-bool  **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
-Type  **`onlyType`** = `null` | Exclude all Entities from list that aren't of a specified type.
-Entity  **`ignoreEntity`** = `null` | Exclude a specified Entity from the list.
+float **`x`** | The x coordinate of the rectangle.
+float **`y`** | The y coordinate of the rectangle.
+int **`w`** | The width of the rectangle.
+int **`h`** | The height of the rectangle.
+bool **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
+bool **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
+Type **`onlyType`** = `null` | Exclude all Entities from list that aren't of a specified type.
+Entity **`ignoreEntity`** = `null` | Exclude a specified Entity from the list.
 
 ### List<T> `GetAllEntitiesOfType`
 ```csharp

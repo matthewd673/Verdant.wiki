@@ -1,9 +1,13 @@
-# class `Cooldown`
-Namespace: *IsoEngine*
+**Namespace:** IsoEngine
 
+# class `Cooldown`
 ```csharp
 public class Cooldown
 ```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
 
 ## Constructors
 ### public `Cooldown`
@@ -13,7 +17,7 @@ public Cooldown(int duration)
 
 Parameter|Description
 ---|---
-int  **`duration`**
+int **`duration`**
 
 ## Methods
 ### void `Tick`
