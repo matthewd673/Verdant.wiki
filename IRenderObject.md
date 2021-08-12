@@ -1,6 +1,6 @@
 **Namespace:** IsoEngine
 
-# class `IRenderObject`
+# interface `IRenderObject`
 ```csharp
 public interface IRenderObject
 ```
