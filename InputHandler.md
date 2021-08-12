@@ -13,23 +13,89 @@ public static class InputHandler
 public static void Update()
 ```
 
+
+Update the current state of the InputHandler.
+
+
 ### KeyboardState `GetKeyboardState`
 ```csharp
 public static KeyboardState GetKeyboardState()
 ```
+
+
+Get the current KeyboardState.
+
+
+**Returns:** A KeyboardState.
 
 ### MouseState `GetMouseState`
 ```csharp
 public static MouseState GetMouseState()
 ```
 
+
+Get the current MouseState.
+
+
+**Returns:** A MouseState.
+
 ### bool `IsMouseFirstPressed`
 ```csharp
-public static bool IsMouseFirstPressed()
+public static bool IsMouseFirstPressed(MouseButton mouseButton = MouseButton.LEFT)
 ```
+
+
+Determine if a mouse button is pressed and was released on the previous frame.
+
+
+**Returns:** Returns true if the mouse button is pressed and was released on the previous frame. Returns false otherwise.
+
+Parameter|Description
+---|---
+MouseButton **`mouseButton`** = `MouseButton.LEFT` | The mouse button to check. Defaults to LEFT.
 
 ### bool `IsMouseFirstReleased`
 ```csharp
-public static bool IsMouseFirstReleased()
+public static bool IsMouseFirstReleased(MouseButton mouseButton = MouseButton.LEFT)
 ```
+
+
+Determine if a mouse button is released and was pressed on the previous frame.
+
+
+**Returns:** Returns true if the mouse button is released and was pressed on the last frame. Returns false otherwise.
+
+Parameter|Description
+---|---
+MouseButton **`mouseButton`** = `MouseButton.LEFT` | The mouse button to check. Defaults to LEFT.
+
+### bool `IsKeyFirstPressed`
+```csharp
+public static bool IsKeyFirstPressed(Keys key)
+```
+
+
+Determine if a given key is pressed and was released on the previous frame.
+
+
+**Returns:** Returns true if the key is pressed and was released on the previous frame. Returns false otherwise.
+
+Parameter|Description
+---|---
+Keys **`key`** | The key to check.
+
+### bool `IsKeyFirstReleased`
+```csharp
+public static bool IsKeyFirstReleased(Keys key)
+```
+
+
+Determine if a given key is released and was pressed on the previous frame.
+
+
+**Returns:** Returns true if the key is released and was pressed on the previous frame. Returns false otherwise.
+
+Parameter|Description
+---|---
+Keys **`key`** | The key to check.
 
