@@ -12,16 +12,20 @@ public class Particle : Entity
 ## Constructors
 ### public `Particle`
 ```csharp
-public Particle(Texture2D sprite, Vec2 pos, int w, int h, int lifetime) : base(sprite, pos, w, h)
+public Particle(IRenderObject sprite, Vec2 pos, int w, int h, int lifetime) : base(sprite, pos, w, h)
 ```
+
+
+Initialize a new Particle.
+
 
 Parameter|Description
 ---|---
-Texture2D **`sprite`**
-Vec2 **`pos`**
-int **`w`**
-int **`h`**
-int **`lifetime`**
+IRenderObject **`sprite`** | The Particle's sprite.
+Vec2 **`pos`** | The position of the Particle.
+int **`w`** | The width of the Particle.
+int **`h`** | The height of the Particle.
+int **`lifetime`** | The number of frames the Particle should live before being marked as dead.
 
 ## Methods
 ### void `Update`

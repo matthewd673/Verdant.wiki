@@ -8,6 +8,7 @@ public class EntityManager
 **Navigate**
 - [Methods](#methods)
 
+## Methods
 ### void `AddEntity`
 ```csharp
 public void AddEntity(Entity e)

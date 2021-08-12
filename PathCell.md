@@ -18,4 +18,3 @@ Parameter|Description
 int **`x`**
 int **`y`**
 
-## Methods

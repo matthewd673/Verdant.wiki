@@ -8,6 +8,7 @@ public static class Math
 **Navigate**
 - [Methods](#methods)
 
+## Methods
 ### float `AngleBetweenPoints`
 ```csharp
 public static float AngleBetweenPoints(Vec2 a, Vec2 target)

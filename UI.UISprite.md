@@ -34,7 +34,7 @@ int **`h`**
 
 ### public `UISprite`
 ```csharp
-public UISprite(SpriteSheet sheet, Vec2 pos) : base(pos, sheet.Get(0).Width, sheet.Get(0).Height)
+public UISprite(SpriteSheet sheet, Vec2 pos) : base(pos, sheet.Get().Width, sheet.Get().Height)
 ```
 
 Parameter|Description

@@ -8,6 +8,7 @@ public static class InputHandler
 **Navigate**
 - [Methods](#methods)
 
+## Methods
 ### void `Update`
 ```csharp
 public static void Update()

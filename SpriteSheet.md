@@ -2,7 +2,7 @@
 
 # class `SpriteSheet`
 ```csharp
-public class SpriteSheet
+public class SpriteSheet : IRenderObject
 ```
 
 **Navigate**
@@ -73,13 +73,13 @@ int **`spriteW`** | The width of each sprite in the sheet.
 int **`spriteH`** | The height of each sprite in the sheet.
 GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping.
 
-### Texture2D `Get`
+### Texture2D `GetIndex`
 ```csharp
-public Texture2D Get(int x)
+public Texture2D GetIndex(int x, int y = 0)
 ```
 
 
-Get the sprite at the x position in the first row.
+Get the sprite at the x position (and optionally y position) on the sheet.
 
 
 **Returns:** The Texture2D sprite located at the given coordinates.
@@ -87,22 +87,18 @@ Get the sprite at the x position in the first row.
 Parameter|Description
 ---|---
 int **`x`** | The x position of the sprite.
+int **`y`** = `0` | The y position of the sprite. Defaults to 0 (first row).
 
 ### Texture2D `Get`
 ```csharp
-public Texture2D Get(int x, int y)
+public Texture2D Get()
 ```
 
 
-Get the sprite at the x and y coordinates on the sheet.
+Get the first sprite on the sheet. SpriteSheet is intended to be used with GetIndex.
 
 
-**Returns:** The Texture2D sprite located at the given coordinates.
-
-Parameter|Description
----|---
-int **`x`** | The x position of the sprite.
-int **`y`** | The y position of the sprite.
+**Returns:** The Texture2D sprite located at (0, 0) on the sheet.
 
 ### int `GetSheetWidth`
 ```csharp

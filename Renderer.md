@@ -8,6 +8,7 @@ public static class Renderer
 **Navigate**
 - [Methods](#methods)
 
+## Methods
 ### void `Render`
 ```csharp
 public static void Render(GraphicsDevice graphicsDevice, SpriteBatch spriteBatch, EntityManager entityManager, UIManager uiManager, bool visualizeColliders = false)

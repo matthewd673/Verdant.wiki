@@ -2,7 +2,7 @@
 
 # class `Animation`
 ```csharp
-public class Animation
+public class Animation : IRenderObject
 ```
 
 **Navigate**
@@ -105,7 +105,7 @@ public Texture2D Animate()
 ```
 
 
-Perform the next step of the Animation and return the current frame.
+Perform the next step of the Animation and return the current frame. Identical to the Get method implemented from IRenderObject.
 
 
 **Returns:** The current Texture2D frame in the Animation sequence.
@@ -178,7 +178,29 @@ int **`index`** | The new frame index.
 
 ### Texture2D `Get`
 ```csharp
-public Texture2D Get(int index)
+public Texture2D Get()
+```
+
+
+Perform the next step of the Animation and return the current frame.
+
+
+**Returns:** The current Texture2D frame in the Animation sequence.
+
+### Texture2D `GetWithoutAnimating`
+```csharp
+public Texture2D GetWithoutAnimating()
+```
+
+
+Return the current frame of the Animation without progressing the Animation.
+
+
+**Returns:** The current Texture2D frame in the Animation sequence.
+
+### Texture2D `GetIndex`
+```csharp
+public Texture2D GetIndex(int index, int j = -1)
 ```
 
 
@@ -190,6 +212,7 @@ Get the sprite at the specified index, relative to the FrameSet's start frame.
 Parameter|Description
 ---|---
 int **`index`** | The frame index to pull from.
+int **`j`** = `-1` | The row on the Animation sheet to pull from. By default, the appropriate row as defined by the FrameSet will be used.
 
 ### Animation `Copy`
 ```csharp
