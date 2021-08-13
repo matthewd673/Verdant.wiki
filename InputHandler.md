@@ -29,6 +29,17 @@ Get the current KeyboardState.
 
 **Returns:** A KeyboardState.
 
+### KeyboardState `GetPreviousKeyboardState`
+```csharp
+public static KeyboardState GetPreviousKeyboardState()
+```
+
+
+Get the KeyboardState from the previous frame.
+
+
+**Returns:** A KeyboardState.
+
 ### MouseState `GetMouseState`
 ```csharp
 public static MouseState GetMouseState()
@@ -36,6 +47,17 @@ public static MouseState GetMouseState()
 
 
 Get the current MouseState.
+
+
+**Returns:** A MouseState.
+
+### MouseState `GetPreviousMouseState`
+```csharp
+public static MouseState GetPreviousMouseState()
+```
+
+
+Get the MouseState from the previous frame.
 
 
 **Returns:** A MouseState.
@@ -99,4 +121,15 @@ Determine if a given key is released and was pressed on the previous frame.
 Parameter|Description
 ---|---
 Keys **`key`** | The key to check.
+
+### Vec2Int `GetMouseDelta`
+```csharp
+public static Vec2Int GetMouseDelta()
+```
+
+
+Get the distance the mouse has travelled since the previous frame.
+
+
+**Returns:** A Vec2Int representing the distance the mouse has travelled.
 

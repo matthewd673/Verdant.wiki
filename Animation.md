@@ -187,17 +187,6 @@ Perform the next step of the Animation and return the current frame.
 
 **Returns:** The current Texture2D frame in the Animation sequence.
 
-### Texture2D `GetWithoutAnimating`
-```csharp
-public Texture2D GetWithoutAnimating()
-```
-
-
-Return the current frame of the Animation without progressing the Animation.
-
-
-**Returns:** The current Texture2D frame in the Animation sequence.
-
 ### Texture2D `GetIndex`
 ```csharp
 public Texture2D GetIndex(int index, int j = -1)

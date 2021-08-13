@@ -9,6 +9,16 @@ public static class Renderer
 - [Methods](#methods)
 
 ## Methods
+### Texture2D `GetPixel`
+```csharp
+public static Texture2D GetPixel()
+```
+
+### Sprite `GetPixelSprite`
+```csharp
+public static Sprite GetPixelSprite()
+```
+
 ### void `Render`
 ```csharp
 public static void Render(GraphicsDevice graphicsDevice, SpriteBatch spriteBatch, EntityManager entityManager, UIManager uiManager, bool visualizeColliders = false)
@@ -53,6 +63,15 @@ public static Rectangle GetRenderBounds(Entity e)
 Parameter|Description
 ---|---
 Entity **`e`**
+
+### Rectangle `GetRenderBounds`
+```csharp
+public static Rectangle GetRenderBounds(TransformAnimation.TransformState transformState)
+```
+
+Parameter|Description
+---|---
+TransformAnimation.TransformState **`transformState`**
 
 ### Vec2Int `GetRenderPos`
 ```csharp

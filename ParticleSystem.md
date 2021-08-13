@@ -12,7 +12,7 @@ public class ParticleSystem : Entity
 ## Constructors
 ### public `ParticleSystem`
 ```csharp
-public ParticleSystem(Vec2 pos, int particleSpreadRadius, bool autoRemove = true) : base(Renderer.pixel, pos, 0, 0)
+public ParticleSystem(Vec2 pos, int particleSpreadRadius, bool autoRemove = true) : base(Renderer.GetPixelSprite(), pos, 0, 0)
 ```
 
 Parameter|Description
