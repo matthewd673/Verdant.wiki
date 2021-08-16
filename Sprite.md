@@ -2,7 +2,7 @@
 
 # class `Sprite`
 ```csharp
-public class Sprite : IRenderObject
+public class Sprite : RenderObject
 ```
 
 
@@ -26,12 +26,12 @@ Texture2D **`sprite`**
 ## Methods
 ### Texture2D `Get`
 ```csharp
-public Texture2D Get()
+public override Texture2D Get()
 ```
 
 ### Texture2D `GetIndex`
 ```csharp
-public Texture2D GetIndex(int i, int j = 0)
+public override Texture2D GetIndex(int i, int j = 0)
 ```
 
 Parameter|Description

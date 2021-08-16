@@ -12,7 +12,7 @@ public class Entity
 ## Constructors
 ### public `Entity`
 ```csharp
-public Entity(IRenderObject sprite, Vec2 pos, int w, int h)
+public Entity(RenderObject sprite, Vec2 pos, int w, int h)
 ```
 
 
@@ -21,7 +21,7 @@ Initialize a new Entity.
 
 Parameter|Description
 ---|---
-IRenderObject **`sprite`** | The Entity's sprite.
+RenderObject **`sprite`** | The Entity's sprite.
 Vec2 **`pos`** | The position of the Entity.
 int **`w`** | The width of the Entity.
 int **`h`** | The height of the Entity.

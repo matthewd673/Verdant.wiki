@@ -12,22 +12,22 @@ public class UIButton : UISprite
 ## Constructors
 ### public `UIButton`
 ```csharp
-public UIButton(Texture2D sprite, Vec2 pos) : base(sprite, pos)
+public UIButton(Sprite sprite, Vec2 pos) : base(sprite, pos)
 ```
 
 Parameter|Description
 ---|---
-Texture2D **`sprite`**
+Sprite **`sprite`**
 Vec2 **`pos`**
 
 ### public `UIButton`
 ```csharp
-public UIButton(Texture2D sprite, Vec2 pos, int w, int h) : base(sprite, pos, w, h)
+public UIButton(Sprite sprite, Vec2 pos, int w, int h) : base(sprite, pos, w, h)
 ```
 
 Parameter|Description
 ---|---
-Texture2D **`sprite`**
+Sprite **`sprite`**
 Vec2 **`pos`**
 int **`w`**
 int **`h`**
@@ -62,43 +62,16 @@ public override void Update()
 
 ### void `OnHover`
 ```csharp
-void OnHover()
+public virtual void OnHover()
 ```
 
 ### void `OnHoverExit`
 ```csharp
-void OnHoverExit()
+public virtual void OnHoverExit()
 ```
 
 ### void `OnClick`
 ```csharp
-void OnClick()
+public virtual void OnClick()
 ```
-
-### void `SetHoverAction`
-```csharp
-public void SetHoverAction(Action<UIButton> hoverAction)
-```
-
-Parameter|Description
----|---
-Action<UIButton> **`hoverAction`**
-
-### void `SetHoverExitAction`
-```csharp
-public void SetHoverExitAction(Action<UIButton> hoverExitAction)
-```
-
-Parameter|Description
----|---
-Action<UIButton> **`hoverExitAction`**
-
-### void `SetClickAction`
-```csharp
-public void SetClickAction(Action<UIButton> clickAction)
-```
-
-Parameter|Description
----|---
-Action<UIButton> **`clickAction`**
 

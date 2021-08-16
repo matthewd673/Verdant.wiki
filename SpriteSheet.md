@@ -2,7 +2,7 @@
 
 # class `SpriteSheet`
 ```csharp
-public class SpriteSheet : IRenderObject
+public class SpriteSheet : RenderObject
 ```
 
 **Navigate**
@@ -75,7 +75,7 @@ GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping.
 
 ### Texture2D `GetIndex`
 ```csharp
-public Texture2D GetIndex(int x, int y = 0)
+public override Texture2D GetIndex(int x, int y = 0)
 ```
 
 
@@ -91,7 +91,7 @@ int **`y`** = `0` | The y position of the sprite. Defaults to 0 (first row).
 
 ### Texture2D `Get`
 ```csharp
-public Texture2D Get()
+public override Texture2D Get()
 ```
 
 

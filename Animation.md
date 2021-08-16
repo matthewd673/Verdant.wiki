@@ -2,7 +2,7 @@
 
 # class `Animation`
 ```csharp
-public class Animation : IRenderObject
+public class Animation : RenderObject
 ```
 
 **Navigate**
@@ -178,7 +178,7 @@ int **`index`** | The new frame index.
 
 ### Texture2D `Get`
 ```csharp
-public Texture2D Get()
+public override Texture2D Get()
 ```
 
 
@@ -189,7 +189,7 @@ Perform the next step of the Animation and return the current frame.
 
 ### Texture2D `GetIndex`
 ```csharp
-public Texture2D GetIndex(int index, int j = -1)
+public override Texture2D GetIndex(int index, int j = -1)
 ```
 
 

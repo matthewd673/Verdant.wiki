@@ -12,22 +12,22 @@ public class UISprite : UIElement
 ## Constructors
 ### public `UISprite`
 ```csharp
-public UISprite(Texture2D sprite, Vec2 pos) : base(pos, sprite.Width, sprite.Height)
+public UISprite(Sprite sprite, Vec2 pos) : base(pos, sprite.Width, sprite.Height)
 ```
 
 Parameter|Description
 ---|---
-Texture2D **`sprite`**
+Sprite **`sprite`**
 Vec2 **`pos`**
 
 ### public `UISprite`
 ```csharp
-public UISprite(Texture2D sprite, Vec2 pos, int w, int h) : base(pos, w, h)
+public UISprite(Sprite sprite, Vec2 pos, int w, int h) : base(pos, w, h)
 ```
 
 Parameter|Description
 ---|---
-Texture2D **`sprite`**
+Sprite **`sprite`**
 Vec2 **`pos`**
 int **`w`**
 int **`h`**

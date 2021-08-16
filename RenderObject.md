@@ -1,8 +1,8 @@
 **Namespace:** IsoEngine
 
-# interface `IRenderObject`
+# class `RenderObject`
 ```csharp
-public interface IRenderObject
+public abstract class RenderObject
 ```
 
 **Navigate**
@@ -11,12 +11,12 @@ public interface IRenderObject
 ## Methods
 ### Texture2D `Get`
 ```csharp
-Texture2D Get()
+public abstract Texture2D Get()
 ```
 
 ### Texture2D `GetIndex`
 ```csharp
-Texture2D GetIndex(int i, int j = 0)
+public abstract Texture2D GetIndex(int i, int j = 0)
 ```
 
 Parameter|Description
