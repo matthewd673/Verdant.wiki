@@ -27,67 +27,6 @@ int **`w`** | The width of the Entity.
 int **`h`** | The height of the Entity.
 
 ## Methods
-### void `SetFriction`
-```csharp
-public void SetFriction(float friction)
-```
-
-
-Set the Entity's current friction.
-
-
-Parameter|Description
----|---
-float **`friction`** | The friction value, typically between 0 and 1.
-
-### void `SetVelocity`
-```csharp
-public void SetVelocity(Vec2 velocity)
-```
-
-
-Set the Entity's current velocity.
-
-
-Parameter|Description
----|---
-Vec2 **`velocity`** | The velocity value, represented as a Vec2.
-
-### Vec2 `GetVelocity`
-```csharp
-public Vec2 GetVelocity()
-```
-
-
-Get the Entity's current velocity.
-
-
-**Returns:** The current velocity, represented as a Vec2.
-
-### void `SetAcceleration`
-```csharp
-public void SetAcceleration(Vec2 acceleration)
-```
-
-
-Set the Entity's current acceleration.
-
-
-Parameter|Description
----|---
-Vec2 **`acceleration`** | The acceleration value, represented as a Vec2.
-
-### Vec2 `GetAcceleration`
-```csharp
-public Vec2 GetAcceleration()
-```
-
-
-Get the Entity's current acceleration.
-
-
-**Returns:** The current acceleration, represented as a Vec2.
-
 ### void `SetManager`
 ```csharp
 public void SetManager(EntityManager manager)
@@ -100,6 +39,17 @@ Manually set the Entity's parent EntityManager. This is performed automatically 
 Parameter|Description
 ---|---
 EntityManager **`manager`** | The EntityManager to mark as parent.
+
+### EntityManager `GetManager`
+```csharp
+public EntityManager GetManager()
+```
+
+
+Get the Entity's parent EntityManager.
+
+
+**Returns:** The parent EntityManager.
 
 ### void `MarkForRemoval`
 ```csharp
