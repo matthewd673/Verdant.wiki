@@ -15,11 +15,15 @@ public class ParticleSystem : Entity
 public ParticleSystem(Vec2 pos, int particleSpreadRadius, bool autoRemove = true) : base(Renderer.GetPixelSprite(), pos, 0, 0)
 ```
 
+
+Initialize a new ParticleSystem.
+
+
 Parameter|Description
 ---|---
-Vec2 **`pos`**
-int **`particleSpreadRadius`**
-bool **`autoRemove`** = `true`
+Vec2 **`pos`** | The position of the system.
+int **`particleSpreadRadius`** | The radius that GetNewParticlePos will spawn within.
+bool **`autoRemove`** = `true` | Determine if dead particles should be removed automatically.
 
 ## Methods
 ### Vec2 `GetNewParticlePos`
@@ -27,26 +31,44 @@ bool **`autoRemove`** = `true`
 public Vec2 GetNewParticlePos()
 ```
 
+
+Get a new, random spawn point within the spawn radius. The spawn position is NOT relative to the ParticleSystem's position.
+
+
+**Returns:** A Vec2 representing a new possible spawn position.
+
 ### void `AddParticle`
 ```csharp
 public void AddParticle(Particle particle)
 ```
 
+
+Add a Particle to the system.
+
+
 Parameter|Description
 ---|---
-Particle **`particle`**
+Particle **`particle`** | The Particle to add.
 
 ### void `Update`
 ```csharp
 public override void Update()
 ```
 
+
+Update the ParticleSystem, and all child Particles.
+
+
 ### void `Draw`
 ```csharp
 public override void Draw(SpriteBatch spriteBatch)
 ```
 
+
+Draw all Particles in the system.
+
+
 Parameter|Description
 ---|---
-SpriteBatch **`spriteBatch`**
+SpriteBatch **`spriteBatch`** | The SpriteBatch to use when drawing.
 

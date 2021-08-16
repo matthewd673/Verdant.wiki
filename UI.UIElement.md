@@ -22,15 +22,6 @@ int **`w`**
 int **`h`**
 
 ## Methods
-### void `SetManager`
-```csharp
-public void SetManager(UIManager manager)
-```
-
-Parameter|Description
----|---
-UIManager **`manager`**
-
 ### void `Update`
 ```csharp
 public virtual void Update()

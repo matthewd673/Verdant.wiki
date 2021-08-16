@@ -114,9 +114,13 @@ EntityManager **`entityManager`** | The EntityManager to search for obstacles wi
 public void Visualize(Microsoft.Xna.Framework.Graphics.SpriteBatch spriteBatch)
 ```
 
+
+For debugging. Draw a grid visualizing all PathCells (white = walkable).
+
+
 Parameter|Description
 ---|---
-Microsoft.Xna.Framework.Graphics.SpriteBatch **`spriteBatch`**
+Microsoft.Xna.Framework.Graphics.SpriteBatch **`spriteBatch`** | The SpriteBatch to use when drawing.
 
 ---
 
