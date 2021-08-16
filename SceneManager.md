@@ -74,27 +74,12 @@ Parameter|Description
 Scene **`s`** | The Scene to be added.
 bool **`automaticallyMakeActive`** = `true` | Determines if the Scene will be made active if there is not another Scene currently active.
 
-### Scene `GetActiveScene`
+### void `Update`
 ```csharp
-public Scene GetActiveScene()
+public void Update()
 ```
 
 
-Get the current active Scene.
+Update the active Scene.
 
-
-**Returns:** The current active Scene.
-
-### void `SetActiveScene`
-```csharp
-public void SetActiveScene(Scene activeScene)
-```
-
-
-Set the currently active Scene. It does not need to be managed by this SceneManager, but it should be.
-
-
-Parameter|Description
----|---
-Scene **`activeScene`** | The scene to make active.
 

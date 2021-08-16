@@ -18,50 +18,6 @@ public static void Update()
 Update the current state of the InputHandler.
 
 
-### KeyboardState `GetKeyboardState`
-```csharp
-public static KeyboardState GetKeyboardState()
-```
-
-
-Get the current KeyboardState.
-
-
-**Returns:** A KeyboardState.
-
-### KeyboardState `GetPreviousKeyboardState`
-```csharp
-public static KeyboardState GetPreviousKeyboardState()
-```
-
-
-Get the KeyboardState from the previous frame.
-
-
-**Returns:** A KeyboardState.
-
-### MouseState `GetMouseState`
-```csharp
-public static MouseState GetMouseState()
-```
-
-
-Get the current MouseState.
-
-
-**Returns:** A MouseState.
-
-### MouseState `GetPreviousMouseState`
-```csharp
-public static MouseState GetPreviousMouseState()
-```
-
-
-Get the MouseState from the previous frame.
-
-
-**Returns:** A MouseState.
-
 ### bool `IsMouseFirstPressed`
 ```csharp
 public static bool IsMouseFirstPressed(MouseButton mouseButton = MouseButton.LEFT)

@@ -33,8 +33,18 @@ int **`lifetime`** | The number of frames the Particle should live before being 
 public override void Update()
 ```
 
+
+Update the Particle.
+
+
 ### bool `IsDead`
 ```csharp
 public bool IsDead()
 ```
+
+
+Check if the Particle is dead.
+
+
+**Returns:** Returns true if the Particle is dead, false otherwise.
 

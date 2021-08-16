@@ -15,11 +15,15 @@ public class Pathfinder
 public Pathfinder(int cellW, int cellH, int maxSeekDistance)
 ```
 
+
+Initialize a new Pathfinder.
+
+
 Parameter|Description
 ---|---
-int **`cellW`**
-int **`cellH`**
-int **`maxSeekDistance`**
+int **`cellW`** | The width of each cell.
+int **`cellH`** | The height of each cell.
+int **`maxSeekDistance`** | The maximum distance between a walker and target before the walker stops trying to pathfind. Checked in UpdatePath.
 
 ## Methods
 ### List<Vec2> `UpdatePath`
@@ -113,4 +117,32 @@ public void Visualize(Microsoft.Xna.Framework.Graphics.SpriteBatch spriteBatch)
 Parameter|Description
 ---|---
 Microsoft.Xna.Framework.Graphics.SpriteBatch **`spriteBatch`**
+
+---
+
+# class `PathCell`
+```csharp
+class PathCell
+```
+
+
+PathCell represents a single cell used by the A* algorithm as implemented in Pathfinder.
+
+
+**Navigate**
+- [Constructors](#constructors)
+## Constructors
+### public `PathCell`
+```csharp
+public PathCell(int x, int y)
+```
+
+
+Initialize a new PathCell.
+
+
+Parameter|Description
+---|---
+int **`x`** | The x coordinate.
+int **`y`** | The y coordinate.
 

@@ -20,30 +20,6 @@ Create a new Scene. It will not be initialized immediately.
 
 
 ## Methods
-### void `SetManager`
-```csharp
-public void SetManager(SceneManager manager)
-```
-
-
-Manually set the scene's manager.
-
-
-Parameter|Description
----|---
-SceneManager **`manager`** | The new parent SceneManager.
-
-### SceneManager `GetManager`
-```csharp
-public SceneManager GetManager()
-```
-
-
-Get the Scene's current manager;
-
-
-**Returns:** The current parent SceneManager.
-
 ### void `Initialize`
 ```csharp
 public virtual void Initialize()

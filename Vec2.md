@@ -15,19 +15,33 @@ public class Vec2
 public Vec2()
 ```
 
+
+Initialize a Vec2 equal to (0f, 0f).
+
+
 ### public `Vec2`
 ```csharp
 public Vec2(float x, float y)
 ```
 
+
+Initialize a new Vec2.
+
+
 Parameter|Description
 ---|---
-float **`x`**
-float **`y`**
+float **`x`** | The x component.
+float **`y`** | The y component.
 
 ## Methods
 ### Vec2 `Copy`
 ```csharp
 public Vec2 Copy()
 ```
+
+
+Create a new Vec2 with the same x and y as this Vec2.
+
+
+**Returns:** A new Vec2, equal to this Vec2.
 
