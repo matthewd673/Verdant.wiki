@@ -14,71 +14,67 @@ public static class Renderer
 public static Texture2D GetPixel()
 ```
 
+
+Get a Texture2D containing a single white pixel.
+
+
+**Returns:** A Texture2D pixel.
+
 ### Sprite `GetPixelSprite`
 ```csharp
 public static Sprite GetPixelSprite()
 ```
 
+
+Get a Sprite containing a single white pixel.
+
+
+**Returns:** A Sprite pixel.
+
+### void `Initialize`
+```csharp
+public static void Initialize(GraphicsDevice graphicsDevice, int screenWidth, int screenHeight, int scale)
+```
+
+
+Initialize the Renderer. Create a Camera, establish a consistent render scale, etc.
+
+
+Parameter|Description
+---|---
+GraphicsDevice **`graphicsDevice`** | A GraphicsDevice, used to build the automatic pixel texture.
+int **`screenWidth`** | The width of the screen.
+int **`screenHeight`** | The height of the screen.
+int **`scale`** | The render scale.
+
 ### void `Render`
 ```csharp
-public static void Render(GraphicsDevice graphicsDevice, SpriteBatch spriteBatch, EntityManager entityManager, UIManager uiManager, bool visualizeColliders = false)
+public static void Render(SpriteBatch spriteBatch, EntityManager entityManager, UIManager uiManager, bool visualizeColliders = false)
 ```
+
+
+Render the current frame containing the elements in the provided managers.
+
 
 Parameter|Description
 ---|---
-GraphicsDevice **`graphicsDevice`**
-SpriteBatch **`spriteBatch`**
-EntityManager **`entityManager`**
-UIManager **`uiManager`**
-bool **`visualizeColliders`** = `false`
+SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
+EntityManager **`entityManager`** | The EntityManager to draw from.
+UIManager **`uiManager`** | The UIManager to draw from.
+bool **`visualizeColliders`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible or not.
 
-### Rectangle `GetRenderBounds`
+### void `Render`
 ```csharp
-public static Rectangle GetRenderBounds(float x, float y, int w, int h)
+public static void Render(SpriteBatch spriteBatch, Scene scene, bool visualizeColliders = false)
 ```
+
+
+Render the current frame containing the elements in the provided scene.
+
 
 Parameter|Description
 ---|---
-float **`x`**
-float **`y`**
-int **`w`**
-int **`h`**
-
-### Rectangle `GetRenderBounds`
-```csharp
-public static Rectangle GetRenderBounds(Vec2 pos, int w, int h)
-```
-
-Parameter|Description
----|---
-Vec2 **`pos`**
-int **`w`**
-int **`h`**
-
-### Rectangle `GetRenderBounds`
-```csharp
-public static Rectangle GetRenderBounds(Entity e)
-```
-
-Parameter|Description
----|---
-Entity **`e`**
-
-### Rectangle `GetRenderBounds`
-```csharp
-public static Rectangle GetRenderBounds(TransformAnimation.TransformState transformState)
-```
-
-Parameter|Description
----|---
-TransformAnimation.TransformState **`transformState`**
-
-### Vec2Int `GetRenderPos`
-```csharp
-public static Vec2Int GetRenderPos(Entity e)
-```
-
-Parameter|Description
----|---
-Entity **`e`**
+SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
+Scene **`scene`** | The Scene to draw from.
+bool **`visualizeColliders`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible or not.
 
