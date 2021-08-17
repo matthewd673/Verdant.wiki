@@ -6,45 +6,8 @@ public class TransformAnimation
 ```
 
 **Navigate**
-- [Structs](#structs)
 - [Constructors](#constructors)
 - [Methods](#methods)
-
-## Structs
-### struct `TransformState`
-```csharp
-public struct TransformState
-```
-
-#### public `TransformState`
-```csharp
-public TransformState(float x, float y, float w, float h, float r)
-```
-
-
-Initialize a new TransformState.
-
-
-Parameter|Description
----|---
-float **`x`** | The x coordinate.
-float **`y`** | The y coordinate.
-float **`w`** | The width.
-float **`h`** | The height.
-float **`r`** | The rotation.
-
-#### public `TransformState`
-```csharp
-public TransformState(TransformState state)
-```
-
-
-Initialize a new TransformState from an existing TransformState.
-
-
-Parameter|Description
----|---
-TransformState **`state`** | The TransformState to copy from.
 
 ## Constructors
 ### public `TransformAnimation`

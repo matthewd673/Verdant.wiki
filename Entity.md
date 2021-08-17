@@ -27,30 +27,6 @@ int **`w`** | The width of the Entity.
 int **`h`** | The height of the Entity.
 
 ## Methods
-### void `SetManager`
-```csharp
-public void SetManager(EntityManager manager)
-```
-
-
-Manually set the Entity's parent EntityManager. This is performed automatically when adding an Entity to an EntityManager.
-
-
-Parameter|Description
----|---
-EntityManager **`manager`** | The EntityManager to mark as parent.
-
-### EntityManager `GetManager`
-```csharp
-public EntityManager GetManager()
-```
-
-
-Get the Entity's parent EntityManager.
-
-
-**Returns:** The parent EntityManager.
-
 ### void `MarkForRemoval`
 ```csharp
 public void MarkForRemoval()
@@ -155,6 +131,19 @@ float **`yDelta`** | The distance to move on the y axis.
 Collider **`moveCollider`** = `null` | The specific Collider to check against. Otherwise, the first Collider added will be used (whether it is a trigger or solid).
 int **`discreteSteps`** = `4` | The number of discrete steps to take when checking collisions. Increase for fast objects.
 bool **`moveThroughIfColliding`** = `false` | If the Entity is already colliding with another Entity when it begins to move, allow the Entity to pass through it.
+
+### void `ApplyTransformState`
+```csharp
+public void ApplyTransformState(TransformState state)
+```
+
+
+Set the Entity's bounds and rotation to be equal to those of a given TransformState.
+
+
+Parameter|Description
+---|---
+TransformState **`state`** | The TransformState to mirror.
 
 ### void `Draw`
 ```csharp

@@ -20,7 +20,7 @@ Update the current state of the InputHandler.
 
 ### bool `IsMouseFirstPressed`
 ```csharp
-public static bool IsMouseFirstPressed(MouseButton mouseButton = MouseButton.LEFT)
+public static bool IsMouseFirstPressed(MouseButton mouseButton = MouseButton.Left)
 ```
 
 
@@ -31,11 +31,11 @@ Determine if a mouse button is pressed and was released on the previous frame.
 
 Parameter|Description
 ---|---
-MouseButton **`mouseButton`** = `MouseButton.LEFT` | The mouse button to check. Defaults to LEFT.
+MouseButton **`mouseButton`** = `MouseButton.Left` | The mouse button to check. Defaults to LEFT.
 
 ### bool `IsMouseFirstReleased`
 ```csharp
-public static bool IsMouseFirstReleased(MouseButton mouseButton = MouseButton.LEFT)
+public static bool IsMouseFirstReleased(MouseButton mouseButton = MouseButton.Left)
 ```
 
 
@@ -46,7 +46,7 @@ Determine if a mouse button is released and was pressed on the previous frame.
 
 Parameter|Description
 ---|---
-MouseButton **`mouseButton`** = `MouseButton.LEFT` | The mouse button to check. Defaults to LEFT.
+MouseButton **`mouseButton`** = `MouseButton.Left` | The mouse button to check. Defaults to LEFT.
 
 ### bool `IsKeyFirstPressed`
 ```csharp

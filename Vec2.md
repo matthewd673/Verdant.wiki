@@ -16,7 +16,7 @@ public Vec2()
 ```
 
 
-Initialize a Vec2 equal to (0f, 0f).
+Initialize a new Vec2 with components (0, 0).
 
 
 ### public `Vec2`
@@ -44,4 +44,13 @@ Create a new Vec2 with the same x and y as this Vec2.
 
 
 **Returns:** A new Vec2, equal to this Vec2.
+
+### bool `Equals`
+```csharp
+public override bool Equals(object obj)
+```
+
+Parameter|Description
+---|---
+object **`obj`**
 

@@ -176,7 +176,7 @@ Entity **`e`** | The Entity.
 
 ### Rectangle `GetRenderBounds`
 ```csharp
-public Rectangle GetRenderBounds(TransformAnimation.TransformState transformState)
+public Rectangle GetRenderBounds(TransformState transformState)
 ```
 
 
@@ -187,7 +187,38 @@ Given a TransformState, calculate the Rectangle bounds to render at through the 
 
 Parameter|Description
 ---|---
-TransformAnimation.TransformState **`transformState`** | The TransformState.
+TransformState **`transformState`** | The TransformState.
+
+### Vec2Int `GetRenderPos`
+```csharp
+public Vec2Int GetRenderPos(float x, float y)
+```
+
+
+Calculate the screen position that the given coordinates should be rendered at. Unlike WorldToScreenPos(), this method accounts for Camera effects such as screen shake.
+
+
+**Returns:** A Vec2Int representing the screen render position.
+
+Parameter|Description
+---|---
+float **`x`** | The x coordinate.
+float **`y`** | The y coordinate.
+
+### Vec2Int `GetRenderPos`
+```csharp
+public Vec2Int GetRenderPos(Vec2 pos)
+```
+
+
+Calculate the screen position that the given Vec2 should be rendered at. Unlike WorldToScreenPos(), this method accounts for Camera effects such as screen shake.
+
+
+**Returns:** A Vec2Int representing the screen render position.
+
+Parameter|Description
+---|---
+Vec2 **`pos`** | The position.
 
 ### Vec2Int `GetRenderPos`
 ```csharp
