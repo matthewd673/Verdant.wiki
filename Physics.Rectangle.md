@@ -1,0 +1,39 @@
+**Namespace:** IsoEngine.Physics
+
+# class `Rectangle`
+```csharp
+public class Rectangle : Shape
+```
+
+**Navigate**
+- [Constructors](#constructors)
+- [Methods](#methods)
+
+## Constructors
+### public `Rectangle`
+```csharp
+public Rectangle(float x1, float y1, float x2, float y2, float width)
+```
+
+
+Initialize a new Rectangle shape.
+
+
+Parameter|Description
+---|---
+float **`x1`** | The X component of the Rectangle's start position (centered).
+float **`y1`** | The Y component of the Rectangle's start position.
+float **`x2`** | The X component of the Rectangle's end position (centered).
+float **`y2`** | The Y component of the Rectangle's end position.
+float **`width`** | The width of the Rectangle.
+
+## Methods
+### void `CalculateVertices`
+```csharp
+public void CalculateVertices()
+```
+
+
+Update the Rectangle's vertices according to the current position and rotation.
+
+

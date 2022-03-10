@@ -2,7 +2,7 @@
 
 # class `Vec2`
 ```csharp
-public class Vec2
+[ Serializable ] public class Vec2
 ```
 
 **Navigate**
@@ -53,4 +53,44 @@ public override bool Equals(object obj)
 Parameter|Description
 ---|---
 object **`obj`**
+
+### string `ToString`
+```csharp
+public override string ToString()
+```
+
+### float `Magnitude`
+```csharp
+public float Magnitude()
+```
+
+### Vec2 `Unit`
+```csharp
+public Vec2 Unit()
+```
+
+### Vec2 `Normal`
+```csharp
+public Vec2 Normal()
+```
+
+### float `Dot`
+```csharp
+public static float Dot(Vec2 a, Vec2 b)
+```
+
+Parameter|Description
+---|---
+Vec2 **`a`**
+Vec2 **`b`**
+
+### float `Cross`
+```csharp
+public static float Cross(Vec2 a, Vec2 b)
+```
+
+Parameter|Description
+---|---
+Vec2 **`a`**
+Vec2 **`b`**
 

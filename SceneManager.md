@@ -47,7 +47,7 @@ List<Scene> **`scenes`** | The list of Scenes to initialize with.
 
 ### public `SceneManager`
 ```csharp
-public SceneManager(List<Scene> scenes, Scene activeScene)
+public SceneManager(List<Scene> scenes, int activeId)
 ```
 
 
@@ -57,7 +57,7 @@ Initialize a new SceneManager with a group of Scenes, and specify one Scene to b
 Parameter|Description
 ---|---
 List<Scene> **`scenes`** | The list of Scenes to initialize with.
-Scene **`activeScene`** | The Scene to be made active. It does not need to be included in the Scene list, but it should be.
+int **`activeId`** | The ID of the Scene to be made active.
 
 ## Methods
 ### void `AddScene`
@@ -80,6 +80,6 @@ public void Update()
 ```
 
 
-Update the active Scene.
+Update the active Scene, if there is one.
 
 

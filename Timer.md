@@ -12,7 +12,7 @@ public class Timer
 ## Constructors
 ### public `Timer`
 ```csharp
-public Timer(int duration)
+public Timer(int duration, int startingTime = 0)
 ```
 
 
@@ -22,6 +22,7 @@ Initialize a new Timer.
 Parameter|Description
 ---|---
 int **`duration`** | The duration of the Timer (number of frames).
+int **`startingTime`** = `0`
 
 ## Methods
 ### void `Tick`

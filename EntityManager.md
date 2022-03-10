@@ -72,9 +72,9 @@ Parameter|Description
 ---|---
 Entity **`e`** | The Entity to remove.
 
-### void `ForceApplyQueues`
+### void `ApplyQueues`
 ```csharp
-public void ForceApplyQueues()
+public void ApplyQueues()
 ```
 
 
@@ -221,7 +221,7 @@ int **`h`** | The height of the rectangle.
 
 ### List<Entity> `GetAllColliding`
 ```csharp
-public List<Entity> GetAllColliding(Entity e, Collider specificCollider = null, bool onlyTriggers = false, bool onlySolids = false)
+public List<Entity> GetAllColliding(Entity e, bool onlyTriggers = false, bool onlySolids = false)
 ```
 
 
@@ -233,13 +233,12 @@ Get a list of all Entities currently colliding with the specified Entity.
 Parameter|Description
 ---|---
 Entity **`e`** | The Entity used to check collisions. By default, all of the Entity's colliders will be checked.
-Collider **`specificCollider`** = `null` | Specify a single collider to check against. Useful if the Entity has more than one Collider attached to it.
 bool **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
 bool **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
 
 ### List<TEntity> `GetAllCollidingOfType`
 ```csharp
-public List<TEntity> GetAllCollidingOfType<TEntity>(Entity e, Collider specificCollider = null, bool onlyTriggers = false, bool onlySolids = false) where TEntity : Entity
+public List<TEntity> GetAllCollidingOfType<TEntity>(Entity e, bool onlyTriggers = false, bool onlySolids = false) where TEntity : Entity
 ```
 
 
@@ -255,7 +254,6 @@ Type Parameter|Description
 Parameter|Description
 ---|---
 Entity **`e`** | The Entity used to check collisions. By default, all of the Entity's colliders will be checked.
-Collider **`specificCollider`** = `null` | Specify a single collider to check against. Useful if the Entity has more than one Collider attached to it.
 bool **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
 bool **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
 
@@ -307,7 +305,7 @@ List<TEntity> **`ignoreList`** = `null` | A list of all Entities to exclude from
 
 ### void `MoveEntityCell`
 ```csharp
-void MoveEntityCell(Entity e)
+protected void MoveEntityCell(Entity e)
 ```
 
 
@@ -318,9 +316,18 @@ Parameter|Description
 ---|---
 Entity **`e`** | The Entity to move.
 
+### void `PhysicsLoop`
+```csharp
+protected void PhysicsLoop(List<Entity> updateList)
+```
+
+Parameter|Description
+---|---
+List<Entity> **`updateList`**
+
 ### void `UpdateList`
 ```csharp
-void UpdateList(List<Entity> updateList)
+protected virtual void UpdateList(List<Entity> updateList)
 ```
 
 
@@ -329,11 +336,11 @@ Update all Entities in a given list. Called by the Update function (which provid
 
 Parameter|Description
 ---|---
-List<Entity> **`updateList`**
+List<Entity> **`updateList`** | The list of Entities to update.
 
 ### void `Update`
 ```csharp
-public void Update(UpdateMode updateMode = UpdateMode.NearCamera)
+public void Update(UpdateMode updateMode = UpdateMode.All)
 ```
 
 
@@ -342,7 +349,7 @@ Update the EntityManager.
 
 Parameter|Description
 ---|---
-UpdateMode **`updateMode`** = `UpdateMode.NearCamera` | The UpdateMode to use.
+UpdateMode **`updateMode`** = `UpdateMode.All` | The UpdateMode to use.
 
 ### Vec2Int `GetCellFromKey`
 ```csharp

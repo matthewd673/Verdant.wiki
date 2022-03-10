@@ -12,12 +12,16 @@ public class Scene
 ## Constructors
 ### public `Scene`
 ```csharp
-public Scene()
+public Scene(int id)
 ```
 
 
 Create a new Scene. It will not be initialized immediately.
 
+
+Parameter|Description
+---|---
+int **`id`** | The ID of the Scene. Two Scenes in the same Manager cannot have the same ID.
 
 ## Methods
 ### void `Initialize`

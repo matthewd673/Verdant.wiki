@@ -12,7 +12,7 @@ public class ParticleSystem : Entity
 ## Constructors
 ### public `ParticleSystem`
 ```csharp
-public ParticleSystem(Vec2 pos, int particleSpreadRadius, bool autoRemove = true) : base(Renderer.GetPixelSprite(), pos, 0, 0)
+public ParticleSystem(Vec2 pos, int spreadRadius, bool autoRemove = true) : base(Renderer.GetPixelSprite(), pos, 0, 0)
 ```
 
 
@@ -22,10 +22,19 @@ Initialize a new ParticleSystem.
 Parameter|Description
 ---|---
 Vec2 **`pos`** | The position of the system.
-int **`particleSpreadRadius`** | The radius that GetNewParticlePos will spawn within.
+int **`spreadRadius`** | The radius that GetNewParticlePos will spawn within.
 bool **`autoRemove`** = `true` | Determine if dead particles should be removed automatically.
 
 ## Methods
+### void `SpawnParticle`
+```csharp
+public void SpawnParticle(ParticleConfiguration configuration)
+```
+
+Parameter|Description
+---|---
+ParticleConfiguration **`configuration`**
+
 ### Vec2 `GetNewParticlePos`
 ```csharp
 public Vec2 GetNewParticlePos()

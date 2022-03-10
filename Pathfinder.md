@@ -28,7 +28,7 @@ int **`maxSeekDistance`** | The maximum distance between a walker and target bef
 ## Methods
 ### List<Vec2> `UpdatePath`
 ```csharp
-public List<Vec2> UpdatePath(Entity walker, Entity target, Collider walkerCollider, Collider targetCollider)
+public List<Vec2> UpdatePath(Entity walker, Entity target, Shape walkerCollider, Shape targetCollider)
 ```
 
 
@@ -41,12 +41,12 @@ Parameter|Description
 ---|---
 Entity **`walker`** | The walker Entity.
 Entity **`target`** | The target Entity.
-Collider **`walkerCollider`** | The specific Collider on the walker Entity to check against.
-Collider **`targetCollider`** | The specific Collider on the target Entity to check against.
+Shape **`walkerCollider`** | The specific Collider on the walker Entity to check against.
+Shape **`targetCollider`** | The specific Collider on the target Entity to check against.
 
 ### List<PathCell> `FindPath`
 ```csharp
-List<PathCell> FindPath(Collider walkerCollider, Collider targetCollider)
+List<PathCell> FindPath(Shape walkerCollider, Shape targetCollider)
 ```
 
 
@@ -57,8 +57,8 @@ Find a path between the origin and the target goal.
 
 Parameter|Description
 ---|---
-Collider **`walkerCollider`**
-Collider **`targetCollider`**
+Shape **`walkerCollider`**
+Shape **`targetCollider`**
 
 ### int `CalculateH`
 ```csharp

@@ -49,7 +49,7 @@ int **`scale`** | The render scale.
 
 ### void `Render`
 ```csharp
-public static void Render(SpriteBatch spriteBatch, EntityManager entityManager, UIManager uiManager, bool visualizeColliders = false)
+public static void Render(SpriteBatch spriteBatch, EntityManager entityManager, UIManager uiManager, bool visualizeBodies = false)
 ```
 
 
@@ -61,11 +61,11 @@ Parameter|Description
 SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
 EntityManager **`entityManager`** | The EntityManager to draw from.
 UIManager **`uiManager`** | The UIManager to draw from.
-bool **`visualizeColliders`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible or not.
+bool **`visualizeBodies`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible or not.
 
 ### void `Render`
 ```csharp
-public static void Render(SpriteBatch spriteBatch, Scene scene, bool visualizeColliders = false)
+public static void Render(SpriteBatch spriteBatch, Scene scene, bool visualizeBodies = false)
 ```
 
 
@@ -76,5 +76,27 @@ Parameter|Description
 ---|---
 SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
 Scene **`scene`** | The Scene to draw from.
-bool **`visualizeColliders`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible or not.
+bool **`visualizeBodies`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible or not.
+
+### void `DrawLine`
+```csharp
+public static void DrawLine(SpriteBatch spriteBatch, Vec2 start, Vec2 end, Color color)
+```
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`**
+Vec2 **`start`**
+Vec2 **`end`**
+Color **`color`**
+
+### Sprite `GenerateCircleSprite`
+```csharp
+public static Sprite GenerateCircleSprite(float radius, Color color)
+```
+
+Parameter|Description
+---|---
+float **`radius`**
+Color **`color`**
 

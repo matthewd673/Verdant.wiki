@@ -2,7 +2,7 @@
 
 # class `Entity`
 ```csharp
-public class Entity
+[ Serializable ] public class Entity : Body
 ```
 
 **Navigate**
@@ -12,7 +12,8 @@ public class Entity
 ## Constructors
 ### public `Entity`
 ```csharp
-public Entity(RenderObject sprite, Vec2 pos, int w, int h)
+public Entity(RenderObject sprite, Vec2 position, int width, int height, float mass = 1f) :
+            base()
 ```
 
 
@@ -22,89 +23,29 @@ Initialize a new Entity.
 Parameter|Description
 ---|---
 RenderObject **`sprite`** | The Entity's sprite.
-Vec2 **`pos`** | The position of the Entity.
-int **`w`** | The width of the Entity.
-int **`h`** | The height of the Entity.
+Vec2 **`position`** | The position of the center of the Entity.
+int **`width`** | The width of the Entity. Defaults to the width of the RenderObject.
+int **`height`** | The height of the Entity. Defaults to the height of the RenderObject.
+float **`mass`** = `1f` | The mass of the Entity's Body. 0 = infinite mass.
 
 ## Methods
-### void `MarkForRemoval`
+### void `InitializeBody`
 ```csharp
-public void MarkForRemoval()
+protected virtual void InitializeBody()
 ```
 
 
-Mark this Entity to be removed from the EntityManager at the end of the update loop.
+Generate the Components and properties for the underlying physics body. By default, Entities are Boxes with 100% angular friction (cannot rotate).
 
 
-### bool `IsForRemoval`
+### void `Move`
 ```csharp
-public bool IsForRemoval()
+public override void Move()
 ```
 
 
-Check if this Entity is marked for removal from the EntityManager.
+Perform physics movement for the Entity, called in the EntityManager physics loop.
 
-
-**Returns:** Returns true if the Entity is marked for removal.
-
-### void `AddSimpleCollider`
-```csharp
-public void AddSimpleCollider(bool trigger = false)
-```
-
-
-Create a Collider encompassing the Entity's bounding box.
-
-
-Parameter|Description
----|---
-bool **`trigger`** = `false` | Determines if the Collider is a trigger or not.
-
-### void `AddCollider`
-```csharp
-public void AddCollider(Collider c)
-```
-
-
-Add a Collider to the Entity.
-
-
-Parameter|Description
----|---
-Collider **`c`** | The Collider to add.
-
-### void `RemoveCollider`
-```csharp
-public void RemoveCollider(Collider c)
-```
-
-
-Remove a Collider from the Entity.
-
-
-Parameter|Description
----|---
-Collider **`c`** | The Collider to remove.
-
-### void `ClearColliders`
-```csharp
-public void ClearColliders()
-```
-
-
-Remove all Colliders from the Entity.
-
-
-### List<Collider> `GetColliders`
-```csharp
-public List<Collider> GetColliders()
-```
-
-
-Get a list of all the Colliders currently attached to the Entity.
-
-
-**Returns:** A list of all Colliders on the Entity.
 
 ### void `Update`
 ```csharp
@@ -112,25 +53,8 @@ public virtual void Update()
 ```
 
 
-Perform the Entity's basic update loop: performing physics movement, updating child Colliders, and updating the z-index if appropriate.
+Perform the Entity's basic update actions - a good place to look for input events. Called in the EntityManager update loop.
 
-
-### void `Move`
-```csharp
-public void Move(float xDelta, float yDelta, Collider moveCollider = null, int discreteSteps = 4, bool moveThroughIfColliding = false)
-```
-
-
-Move the Entity with the given deltas until it hits a solid Collider. NOTE: The Entity must have at least one Collider (solid or trigger).
-
-
-Parameter|Description
----|---
-float **`xDelta`** | The distance to move on the x axis.
-float **`yDelta`** | The distance to move on the y axis.
-Collider **`moveCollider`** = `null` | The specific Collider to check against. Otherwise, the first Collider added will be used (whether it is a trigger or solid).
-int **`discreteSteps`** = `4` | The number of discrete steps to take when checking collisions. Increase for fast objects.
-bool **`moveThroughIfColliding`** = `false` | If the Entity is already colliding with another Entity when it begins to move, allow the Entity to pass through it.
 
 ### void `ApplyTransformState`
 ```csharp
@@ -152,19 +76,6 @@ public virtual void Draw(SpriteBatch spriteBatch)
 
 
 Perfom a basic render of the Entity.
-
-
-Parameter|Description
----|---
-SpriteBatch **`spriteBatch`** | The SpriteBatch to draw with.
-
-### void `DrawColliders`
-```csharp
-public void DrawColliders(SpriteBatch spriteBatch)
-```
-
-
-Draws all of the Colliders attached to the Entity (for debug). Yellow = Solid, Green = Trigger.
 
 
 Parameter|Description

@@ -2,7 +2,7 @@
 
 # class `Vec2Int`
 ```csharp
-public class Vec2Int
+[ Serializable ] public class Vec2Int
 ```
 
 **Navigate**
