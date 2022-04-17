@@ -1,4 +1,4 @@
-**Namespace:** IsoEngine.Physics
+**Namespace:** Verdant.Physics
 
 # class `CapsuleEntity`
 ```csharp

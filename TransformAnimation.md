@@ -1,4 +1,4 @@
-**Namespace:** IsoEngine
+**Namespace:** Verdant
 
 # class `TransformAnimation`
 ```csharp
@@ -73,19 +73,4 @@ public void Reset()
 
 Reset the animation to its original state.
 
-
-### TransformState `CaptureState`
-```csharp
-public static TransformState CaptureState(Entity e)
-```
-
-
-Create a TransformState from the current values of a given Entity.
-
-
-**Returns:** A TransformState representing the Entity's current state.
-
-Parameter|Description
----|---
-Entity **`e`** | The Entity to read from.
 

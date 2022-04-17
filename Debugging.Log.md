@@ -1,4 +1,4 @@
-**Namespace:** IsoEngine.Debugging
+**Namespace:** Verdant.Debugging
 
 # class `Log`
 ```csharp

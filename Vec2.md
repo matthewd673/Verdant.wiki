@@ -1,4 +1,4 @@
-**Namespace:** IsoEngine
+**Namespace:** Verdant
 
 # class `Vec2`
 ```csharp

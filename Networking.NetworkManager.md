@@ -1,4 +1,4 @@
-**Namespace:** IsoEngine.Networking
+**Namespace:** Verdant.Networking
 
 # class `NetworkManager`
 ```csharp

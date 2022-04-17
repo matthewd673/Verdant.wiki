@@ -1,4 +1,4 @@
-**Namespace:** IsoEngine.UI
+**Namespace:** Verdant.UI
 
 # class `UIManager`
 ```csharp
