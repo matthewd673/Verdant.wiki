@@ -1,5 +1,4 @@
-**Verdant**
-
+## Verdant
 [Animation](Animation)
 
 [AnimationStateMachine](AnimationStateMachine)
@@ -46,14 +45,12 @@
 
 [Vec2Int](Vec2Int)
 
-**Verdant.Debugging**
-
+## Verdant.Debugging
 [Debugging.Log](Debugging.Log)
 
 [Debugging.SimpleStats](Debugging.SimpleStats)
 
-**Verdant.Networking**
-
+## Verdant.Networking
 [Networking.Client](Networking.Client)
 
 [Networking.NetworkEntity](Networking.NetworkEntity)
@@ -66,8 +63,7 @@
 
 [Networking.Server](Networking.Server)
 
-**Verdant.Physics**
-
+## Verdant.Physics
 [Physics.BallEntity](Physics.BallEntity)
 
 [Physics.Body](Physics.Body)
@@ -90,8 +86,7 @@
 
 [Physics.WallEntity](Physics.WallEntity)
 
-**Verdant.UI**
-
+## Verdant.UI
 [UI.UIButton](UI.UIButton)
 
 [UI.UIElement](UI.UIElement)
