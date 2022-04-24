@@ -6,9 +6,14 @@ public class UIButton : UISprite
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Hovered||
 ## Constructors
 ### public `UIButton`
 ```csharp

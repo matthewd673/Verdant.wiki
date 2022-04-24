@@ -6,10 +6,21 @@ public static class PhysicsMath
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Structs](#structs)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Min||
+|Max||
+|ColVertex||
+|Overlap||
+|Penetration||
+|Axis||
+|Vertex||
 ## Structs
 ### struct `ShapeProjection`
 ```csharp

@@ -6,10 +6,23 @@ internal class Server
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Structs](#structs)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Connected||
+|BytesRecieved||
+|BytesSent||
+|Type||
+|Data||
+|Incoming||
+|NetId||
+|Position||
+|Velocity||
 ## Structs
 ### struct `Message`
 ```csharp

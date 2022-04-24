@@ -6,9 +6,16 @@ public class SceneManager
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|ActiveScene||
+|HasActive||
+|ActiveID||
 ## Constructors
 ### public `SceneManager`
 ```csharp

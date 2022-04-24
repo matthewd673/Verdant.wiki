@@ -6,9 +6,15 @@ public class Timer
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Time||
+|Duration||
 ## Constructors
 ### public `Timer`
 ```csharp

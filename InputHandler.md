@@ -6,8 +6,19 @@ public static class InputHandler
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|KeyboardState||
+|PreviousKeyboardState||
+|MouseState||
+|PreviousMouseState||
+|MouseX||
+|MouseY||
+|MousePosition||
 ## Methods
 ### void `Update`
 ```csharp

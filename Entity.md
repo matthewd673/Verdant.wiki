@@ -6,9 +6,24 @@
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Manager|The EntityManager that manages this Entity.|
+|Key|The key of the Entity within the manager's hash table.|
+|PreviousKey|The key of the Entity at the end of the last update.|
+|Sprite|The RenderObject used to draw this Entity.|
+|Width|The draw width of the Entity.|
+|Height||
+|HalfWidth||
+|HalfHeight||
+|SetZIndexToBase||
+|ZIndex|The z-index, used for sorting and depth-based rendering.|
+|ForRemoval|Determines if the Entity should be removed at the end of thenext update loop.|
 ## Constructors
 ### public `Entity`
 ```csharp

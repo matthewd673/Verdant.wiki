@@ -6,9 +6,17 @@ public class Scene
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|ID||
+|Manager||
+|EntityManager||
+|UIManager||
 ## Constructors
 ### public `Scene`
 ```csharp

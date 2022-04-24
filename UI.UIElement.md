@@ -6,9 +6,17 @@ public class UIElement
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Manager||
+|Position||
+|Width||
+|Height||
 ## Constructors
 ### public `UIElement`
 ```csharp

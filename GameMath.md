@@ -6,8 +6,13 @@ public static class GameMath
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Random||
 ## Methods
 ### float `AngleBetweenPoints`
 ```csharp

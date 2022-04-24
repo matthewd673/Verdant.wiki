@@ -6,8 +6,17 @@ public class NetworkManager : EntityManager
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|NetworkEntityTypes||
+|ConnectedClients||
+|BytesRecieved||
+|BytesSent||
+|HasConnection||
 ## Methods
 ### void `StartServer`
 ```csharp

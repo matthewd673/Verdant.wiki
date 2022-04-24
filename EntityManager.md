@@ -6,9 +6,16 @@ public class EntityManager
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|CellSize||
+|EntityCount||
+|EntityUpdateCount||
 ## Constructors
 ### public `EntityManager`
 ```csharp

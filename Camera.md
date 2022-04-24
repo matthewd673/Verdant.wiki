@@ -6,9 +6,16 @@ public class Camera
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Position||
+|Width||
+|Height||
 ## Constructors
 ### public `Camera`
 ```csharp

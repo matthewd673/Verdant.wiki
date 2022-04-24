@@ -6,7 +6,14 @@ public class Matrix
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
+## Properties
+|Property|Description|
+|---|---|
+|Rows||
+|Columns||
+|Data||
 ## Constructors
 ### public `Matrix`
 ```csharp

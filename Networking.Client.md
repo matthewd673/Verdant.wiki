@@ -6,9 +6,16 @@ internal class Client
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|BytesRecieved||
+|BytesSent||
+|ConnectionConfirmed||
 ## Constructors
 ### public `Client`
 ```csharp

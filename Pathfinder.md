@@ -6,9 +6,16 @@ public class Pathfinder
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|MaxSeekDistance||
+|MaxSearchCells||
+|LastGoalPosition||
 ## Constructors
 ### public `Pathfinder`
 ```csharp

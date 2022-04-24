@@ -6,10 +6,15 @@ public class Animation : RenderObject
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Structs](#structs)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Looping||
 ## Structs
 ### struct `FrameSet`
 ```csharp

@@ -6,8 +6,17 @@ public static class Renderer
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Camera||
+|Scale||
+|Cursor||
+|ShowCursor||
+|SortEntities||
 ## Methods
 ### Texture2D `GetPixel`
 ```csharp

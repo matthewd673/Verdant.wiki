@@ -6,9 +6,29 @@ public class Body
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Components||
+|Position||
+|Mass||
+|InvMass||
+|Inertia||
+|InvInertia||
+|Velocity||
+|Acceleration||
+|Speed||
+|Friction||
+|AngleSpeed||
+|AngleFriction||
+|Elasticity||
+|Trigger||
+|BodyParent||
+|BodyColor||
 ## Constructors
 ### public `Body`
 ```csharp

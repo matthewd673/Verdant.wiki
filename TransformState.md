@@ -6,7 +6,16 @@ public class TransformState
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
+## Properties
+|Property|Description|
+|---|---|
+|X||
+|Y||
+|Width||
+|Height||
+|Rotation||
 ## Constructors
 ### public `TransformState`
 ```csharp

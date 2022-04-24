@@ -6,7 +6,12 @@ internal class Circle : Shape
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
+## Properties
+|Property|Description|
+|---|---|
+|Radius||
 ## Constructors
 ### public `Circle`
 ```csharp

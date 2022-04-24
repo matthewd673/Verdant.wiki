@@ -6,9 +6,15 @@ public class NetworkScene : Scene
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Host||
+|NetworkManager||
 ## Constructors
 ### public `NetworkScene`
 ```csharp

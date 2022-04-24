@@ -6,9 +6,16 @@ public class Rectangle : Shape
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Length||
+|Width||
+|Angle||
 ## Constructors
 ### public `Rectangle`
 ```csharp

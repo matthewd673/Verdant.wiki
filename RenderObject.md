@@ -6,8 +6,14 @@ public abstract class RenderObject
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Width||
+|Height||
 ## Methods
 ### Texture2D `Get`
 ```csharp

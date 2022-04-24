@@ -6,9 +6,18 @@
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Manager||
+|NetId||
+|Managed||
+|NetworkEntityType||
+|NetworkUpdateFrequency||
 ## Constructors
 ### public `NetworkEntity`
 ```csharp

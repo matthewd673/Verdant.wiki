@@ -6,9 +6,16 @@
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|X||
+|Y||
+|Zero||
 ## Constructors
 ### public `Vec2`
 ```csharp

@@ -6,3 +6,10 @@ public class Shape
 ```
 
 **Navigate**
+- [Properties](#properties)
+## Properties
+|Property|Description|
+|---|---|
+|Vertices||
+|Position||
+|Dir||

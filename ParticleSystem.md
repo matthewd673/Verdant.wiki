@@ -6,9 +6,16 @@ public class ParticleSystem : Entity
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|SpreadRadius||
+|AutoRemove||
+|Sprites|particle settings|
 ## Constructors
 ### public `ParticleSystem`
 ```csharp
@@ -28,12 +35,8 @@ bool **`autoRemove`** = `true` | Determine if dead particles should be removed a
 ## Methods
 ### void `SpawnParticle`
 ```csharp
-public void SpawnParticle(ParticleConfiguration configuration)
+public void SpawnParticle()
 ```
-
-Parameter|Description
----|---
-ParticleConfiguration **`configuration`**
 
 ### Vec2 `GetNewParticlePos`
 ```csharp
@@ -80,4 +83,22 @@ Draw all Particles in the system.
 Parameter|Description
 ---|---
 SpriteBatch **`spriteBatch`** | The SpriteBatch to use when drawing.
+
+### float `SelectFloatFromRange`
+```csharp
+private static float SelectFloatFromRange(float[] range)
+```
+
+Parameter|Description
+---|---
+float[] **`range`**
+
+### int `SelectIntFromRange`
+```csharp
+private static int SelectIntFromRange(int[] range)
+```
+
+Parameter|Description
+---|---
+int[] **`range`**
 
