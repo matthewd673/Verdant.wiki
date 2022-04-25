@@ -97,3 +97,5 @@
 
 [UI.UISprite](UI.UISprite)
 
+[UI.UIText](UI.UIText)
+

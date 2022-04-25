@@ -26,7 +26,7 @@ public class UISlider : UIElement
 ## Constructors
 ### public `UISlider`
 ```csharp
-public UISlider(RenderObject indicatorSprite, RenderObject barSprite, Vec2 pos, int minValue, int maxValue, int barWidth) : base(pos)
+public UISlider(Vec2 pos, int minValue, int maxValue, RenderObject indicatorSprite, RenderObject barSprite, int barWidth) : base(pos)
 ```
 
 
@@ -35,11 +35,11 @@ Initialize a new UISlider.
 
 Parameter|Description
 ---|---
-RenderObject **`indicatorSprite`** | The RenderObject to use when drawing the slider indicator.
-RenderObject **`barSprite`** | The RenderObject to use when drawing the slider bar. The RenderObject will be stretched horizontally to match the bar's width.
 Vec2 **`pos`** | The position of the slider (top-left of slider bar).
 int **`minValue`** | The minimum value of the slider.
 int **`maxValue`** | The maximum value of the slider.
+RenderObject **`indicatorSprite`** | The RenderObject to use when drawing the slider indicator.
+RenderObject **`barSprite`** | The RenderObject to use when drawing the slider bar. The RenderObject will be stretched horizontally to match the bar's width.
 int **`barWidth`** | The visual width of the slider bar.
 
 ## Methods
