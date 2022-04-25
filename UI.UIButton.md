@@ -67,16 +67,16 @@ public override void Update()
 
 ### void `OnHover`
 ```csharp
-public virtual void OnHover()
+protected virtual void OnHover()
 ```
 
 ### void `OnHoverExit`
 ```csharp
-public virtual void OnHoverExit()
+protected virtual void OnHoverExit()
 ```
 
 ### void `OnClick`
 ```csharp
-public virtual void OnClick()
+protected virtual void OnClick()
 ```
 

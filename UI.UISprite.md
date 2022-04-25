@@ -6,13 +6,19 @@ public class UISprite : UIElement
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Width||
+|Height||
 ## Constructors
 ### public `UISprite`
 ```csharp
-public UISprite(Sprite sprite, Vec2 pos) : base(pos, sprite.Width, sprite.Height)
+public UISprite(Sprite sprite, Vec2 pos) : base(pos)
 ```
 
 Parameter|Description
@@ -22,7 +28,7 @@ Vec2 **`pos`**
 
 ### public `UISprite`
 ```csharp
-public UISprite(Sprite sprite, Vec2 pos, int w, int h) : base(pos, w, h)
+public UISprite(Sprite sprite, Vec2 pos, int w, int h) : base(pos)
 ```
 
 Parameter|Description
@@ -34,7 +40,7 @@ int **`h`**
 
 ### public `UISprite`
 ```csharp
-public UISprite(SpriteSheet sheet, Vec2 pos) : base(pos, sheet.Get().Width, sheet.Get().Height)
+public UISprite(SpriteSheet sheet, Vec2 pos) : base(pos)
 ```
 
 Parameter|Description
@@ -44,7 +50,7 @@ Vec2 **`pos`**
 
 ### public `UISprite`
 ```csharp
-public UISprite(SpriteSheet sheet, Vec2 pos, int w, int h) : base(pos, w, h)
+public UISprite(SpriteSheet sheet, Vec2 pos, int w, int h) : base(pos)
 ```
 
 Parameter|Description

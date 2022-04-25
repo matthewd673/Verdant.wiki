@@ -93,5 +93,7 @@
 
 [UI.UIManager](UI.UIManager)
 
+[UI.UISlider](UI.UISlider)
+
 [UI.UISprite](UI.UISprite)
 

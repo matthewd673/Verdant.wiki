@@ -15,19 +15,15 @@ public class UIElement
 |---|---|
 |Manager||
 |Position||
-|Width||
-|Height||
 ## Constructors
 ### public `UIElement`
 ```csharp
-public UIElement(Vec2 pos, int w, int h)
+public UIElement(Vec2 pos)
 ```
 
 Parameter|Description
 ---|---
 Vec2 **`pos`**
-int **`w`**
-int **`h`**
 
 ## Methods
 ### void `Update`
