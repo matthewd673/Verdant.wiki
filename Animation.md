@@ -110,7 +110,7 @@ public Texture2D Animate()
 ```
 
 
-Perform the next step of the Animation and return the current frame. Identical to the Get method implemented from IRenderObject.
+Perform the next step of the Animation and return the current frame. Identical to the Draw method inherited from RenderObject.
 
 
 **Returns:** The current Texture2D frame in the Animation sequence.
@@ -181,9 +181,9 @@ Parameter|Description
 ---|---
 int **`index`** | The new frame index.
 
-### Texture2D `Get`
+### Texture2D `Draw`
 ```csharp
-public override Texture2D Get()
+public override Texture2D Draw()
 ```
 
 
@@ -192,9 +192,9 @@ Perform the next step of the Animation and return the current frame.
 
 **Returns:** The current Texture2D frame in the Animation sequence.
 
-### Texture2D `GetIndex`
+### Texture2D `DrawIndex`
 ```csharp
-public override Texture2D GetIndex(int index, int j = -1)
+public override Texture2D DrawIndex(int index, int j = -1)
 ```
 
 

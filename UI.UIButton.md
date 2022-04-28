@@ -13,51 +13,37 @@ public class UIButton : UISprite
 ## Properties
 |Property|Description|
 |---|---|
-|Hovered||
+|Hovered|Denotes if the UIButton is hovered.|
 ## Constructors
 ### public `UIButton`
 ```csharp
-public UIButton(Sprite sprite, Vec2 pos) : base(sprite, pos)
+public UIButton(RenderObject sprite, Vec2 pos) : base(sprite, pos)
 ```
+
+
+Initialize a new UIButton.
+
 
 Parameter|Description
 ---|---
-Sprite **`sprite`**
-Vec2 **`pos`**
+RenderObject **`sprite`** | The sprite to render (also used to determine the button's width and height).
+Vec2 **`pos`** | The position of the button.
 
 ### public `UIButton`
 ```csharp
-public UIButton(Sprite sprite, Vec2 pos, int w, int h) : base(sprite, pos, w, h)
+public UIButton(RenderObject sprite, Vec2 pos, int w, int h) : base(sprite, pos, w, h)
 ```
+
+
+Initialize a new UIButton.
+
 
 Parameter|Description
 ---|---
-Sprite **`sprite`**
-Vec2 **`pos`**
-int **`w`**
-int **`h`**
-
-### public `UIButton`
-```csharp
-public UIButton(SpriteSheet sheet, Vec2 pos) : base(sheet, pos)
-```
-
-Parameter|Description
----|---
-SpriteSheet **`sheet`**
-Vec2 **`pos`**
-
-### public `UIButton`
-```csharp
-public UIButton(SpriteSheet sheet, Vec2 pos, int w, int h) : base(sheet, pos, w, h)
-```
-
-Parameter|Description
----|---
-SpriteSheet **`sheet`**
-Vec2 **`pos`**
-int **`w`**
-int **`h`**
+RenderObject **`sprite`** | The sprite to render.
+Vec2 **`pos`** | The position of the button.
+int **`w`** | The width of the button.
+int **`h`** | The height of the button.
 
 ## Methods
 ### void `Update`

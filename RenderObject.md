@@ -15,14 +15,14 @@ public abstract class RenderObject
 |Width||
 |Height||
 ## Methods
-### Texture2D `Get`
+### Texture2D `Draw`
 ```csharp
-public abstract Texture2D Get()
+public abstract Texture2D Draw()
 ```
 
-### Texture2D `GetIndex`
+### Texture2D `DrawIndex`
 ```csharp
-public abstract Texture2D GetIndex(int i, int j = 0)
+public abstract Texture2D DrawIndex(int i, int j = 0)
 ```
 
 Parameter|Description

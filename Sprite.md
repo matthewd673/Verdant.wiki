@@ -6,7 +6,7 @@ public class Sprite : RenderObject
 ```
 
 
-Sprite is a wrapper class for Texture2D which can be used anywhere an IRenderObject is required. Texture2Ds can be implicitly converted to Sprites.
+Sprite is a wrapper class for Texture2D which can be used anywhere a RenderObject is required. Texture2Ds can be implicitly converted to Sprites.
 
 
 **Navigate**
@@ -19,19 +19,23 @@ Sprite is a wrapper class for Texture2D which can be used anywhere an IRenderObj
 public Sprite(Texture2D sprite)
 ```
 
+
+Initialize a new Sprite.
+
+
 Parameter|Description
 ---|---
-Texture2D **`sprite`**
+Texture2D **`sprite`** | The Sprite's texture.
 
 ## Methods
-### Texture2D `Get`
+### Texture2D `Draw`
 ```csharp
-public override Texture2D Get()
+public override Texture2D Draw()
 ```
 
-### Texture2D `GetIndex`
+### Texture2D `DrawIndex`
 ```csharp
-public override Texture2D GetIndex(int i, int j = 0)
+public override Texture2D DrawIndex(int i, int j = 0)
 ```
 
 Parameter|Description

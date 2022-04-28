@@ -73,9 +73,9 @@ int **`spriteW`** | The width of each sprite in the sheet.
 int **`spriteH`** | The height of each sprite in the sheet.
 GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping.
 
-### Texture2D `GetIndex`
+### Texture2D `DrawIndex`
 ```csharp
-public override Texture2D GetIndex(int x, int y = 0)
+public override Texture2D DrawIndex(int x, int y = 0)
 ```
 
 
@@ -89,13 +89,13 @@ Parameter|Description
 int **`x`** | The x position of the sprite.
 int **`y`** = `0` | The y position of the sprite. Defaults to 0 (first row).
 
-### Texture2D `Get`
+### Texture2D `Draw`
 ```csharp
-public override Texture2D Get()
+public override Texture2D Draw()
 ```
 
 
-Get the first sprite on the sheet. SpriteSheet is intended to be used with GetIndex.
+Get the first sprite on the sheet. SpriteSheet is intended to be used with DrawIndex.
 
 
 **Returns:** The Texture2D sprite located at (0, 0) on the sheet.

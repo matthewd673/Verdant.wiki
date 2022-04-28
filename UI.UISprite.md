@@ -13,73 +13,42 @@ public class UISprite : UIElement
 ## Properties
 |Property|Description|
 |---|---|
-|Width||
-|Height||
+|Width|The width of the sprite.|
+|Height|The height of the sprite.|
+|Sprite|The RenderObject to draw.|
+|SpriteIndex|The index of the RenderObject to draw (only use if it is an Animation or SpriteSheet).|
 ## Constructors
 ### public `UISprite`
 ```csharp
-public UISprite(Sprite sprite, Vec2 pos) : base(pos)
+public UISprite(RenderObject sprite, Vec2 pos) : base(pos)
 ```
+
+
+Initialize a new UISprite.
+
 
 Parameter|Description
 ---|---
-Sprite **`sprite`**
-Vec2 **`pos`**
+RenderObject **`sprite`** | The sprite to draw.
+Vec2 **`pos`** | The position of the sprite on the UI.
 
 ### public `UISprite`
 ```csharp
-public UISprite(Sprite sprite, Vec2 pos, int w, int h) : base(pos)
+public UISprite(RenderObject sprite, Vec2 pos, int w, int h) : base(pos)
 ```
+
+
+Initialize a new UISprite.
+
 
 Parameter|Description
 ---|---
-Sprite **`sprite`**
-Vec2 **`pos`**
-int **`w`**
-int **`h`**
-
-### public `UISprite`
-```csharp
-public UISprite(SpriteSheet sheet, Vec2 pos) : base(pos)
-```
-
-Parameter|Description
----|---
-SpriteSheet **`sheet`**
-Vec2 **`pos`**
-
-### public `UISprite`
-```csharp
-public UISprite(SpriteSheet sheet, Vec2 pos, int w, int h) : base(pos)
-```
-
-Parameter|Description
----|---
-SpriteSheet **`sheet`**
-Vec2 **`pos`**
-int **`w`**
-int **`h`**
+RenderObject **`sprite`** | The sprite to draw.
+Vec2 **`pos`** | The position of the sprite on the UI.
+int **`w`** | The width of the sprite.
+int **`h`** | The height of the sprite.
 
 ## Methods
-### void `SetSpriteX`
-```csharp
-public void SetSpriteX(int x)
-```
-
-Parameter|Description
----|---
-int **`x`**
-
-### void `SetSpriteCoords`
-```csharp
-public void SetSpriteCoords(int x, int y)
-```
-
-Parameter|Description
----|---
-int **`x`**
-int **`y`**
-
 ### void `Draw`
 ```csharp
 public override void Draw(SpriteBatch spriteBatch)
