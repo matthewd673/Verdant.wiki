@@ -2,7 +2,7 @@
 
 # class `Particle`
 ```csharp
-public class Particle : Entity
+public class Particle : PhysicsEntity
 ```
 
 **Navigate**
@@ -12,7 +12,7 @@ public class Particle : Entity
 ## Constructors
 ### public `Particle`
 ```csharp
-public Particle(RenderObject sprite, Vec2 pos, int w, int h, int lifetime) : base(sprite, pos, w, h)
+public Particle(RenderObject sprite, Vec2 pos, int w, int h, int lifetime) : base(sprite, pos, w, h, mass: 0)
 ```
 
 

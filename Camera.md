@@ -71,7 +71,7 @@ Entity **`e`** | The Entity to center on.
 
 ### Vec2 `ScreenToWorldPos`
 ```csharp
-public Vec2 ScreenToWorldPos(float x, float y)
+public Vec2 ScreenToWorldPos(int x, int y)
 ```
 
 
@@ -82,12 +82,12 @@ Given a position on the screen, return the corresponding position in the world.
 
 Parameter|Description
 ---|---
-float **`x`** | The x coordinate.
-float **`y`** | The y coordinate.
+int **`x`** | The x coordinate.
+int **`y`** | The y coordinate.
 
 ### Vec2 `ScreenToWorldPos`
 ```csharp
-public Vec2 ScreenToWorldPos(Vec2 screenPos)
+public Vec2 ScreenToWorldPos(Vec2Int screenPos)
 ```
 
 
@@ -98,7 +98,7 @@ Given a position on the screen, return the corresponding position in the world.
 
 Parameter|Description
 ---|---
-Vec2 **`screenPos`** | The position on the screen.
+Vec2Int **`screenPos`** | The position on the screen.
 
 ### Vec2 `WorldToScreenPos`
 ```csharp

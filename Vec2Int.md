@@ -2,7 +2,7 @@
 
 # class `Vec2Int`
 ```csharp
-[ Serializable ] public class Vec2Int
+public class Vec2Int
 ```
 
 **Navigate**
@@ -49,4 +49,9 @@ public override bool Equals(object obj)
 Parameter|Description
 ---|---
 object **`obj`**
+
+### int `GetHashCode`
+```csharp
+public override int GetHashCode()
+```
 

@@ -2,7 +2,7 @@
 
 # class `BoxEntity`
 ```csharp
-public class BoxEntity : Entity
+public class BoxEntity : PhysicsEntity
 ```
 
 
@@ -16,7 +16,7 @@ An Entity with a Box body.
 ## Constructors
 ### public `BoxEntity`
 ```csharp
-public BoxEntity(RenderObject sprite, Vec2 position, int width, int height, float mass) : base(sprite, position, width, height)
+public BoxEntity(RenderObject sprite, Vec2 position, int width, int height, float mass) : base(sprite, position, width, height, mass)
 ```
 
 
@@ -32,11 +32,6 @@ int **`height`** | The height of the Box.
 float **`mass`** | The mass of the Entity's Body. 0 = infinite mass.
 
 ## Methods
-### void `InitializeBody`
-```csharp
-protected override void InitializeBody()
-```
-
 ### void `SimpleInput`
 ```csharp
 public void SimpleInput()

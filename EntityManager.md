@@ -16,6 +16,7 @@ public class EntityManager
 |CellSize||
 |EntityCount||
 |EntityUpdateCount||
+|PhysicsEntityUpdateCount||
 ## Constructors
 ### public `EntityManager`
 ```csharp
@@ -245,35 +246,35 @@ bool **`onlySolids`** = `false` | If true, only Colliders not marked as triggers
 
 ### List<TEntity> `GetAllCollidingOfType`
 ```csharp
-public List<TEntity> GetAllCollidingOfType<TEntity>(Entity e, bool onlyTriggers = false, bool onlySolids = false) where TEntity : Entity
+public List<TEntity> GetAllCollidingOfType<TEntity>(Entity e, bool onlyTriggers = false, bool onlySolids = false) where TEntity : PhysicsEntity
 ```
 
 
-Get a list of all Entities of a given type currently colliding with the specified Entity.
+Get a list of all PhysicsEntities of a given type currently colliding with the specified Entity.
 
 
 **Returns:** A list containing all colliding Entities.
 
 Type Parameter|Description
 ---|---
-**`TEntity`** | The type of Entity to check for.
+**`TEntity`** | The type of PhysicsEntity to check for.
 
 Parameter|Description
 ---|---
-Entity **`e`** | The Entity used to check collisions. By default, all of the Entity's colliders will be checked.
-bool **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
-bool **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
+Entity **`e`** | The PhysicsEntity used to check collisions against.
+bool **`onlyTriggers`** = `false` | If true, only PhysicsEntities marked as triggers will be checked.
+bool **`onlySolids`** = `false` | If true, only PhysicsEntities not marked as triggers will be checked.
 
-### List<Entity> `CheckRectCollisions`
+### List<PhysicsEntity> `CheckRectCollisions`
 ```csharp
-public List<Entity> CheckRectCollisions(float x, float y, int w, int h, bool onlyTriggers = false, bool onlySolids = false, List<Entity> ignoreList = null)
+public List<PhysicsEntity> CheckRectCollisions(float x, float y, int w, int h, bool onlyTriggers = false, bool onlySolids = false, List<PhysicsEntity> ignoreList = null)
 ```
 
 
 Get a list of all Entities intersecting with a given rectangle.
 
 
-**Returns:** A list of all colliding Entities of the given type.
+**Returns:** A list of all colliding PhysicsEntities of the given type.
 
 Parameter|Description
 ---|---
@@ -281,13 +282,13 @@ float **`x`** | The x coordinate of the rectangle.
 float **`y`** | The y coordinate of the rectangle.
 int **`w`** | The width of the rectangle.
 int **`h`** | The height of the rectangle.
-bool **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
-bool **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
-List<Entity> **`ignoreList`** = `null` | A list of Entities to exclude from the check.
+bool **`onlyTriggers`** = `false` | If true, only PhysicsEntities marked as triggers will be checked.
+bool **`onlySolids`** = `false` | If true, only PhysicsEntities not marked as triggers will be checked.
+List<PhysicsEntity> **`ignoreList`** = `null` | A list of PhysicsEntities to exclude from the check.
 
 ### List<TEntity> `CheckRectCollisionsWithType`
 ```csharp
-public List<TEntity> CheckRectCollisionsWithType<TEntity>(float x, float y, int w, int h, bool onlyTriggers = false, bool onlySolids = false, List<TEntity> ignoreList = null) where TEntity : Entity
+public List<TEntity> CheckRectCollisionsWithType<TEntity>(float x, float y, int w, int h, bool onlyTriggers = false, bool onlySolids = false, List<TEntity> ignoreList = null) where TEntity : PhysicsEntity
 ```
 
 
@@ -325,12 +326,12 @@ Entity **`e`** | The Entity to move.
 
 ### void `PhysicsLoop`
 ```csharp
-protected void PhysicsLoop(List<Entity> updateList)
+protected void PhysicsLoop(List<PhysicsEntity> updateList)
 ```
 
 Parameter|Description
 ---|---
-List<Entity> **`updateList`**
+List<PhysicsEntity> **`updateList`**
 
 ### void `UpdateList`
 ```csharp

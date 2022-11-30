@@ -2,7 +2,7 @@
 
 # class `CapsuleEntity`
 ```csharp
-public class CapsuleEntity : Entity
+public class CapsuleEntity : PhysicsEntity
 ```
 
 
@@ -16,7 +16,7 @@ An Entity with a Capsule body.
 ## Constructors
 ### public `CapsuleEntity`
 ```csharp
-public CapsuleEntity(RenderObject sprite, Vec2 position, int radius, int height, float mass) : base(sprite, position, radius * 2, height)
+public CapsuleEntity(RenderObject sprite, Vec2 position, int radius, int height, float mass) : base(sprite, position, radius * 2, height, mass)
 ```
 
 
@@ -32,11 +32,6 @@ int **`height`** | The height of the Rectangle component.
 float **`mass`** | The mass of the Entity's Body. 0 = infinite mass.
 
 ## Methods
-### void `InitializeBody`
-```csharp
-protected override void InitializeBody()
-```
-
 ### void `SimpleInput`
 ```csharp
 public void SimpleInput()

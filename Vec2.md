@@ -2,7 +2,7 @@
 
 # class `Vec2`
 ```csharp
-[ Serializable ] public class Vec2
+public class Vec2
 ```
 
 **Navigate**
@@ -61,6 +61,11 @@ Parameter|Description
 ---|---
 object **`obj`**
 
+### int `GetHashCode`
+```csharp
+public override int GetHashCode()
+```
+
 ### string `ToString`
 ```csharp
 public override string ToString()
@@ -69,6 +74,16 @@ public override string ToString()
 ### float `Magnitude`
 ```csharp
 public float Magnitude()
+```
+
+### float `Direction`
+```csharp
+public float Direction()
+```
+
+### float `DirectionOpposite`
+```csharp
+public float DirectionOpposite()
 ```
 
 ### Vec2 `Unit`

@@ -12,7 +12,7 @@ internal class CollisionData
 ## Constructors
 ### public `CollisionData`
 ```csharp
-public CollisionData(Body a, Body b, Vec2 normal, float pen, Vec2 cp)
+public CollisionData(PhysicsEntity a, PhysicsEntity b, Vec2 normal, float pen, Vec2 cp)
 ```
 
 
@@ -21,8 +21,8 @@ Initialize a new CollisionData.
 
 Parameter|Description
 ---|---
-Body **`a`** | The first colliding Body.
-Body **`b`** | The second colliding Body.
+PhysicsEntity **`a`** | The first colliding Body.
+PhysicsEntity **`b`** | The second colliding Body.
 Vec2 **`normal`** | The normal of the collision.
 float **`pen`** | The penetration depth of the collision.
 Vec2 **`cp`** | The contact point of the collision.

@@ -2,7 +2,7 @@
 
 # class `Entity`
 ```csharp
-[ Serializable ] public class Entity : Body
+public class Entity
 ```
 
 **Navigate**
@@ -17,6 +17,7 @@
 |Key|The key of the Entity within the manager's hash table.|
 |PreviousKey|The key of the Entity at the end of the last update.|
 |Sprite|The RenderObject used to draw this Entity.|
+|Position||
 |Width|The draw width of the Entity.|
 |Height||
 |HalfWidth||
@@ -27,7 +28,7 @@
 ## Constructors
 ### public `Entity`
 ```csharp
-public Entity(RenderObject sprite, Vec2 position, int width, int height, float mass = 1f) :
+public Entity(RenderObject sprite, Vec2 position, int width = -1, int height = -1) :
             base()
 ```
 
@@ -39,29 +40,10 @@ Parameter|Description
 ---|---
 RenderObject **`sprite`** | The Entity's sprite.
 Vec2 **`position`** | The position of the center of the Entity.
-int **`width`** | The width of the Entity. Defaults to the width of the RenderObject.
-int **`height`** | The height of the Entity. Defaults to the height of the RenderObject.
-float **`mass`** = `1f` | The mass of the Entity's Body. 0 = infinite mass.
+int **`width`** = `-1` | The width of the Entity. Defaults to the width of the RenderObject.
+int **`height`** = `-1` | The height of the Entity. Defaults to the height of the RenderObject.
 
 ## Methods
-### void `InitializeBody`
-```csharp
-protected virtual void InitializeBody()
-```
-
-
-Generate the Components and properties for the underlying physics body. By default, Entities are Boxes with 100% angular friction (cannot rotate).
-
-
-### void `Move`
-```csharp
-public override void Move()
-```
-
-
-Perform physics movement for the Entity, called in the EntityManager physics loop.
-
-
 ### void `Update`
 ```csharp
 public virtual void Update()
@@ -96,4 +78,19 @@ Perfom a basic render of the Entity.
 Parameter|Description
 ---|---
 SpriteBatch **`spriteBatch`** | The SpriteBatch to draw with.
+
+### bool `IsType`
+```csharp
+public bool IsType(Type t)
+```
+
+
+Check if this Entity is of a given type.
+
+
+**Returns:** True if the Entity is of the given type or is a subclass of the given type.
+
+Parameter|Description
+---|---
+Type **`t`** | The type.
 

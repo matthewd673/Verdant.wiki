@@ -81,12 +81,3 @@ Parameter|Description
 Scene **`s`** | The Scene to be added.
 bool **`automaticallyMakeActive`** = `true` | Determines if the Scene will be made active if there is not another Scene currently active.
 
-### void `Update`
-```csharp
-public void Update()
-```
-
-
-Update the active Scene, if there is one.
-
-

@@ -1,8 +1,8 @@
 **Namespace:** Verdant.Physics
 
-# class `Body`
+# class `PhysicsEntity`
 ```csharp
-public class Body
+public class PhysicsEntity : Entity
 ```
 
 **Navigate**
@@ -27,17 +27,25 @@ public class Body
 |AngleFriction||
 |Elasticity||
 |Trigger||
-|BodyParent||
 |BodyColor||
 ## Constructors
-### public `Body`
+### public `PhysicsEntity`
 ```csharp
-public Body()
+public PhysicsEntity(RenderObject sprite, Vec2 position, float width, float height, float mass) : base(sprite, position, (int)width, (int)height)
 ```
 
 
-Initialize a new Body.
+Initialize a new PhysicsEntity. By default, it will have a mass but no Components.
+In most cases, it is more appropriate to use an extension like a BallEntity or BoxEntity.
 
+
+Parameter|Description
+---|---
+RenderObject **`sprite`**
+Vec2 **`position`**
+float **`width`**
+float **`height`**
+float **`mass`**
 
 ## Methods
 ### void `Move`
@@ -56,6 +64,8 @@ public virtual void DrawBody(SpriteBatch spriteBatch)
 
 
 Visualize the Components of the Body according to the BodyColor.
+The default implementation is only intended for debug purposes as
+some draw calls, particularly for Circles are highly inefficient.
 
 
 Parameter|Description

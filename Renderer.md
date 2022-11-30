@@ -17,6 +17,7 @@ public static class Renderer
 |Cursor||
 |ShowCursor||
 |SortEntities||
+|GraphicsDevice||
 ## Methods
 ### Texture2D `GetPixel`
 ```csharp

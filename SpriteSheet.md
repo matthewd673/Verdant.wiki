@@ -79,7 +79,7 @@ public override Texture2D DrawIndex(int x, int y = 0)
 ```
 
 
-Get the sprite at the x position (and optionally y position) on the sheet.
+Get the Texture2D of the sprite at the x position (and optionally y position) on the sheet.
 
 
 **Returns:** The Texture2D sprite located at the given coordinates.
@@ -88,6 +88,23 @@ Parameter|Description
 ---|---
 int **`x`** | The x position of the sprite.
 int **`y`** = `0` | The y position of the sprite. Defaults to 0 (first row).
+
+### Sprite `GetSprite`
+```csharp
+public Sprite GetSprite(int x, int y = 0)
+```
+
+
+Get a Sprite representing the Texture2D at the x position (and optionally y position) on the sheet.
+NOTE: This function creates a new Sprite every time it is called, use DrawIndex() in a loop.
+
+
+**Returns:** A Sprite of the Texture2D located at the given coordinates.
+
+Parameter|Description
+---|---
+int **`x`** | The x position of the sprite.
+int **`y`** = `0` | The y position of the sprite.
 
 ### Texture2D `Draw`
 ```csharp

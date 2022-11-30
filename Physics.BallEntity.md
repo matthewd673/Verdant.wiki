@@ -2,7 +2,7 @@
 
 # class `BallEntity`
 ```csharp
-public class BallEntity : Entity
+public class BallEntity : PhysicsEntity
 ```
 
 
@@ -16,7 +16,7 @@ An Entity with a Ball body.
 ## Constructors
 ### public `BallEntity`
 ```csharp
-public BallEntity(RenderObject sprite, Vec2 position, float radius, float mass) : base(sprite, position, (int)(radius * 2), (int)(radius * 2))
+public BallEntity(RenderObject sprite, Vec2 position, float radius, float mass) : base(sprite, position, (int)(radius * 2), (int)(radius * 2), mass)
 ```
 
 
@@ -27,15 +27,10 @@ Parameter|Description
 ---|---
 RenderObject **`sprite`** | The Entity's sprite.
 Vec2 **`position`** | The position of the center of the Entity.
-float **`radius`** | The radius of the Entity's Ball. Also used to determine rendering width and height.
+float **`radius`** | The radius of the Entity's Ball. Also used to determine rendering width and height by default.
 float **`mass`** | The mass of the Entity's Body. 0 = infinite mass.
 
 ## Methods
-### void `InitializeBody`
-```csharp
-protected override void InitializeBody()
-```
-
 ### void `SimpleInput`
 ```csharp
 public void SimpleInput()

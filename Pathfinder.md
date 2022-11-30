@@ -101,7 +101,7 @@ List<PathCell> **`open`** | The list of currently-open cells.
 
 ### void `BuildPathMap`
 ```csharp
-public void BuildPathMap<T>(EntityManager entityManager) where T : Entity
+public void BuildPathMap<T>(EntityManager entityManager) where T : PhysicsEntity
 ```
 
 

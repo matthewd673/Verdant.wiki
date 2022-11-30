@@ -50,23 +50,8 @@
 
 [Debugging.SimpleStats](Debugging.SimpleStats)
 
-## Verdant.Networking
-[Networking.Client](Networking.Client)
-
-[Networking.NetworkEntity](Networking.NetworkEntity)
-
-[Networking.NetworkEntitySerializationSurrogate](Networking.NetworkEntitySerializationSurrogate)
-
-[Networking.NetworkManager](Networking.NetworkManager)
-
-[Networking.NetworkScene](Networking.NetworkScene)
-
-[Networking.Server](Networking.Server)
-
 ## Verdant.Physics
 [Physics.BallEntity](Physics.BallEntity)
-
-[Physics.Body](Physics.Body)
 
 [Physics.BoxEntity](Physics.BoxEntity)
 
@@ -76,7 +61,11 @@
 
 [Physics.CollisionData](Physics.CollisionData)
 
+[Physics.IKSegment](Physics.IKSegment)
+
 [Physics.Line](Physics.Line)
+
+[Physics.PhysicsEntity](Physics.PhysicsEntity)
 
 [Physics.PhysicsMath](Physics.PhysicsMath)
 
@@ -96,6 +85,8 @@
 [UI.UISlider](UI.UISlider)
 
 [UI.UISprite](UI.UISprite)
+
+[UI.UIStack](UI.UIStack)
 
 [UI.UIText](UI.UIText)
 

@@ -60,7 +60,7 @@ public bool Consume()
 If the Timer has reached its duration, reset the time and return true.
 
 
-**Returns:** Returnes true if the Timer has reached its duration. Otherwise, returns false.
+**Returns:** Returns true if the Timer has reached its duration. Otherwise, returns false.
 
 ### void `Reset`
 ```csharp
