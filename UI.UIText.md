@@ -16,6 +16,7 @@ public class UIText : UIElement
 |Text|The string displayed by the UIText.|
 |Font|The font used to draw the UIText.|
 |Color|The color of the text.|
+|BackgroundColor||
 |Width|The width of the current string rendered with the current SpriteFont.|
 |Height|The height (line spacing) of the current SpriteFont. Changing the string has no effect.|
 ## Constructors

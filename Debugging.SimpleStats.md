@@ -6,8 +6,14 @@ public static class SimpleStats
 ```
 
 **Navigate**
+- [Properties](#properties)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|TextColor||
+|BackgroundColor||
 ## Methods
 ### void `Render`
 ```csharp
@@ -30,4 +36,14 @@ Parameter|Description
 string **`text`**
 SpriteBatch **`spriteBatch`**
 SpriteFont **`font`**
+
+### void `UpdateField`
+```csharp
+public static void UpdateField(string fieldName, object value)
+```
+
+Parameter|Description
+---|---
+string **`fieldName`**
+object **`value`**
 

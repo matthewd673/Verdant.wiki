@@ -28,6 +28,7 @@ public class PhysicsEntity : Entity
 |Elasticity||
 |Trigger||
 |BodyColor||
+|Colliding||
 ## Constructors
 ### public `PhysicsEntity`
 ```csharp
@@ -56,6 +57,36 @@ public virtual void Move()
 
 Perform physics movement for the Body.
 
+
+### List<TPhysicsEntity> `GetColliding`
+```csharp
+public List<TPhysicsEntity> GetColliding<TPhysicsEntity>(bool includeTriggers = true, bool includeSolids = true) where TPhysicsEntity : PhysicsEntity
+```
+
+
+Get a list of all PhysicsEntities of a given type currently colliding with this Entity.
+
+
+**Returns:** A list containing all colliding Entities.
+
+Type Parameter|Description
+---|---
+**`TPhysicsEntity`** | The type of PhysicsEntity to check for.
+
+Parameter|Description
+---|---
+bool **`includeTriggers`** = `true` | Check against PhysicsEntities that are triggers.
+bool **`includeSolids`** = `true` | Check against PhysicsEntities that are not triggers.
+
+### List<PhysicsEntity> `GetColliding`
+```csharp
+public List<PhysicsEntity> GetColliding(bool includeTriggers = true, bool includeSolids = true)
+```
+
+Parameter|Description
+---|---
+bool **`includeTriggers`** = `true`
+bool **`includeSolids`** = `true`
 
 ### void `DrawBody`
 ```csharp

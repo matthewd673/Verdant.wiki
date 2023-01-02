@@ -12,12 +12,14 @@ public static class Renderer
 ## Properties
 |Property|Description|
 |---|---|
-|Camera||
+|ScreenWidth||
+|ScreenHeight||
 |Scale||
 |Cursor||
 |ShowCursor||
 |SortEntities||
 |GraphicsDevice||
+|RenderDuration||
 ## Methods
 ### Texture2D `GetPixel`
 ```csharp
@@ -59,7 +61,7 @@ int **`scale`** | The render scale.
 
 ### void `Render`
 ```csharp
-public static void Render(SpriteBatch spriteBatch, EntityManager entityManager, UIManager uiManager, bool visualizeBodies = false)
+public static void Render(SpriteBatch spriteBatch, Scene scene, bool visualizeBodies = false)
 ```
 
 
@@ -69,44 +71,60 @@ Render the current frame containing the elements in the provided managers.
 Parameter|Description
 ---|---
 SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
-EntityManager **`entityManager`** | The EntityManager to draw from.
-UIManager **`uiManager`** | The UIManager to draw from.
-bool **`visualizeBodies`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible or not.
-
-### void `Render`
-```csharp
-public static void Render(SpriteBatch spriteBatch, Scene scene, bool visualizeBodies = false)
-```
-
-
-Render the current frame containing the elements in the provided scene.
-
-
-Parameter|Description
----|---
-SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
-Scene **`scene`** | The Scene to draw from.
+Scene **`scene`**
 bool **`visualizeBodies`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible or not.
 
 ### void `DrawLine`
 ```csharp
-public static void DrawLine(SpriteBatch spriteBatch, Vec2 start, Vec2 end, Color color)
+public static void DrawLine(SpriteBatch spriteBatch, Camera camera, Vec2 start, Vec2 end, Color color)
 ```
 
 Parameter|Description
 ---|---
 SpriteBatch **`spriteBatch`**
+Camera **`camera`**
 Vec2 **`start`**
 Vec2 **`end`**
 Color **`color`**
 
-### Sprite `GenerateCircleSprite`
+### void `DrawRectangle`
 ```csharp
-public static Sprite GenerateCircleSprite(float radius, Color color)
+public static void DrawRectangle(SpriteBatch spriteBatch, Camera camera, Vec2 topLeft, Vec2 bottomRight, Color color)
 ```
 
 Parameter|Description
 ---|---
-float **`radius`**
+SpriteBatch **`spriteBatch`**
+Camera **`camera`**
+Vec2 **`topLeft`**
+Vec2 **`bottomRight`**
+Color **`color`**
+
+### Sprite `GenerateCircleSprite`
+```csharp
+public static Sprite GenerateCircleSprite(int radius, Color color)
+```
+
+
+Generate a (non-filled) circle Sprite with a given radius and color.
+
+
+Parameter|Description
+---|---
+int **`radius`** | The radius of the circle.
+Color **`color`** | The color of the circle.
+
+### void `DrawCircleSpritePoint`
+```csharp
+private static void DrawCircleSpritePoint(int x, int y, int rad, int diam, Color[] colorData, Color color)
+```
+
+Parameter|Description
+---|---
+int **`x`**
+int **`y`**
+int **`rad`**
+int **`diam`**
+Color[] **`colorData`**
 Color **`color`**
 

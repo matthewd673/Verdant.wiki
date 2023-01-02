@@ -16,7 +16,7 @@ public static class GameMath
 ## Methods
 ### float `AngleBetweenPoints`
 ```csharp
-public static float AngleBetweenPoints(Vec2 a, Vec2 target, bool easyAdjust = false)
+public static float AngleBetweenPoints(Vec2 a, Vec2 target)
 ```
 
 
@@ -29,7 +29,6 @@ Parameter|Description
 ---|---
 Vec2 **`a`** | The first point.
 Vec2 **`target`** | The second point.
-bool **`easyAdjust`** = `false` | If true, apply a useful adjustment (negate the angle and add PI/2) to the result automatically.
 
 ### Vec2 `Vec2FromAngle`
 ```csharp

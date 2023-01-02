@@ -13,10 +13,12 @@ public class EntityManager
 ## Properties
 |Property|Description|
 |---|---|
+|Scene||
 |CellSize||
 |EntityCount||
 |EntityUpdateCount||
 |PhysicsEntityUpdateCount||
+|UpdateDuration||
 ## Constructors
 ### public `EntityManager`
 ```csharp
@@ -74,6 +76,8 @@ public void RemoveEntity(Entity e)
 
 
 Remove an Entity from the list, and mark its manager as null.
+NOTE: In most cases (such as if Entities are removing themselves or others
+in the middle of an update) set Entity.ForRemoval = true instead.
 
 
 Parameter|Description
@@ -89,24 +93,15 @@ public void ApplyQueues()
 Force the Entities in the add and remove queues to be added/removed to the manager. DO NOT USE WITHIN UPDATE LOOP.
 
 
-### List<Entity> `GetAllEntities`
+### List<T> `GetAllEntities`
 ```csharp
-public List<Entity> GetAllEntities()
-```
-
-
-Get a list of all Entities currently in the manager.
-
-
-**Returns:** A list of all managed Entities.
-
-### List<T> `GetAllEntitiesOfType`
-```csharp
-public List<T> GetAllEntitiesOfType<T>() where T : Entity
+public List<T> GetAllEntities<T>() where T : Entity
 ```
 
 
 Get all Entities of a current type currently in the manager.
+NOTE: This call can be very expensive. Generally, GetEntitiesInBounds() or
+GetNearEntities() will be a better choice.
 
 
 **Returns:** A list of Entities of the given type in the manager.
@@ -115,24 +110,22 @@ Type Parameter|Description
 ---|---
 **`T`** | The type of Entity to search for.
 
-### List<Entity> `GetNearEntities`
+### List<Entity> `GetAllEntities`
 ```csharp
-public List<Entity> GetNearEntities(Entity e)
+public List<Entity> GetAllEntities()
 ```
 
 
-Get a list of all Entities near the given Entity. Check is performed in Entity's table cell and all neighboring cells.
+Get a list of all Entities currently in the manager.
+NOTE: This call can be very expensive. Generally, GetEntitiesInBounds() or
+GetNearEntities() will be a better choice.
 
 
-**Returns:** A list of all near Entities.
+**Returns:** A list of all managed Entities.
 
-Parameter|Description
----|---
-Entity **`e`** | The Entity to search near.
-
-### List<TEntity> `GetNearEntitiesOfType`
+### List<TEntity> `GetNearEntities`
 ```csharp
-public List<TEntity> GetNearEntitiesOfType<TEntity>(Entity e) where TEntity : Entity
+public List<TEntity> GetNearEntities<TEntity>(Entity e) where TEntity : Entity
 ```
 
 
@@ -149,48 +142,31 @@ Parameter|Description
 ---|---
 Entity **`e`** | The Entity to search near.
 
-### List<Entity> `GetEntitiesInBounds`
+### List<Entity> `GetNearEntities`
 ```csharp
-public List<Entity> GetEntitiesInBounds(float x, float y, int w, int h)
+public List<Entity> GetNearEntities(Entity e)
 ```
 
 
-Get a list of all Entities bounded by a given rectangle. Entities are guaranteed to be within 1 cell of the bounds, but may not actually fall inside the bounds.
+Get a list of all Entities near the given Entity.
+Check is performed in Entity's table cell and all neighboring cells.
 
 
-**Returns:** A list of all bounded Entities.
+**Returns:** A list of all near Entities.
 
 Parameter|Description
 ---|---
-float **`x`** | The x position of the rectangle.
-float **`y`** | The y position of the rectangle.
-int **`w`** | The width of the rectangle.
-int **`h`** | The height of the rectangle.
+Entity **`e`** | The Entity to search near.
 
-### List<Entity> `GetEntitiesInBounds`
+### List<TEntity> `GetEntitiesInBounds`
 ```csharp
-public List<Entity> GetEntitiesInBounds(Vec2 pos, int w, int h)
+public List<TEntity> GetEntitiesInBounds<TEntity>(float x, float y, int width, int height) where TEntity : Entity
 ```
 
 
-Get a list of all Entities bounded by a given rectangle. Entities are guaranteed to be within 1 cell of the bounds, but may not actually fall inside the bounds.
-
-
-**Returns:** A list of all bounded Entities.
-
-Parameter|Description
----|---
-Vec2 **`pos`** | The position of the rectangle.
-int **`w`** | The width of the rectangle.
-int **`h`** | The height of the rectangle.
-
-### List<TEntity> `GetEntitiesInBoundsOfType`
-```csharp
-public List<TEntity> GetEntitiesInBoundsOfType<TEntity>(float x, float y, int w, int h) where TEntity : Entity
-```
-
-
-Get a list of all Entities of a given type bounded by a given rectangle. Entities are guaranteed to be within 1 cell of the bounds, but may not actually fall inside the bounds.
+Get a list of all Entities of a given type bounded by a given rectangle.
+Entities are guaranteed to be within 1 cell of the bounds,
+but may not actually fall inside the bounds.
 
 
 **Returns:** A list of all bounded Entities.
@@ -203,16 +179,18 @@ Parameter|Description
 ---|---
 float **`x`** | The x position of the rectangle.
 float **`y`** | The y position of the rectangle.
-int **`w`** | The width of the rectangle.
-int **`h`** | The height of the rectangle.
+int **`width`** | The width of the rectangle.
+int **`height`** | The height of the rectangle.
 
-### List<TEntity> `GetEntitiesInBoundsOfType`
+### List<TEntity> `GetEntitiesInBounds`
 ```csharp
-public List<TEntity> GetEntitiesInBoundsOfType<TEntity>(Vec2 pos, int w, int h) where TEntity : Entity
+public List<TEntity> GetEntitiesInBounds<TEntity>(Vec2 pos, int width, int height) where TEntity : Entity
 ```
 
 
-Get a list of all Entities of a given type bounded by a given rectangle. Entities are guaranteed to be within 1 cell of the bounds, but may not actually fall inside the bounds.
+Get a list of all Entities of a given type bounded by a given rectangle.
+Entities are guaranteed to be within 1 cell of the bounds,
+but may not actually fall inside the bounds.
 
 
 **Returns:** A list of all bounded Entities.
@@ -224,92 +202,93 @@ Type Parameter|Description
 Parameter|Description
 ---|---
 Vec2 **`pos`** | The position of the rectangle.
-int **`w`** | The width of the rectangle.
-int **`h`** | The height of the rectangle.
+int **`width`** | The width of the rectangle.
+int **`height`** | The height of the rectangle.
 
-### List<Entity> `GetAllColliding`
+### List<Entity> `GetEntitiesInBounds`
 ```csharp
-public List<Entity> GetAllColliding(Entity e, bool onlyTriggers = false, bool onlySolids = false)
+public List<Entity> GetEntitiesInBounds(float x, float y, int width, int height)
 ```
 
 
-Get a list of all Entities currently colliding with the specified Entity.
+Get a list of all Entities bounded by a given rectangle.
+Entities are guaranteed to be within 1 cell of the bounds,
+but may not actually fall inside the bounds.
 
 
-**Returns:** A list containing all colliding Entities.
+**Returns:** A list of all bounded Entities.
 
 Parameter|Description
 ---|---
-Entity **`e`** | The Entity used to check collisions. By default, all of the Entity's colliders will be checked.
-bool **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
-bool **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
+float **`x`** | The x position of the rectangle.
+float **`y`** | The y position of the rectangle.
+int **`width`** | The width of the rectangle.
+int **`height`** | The height of the rectangle.
 
-### List<TEntity> `GetAllCollidingOfType`
+### List<Entity> `GetEntitiesInBounds`
 ```csharp
-public List<TEntity> GetAllCollidingOfType<TEntity>(Entity e, bool onlyTriggers = false, bool onlySolids = false) where TEntity : PhysicsEntity
+public List<Entity> GetEntitiesInBounds(Vec2 pos, int width, int height)
 ```
 
 
-Get a list of all PhysicsEntities of a given type currently colliding with the specified Entity.
+Get a list of all Entities bounded by a given rectangle.
+Entities are guaranteed to be within 1 cell of the bounds,
+but may not actually fall inside the bounds.
 
 
-**Returns:** A list containing all colliding Entities.
-
-Type Parameter|Description
----|---
-**`TEntity`** | The type of PhysicsEntity to check for.
+**Returns:** A list of all bounded Entities.
 
 Parameter|Description
 ---|---
-Entity **`e`** | The PhysicsEntity used to check collisions against.
-bool **`onlyTriggers`** = `false` | If true, only PhysicsEntities marked as triggers will be checked.
-bool **`onlySolids`** = `false` | If true, only PhysicsEntities not marked as triggers will be checked.
+Vec2 **`pos`** | The position of the rectangle.
+int **`width`** | The width of the rectangle.
+int **`height`** | The height of the rectangle.
 
-### List<PhysicsEntity> `CheckRectCollisions`
+### List<TPhysicsEntity> `CheckRectCollisions`
 ```csharp
-public List<PhysicsEntity> CheckRectCollisions(float x, float y, int w, int h, bool onlyTriggers = false, bool onlySolids = false, List<PhysicsEntity> ignoreList = null)
+public List<TPhysicsEntity> CheckRectCollisions<TPhysicsEntity>(float x, float y, int width, int height, bool includeTriggers = false, bool includeSolids = true, List<TPhysicsEntity> ignoreList = null) where TPhysicsEntity : PhysicsEntity
 ```
 
 
-Get a list of all Entities intersecting with a given rectangle.
-
-
-**Returns:** A list of all colliding PhysicsEntities of the given type.
-
-Parameter|Description
----|---
-float **`x`** | The x coordinate of the rectangle.
-float **`y`** | The y coordinate of the rectangle.
-int **`w`** | The width of the rectangle.
-int **`h`** | The height of the rectangle.
-bool **`onlyTriggers`** = `false` | If true, only PhysicsEntities marked as triggers will be checked.
-bool **`onlySolids`** = `false` | If true, only PhysicsEntities not marked as triggers will be checked.
-List<PhysicsEntity> **`ignoreList`** = `null` | A list of PhysicsEntities to exclude from the check.
-
-### List<TEntity> `CheckRectCollisionsWithType`
-```csharp
-public List<TEntity> CheckRectCollisionsWithType<TEntity>(float x, float y, int w, int h, bool onlyTriggers = false, bool onlySolids = false, List<TEntity> ignoreList = null) where TEntity : PhysicsEntity
-```
-
-
-Get a list of all Entities of a given type intersecting with a given rectangle.
+Get a list of all PhysicsEntities of a given type intersecting with a given rectangle.
 
 
 **Returns:** A list of all colliding Entities of the given type.
 
 Type Parameter|Description
 ---|---
-**`TEntity`** | The type of Entity to check for.
+**`TPhysicsEntity`** | The type of Entity to check for.
 
 Parameter|Description
 ---|---
 float **`x`** | The x coordinate of the rectangle.
 float **`y`** | The y coordinate of the rectangle.
-int **`w`** | The width of the rectangle.
-int **`h`** | The height of the rectangle.
-bool **`onlyTriggers`** = `false` | If true, only Colliders marked as triggers will be checked.
-bool **`onlySolids`** = `false` | If true, only Colliders not marked as triggers will be checked.
-List<TEntity> **`ignoreList`** = `null` | A list of all Entities to exclude from the check.
+int **`width`** | The width of the rectangle.
+int **`height`** | The height of the rectangle.
+bool **`includeTriggers`** = `false` | Check against PhysicsEntities that are triggers.
+bool **`includeSolids`** = `true` | Check against PhysicsEntities that are not triggers.
+List<TPhysicsEntity> **`ignoreList`** = `null` | A list of all Entities to exclude from the check.
+
+### List<PhysicsEntity> `CheckRectCollisions`
+```csharp
+public List<PhysicsEntity> CheckRectCollisions(float x, float y, int width, int height, bool includeTriggers = false, bool includeSolids = true, List<PhysicsEntity> ignoreList = null)
+```
+
+
+Get a list of all PhysicsEntities intersecting with a given rectangle.
+
+
+**Returns:** A list of all colliding Entities of the given type.
+
+Parameter|Description
+---|---
+float **`x`** | The x coordinate of the rectangle.
+float **`y`** | The y coordinate of the rectangle.
+int **`width`** | The width of the rectangle.
+int **`height`** | The height of the rectangle.
+bool **`includeTriggers`** = `false` | Check against PhysicsEntities that are triggers.
+bool **`includeSolids`** = `true` | Check against PhysicsEntities that are not triggers.
+List<PhysicsEntity> **`ignoreList`** = `null` | A list of all Entities to exclude from the check.
 
 ### void `MoveEntityCell`
 ```csharp
@@ -348,20 +327,16 @@ List<Entity> **`updateList`** | The list of Entities to update.
 
 ### void `Update`
 ```csharp
-public void Update(UpdateMode updateMode = UpdateMode.All)
+public void Update()
 ```
 
 
 Update the EntityManager.
 
 
-Parameter|Description
----|---
-UpdateMode **`updateMode`** = `UpdateMode.All` | The UpdateMode to use.
-
 ### Vec2Int `GetCellFromKey`
 ```csharp
-public Vec2Int GetCellFromKey(string key)
+public static Vec2Int GetCellFromKey(string key)
 ```
 
 
@@ -376,7 +351,7 @@ string **`key`** | The key value.
 
 ### string `GetKeyFromCell`
 ```csharp
-public string GetKeyFromCell(int x, int y)
+public static string GetKeyFromCell(int x, int y)
 ```
 
 
@@ -392,7 +367,7 @@ int **`y`** | The cell y.
 
 ### string `GetKeyFromCell`
 ```csharp
-public string GetKeyFromCell(Vec2Int cell)
+public static string GetKeyFromCell(Vec2Int cell)
 ```
 
 

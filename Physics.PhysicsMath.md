@@ -2,7 +2,7 @@
 
 # class `PhysicsMath`
 ```csharp
-public static class PhysicsMath
+internal static class PhysicsMath
 ```
 
 **Navigate**

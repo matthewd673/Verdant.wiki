@@ -21,8 +21,6 @@
 
 [ParticleSystem](ParticleSystem)
 
-[Pathfinder](Pathfinder)
-
 [Renderer](Renderer)
 
 [RenderObject](RenderObject)
@@ -64,6 +62,8 @@
 [Physics.IKSegment](Physics.IKSegment)
 
 [Physics.Line](Physics.Line)
+
+[Physics.Pathfinder](Physics.Pathfinder)
 
 [Physics.PhysicsEntity](Physics.PhysicsEntity)
 

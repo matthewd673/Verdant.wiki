@@ -1,4 +1,4 @@
-**Namespace:** Verdant
+**Namespace:** Verdant.Physics
 
 # class `Pathfinder`
 ```csharp
@@ -19,7 +19,7 @@ public class Pathfinder
 ## Constructors
 ### public `Pathfinder`
 ```csharp
-public Pathfinder(int cellW, int cellH, int maxSeekDistance)
+public Pathfinder(int cellWidth, int cellHeight, int maxSeekDistance)
 ```
 
 
@@ -28,14 +28,14 @@ Initialize a new Pathfinder.
 
 Parameter|Description
 ---|---
-int **`cellW`** | The width of each cell.
-int **`cellH`** | The height of each cell.
+int **`cellWidth`** | The width of each cell.
+int **`cellHeight`** | The height of each cell.
 int **`maxSeekDistance`** | The maximum distance between a walker and target before the walker stops trying to pathfind. Checked in UpdatePath.
 
 ## Methods
-### List<Vec2> `UpdatePath`
+### List<Vec2> `FindPath`
 ```csharp
-public List<Vec2> UpdatePath(Entity walker, Entity target, Shape walkerCollider, Shape targetCollider)
+public List<Vec2> FindPath(Entity walker, Entity target, Shape walkerCollider, Shape targetCollider)
 ```
 
 
@@ -51,16 +51,26 @@ Entity **`target`** | The target Entity.
 Shape **`walkerCollider`** | The specific Collider on the walker Entity to check against.
 Shape **`targetCollider`** | The specific Collider on the target Entity to check against.
 
-### List<PathCell> `FindPath`
+### List<Vec2> `FindPath`
 ```csharp
-List<PathCell> FindPath(Shape walkerCollider, Shape targetCollider)
+public List<Vec2> FindPath(PhysicsEntity walker, PhysicsEntity target)
+```
+
+Parameter|Description
+---|---
+PhysicsEntity **`walker`**
+PhysicsEntity **`target`**
+
+### List<Vec2> `GeneratePath`
+```csharp
+List<Vec2> GeneratePath(Shape walkerCollider, Shape targetCollider)
 ```
 
 
 Find a path between the origin and the target goal.
 
 
-**Returns:** A list of all PathCells in the path (closest point to target at index 0).
+**Returns:** A list of all points in the path (where [0] is the target's current tile). Points are marked as the center of a PathCell.
 
 Parameter|Description
 ---|---
@@ -69,7 +79,7 @@ Shape **`targetCollider`**
 
 ### int `CalculateH`
 ```csharp
-int CalculateH(PathCell cell, PathCell goal)
+private static int CalculateH(PathCell cell, PathCell goal)
 ```
 
 
@@ -116,9 +126,19 @@ Parameter|Description
 ---|---
 EntityManager **`entityManager`** | The EntityManager to search for obstacles within.
 
+### bool `IsOpen`
+```csharp
+public bool IsOpen(float x, float y)
+```
+
+Parameter|Description
+---|---
+float **`x`**
+float **`y`**
+
 ### void `Visualize`
 ```csharp
-public void Visualize(Microsoft.Xna.Framework.Graphics.SpriteBatch spriteBatch)
+public void Visualize(Microsoft.Xna.Framework.Graphics.SpriteBatch spriteBatch, Camera camera)
 ```
 
 
@@ -128,6 +148,7 @@ For debugging. Draw a grid visualizing all PathCells (white = walkable).
 Parameter|Description
 ---|---
 Microsoft.Xna.Framework.Graphics.SpriteBatch **`spriteBatch`** | The SpriteBatch to use when drawing.
+Camera **`camera`**
 
 ---
 
@@ -141,7 +162,17 @@ PathCell represents a single cell used by the A* algorithm as implemented in Pat
 
 
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
+## Properties
+|Property|Description|
+|---|---|
+|X||
+|Y||
+|F||
+|G||
+|H||
+|Parent||
 ## Constructors
 ### public `PathCell`
 ```csharp

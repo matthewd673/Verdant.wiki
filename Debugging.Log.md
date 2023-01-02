@@ -11,7 +11,7 @@ public static class Log
 ## Methods
 ### void `WriteLine`
 ```csharp
-public static void WriteLine(string message)
+public static void WriteLine(object value)
 ```
 
 
@@ -20,5 +20,5 @@ Send a string to the LogConsole. If the game is not currently connected to the L
 
 Parameter|Description
 ---|---
-string **`message`** | 
+object **`value`**
 

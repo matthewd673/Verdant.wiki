@@ -22,7 +22,7 @@ public class Entity
 |Height||
 |HalfWidth||
 |HalfHeight||
-|SetZIndexToBase||
+|ZIndexMode|The method by which to update the ZIndex.|
 |ZIndex|The z-index, used for sorting and depth-based rendering.|
 |ForRemoval|Determines if the Entity should be removed at the end of thenext update loop.|
 ## Constructors

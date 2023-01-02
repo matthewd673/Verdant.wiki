@@ -44,3 +44,14 @@ public void CalculateVertices()
 Update the Rectangle's vertices according to the current position and rotation.
 
 
+### void `Draw`
+```csharp
+public override void Draw(SpriteBatch spriteBatch, Camera camera, Color color)
+```
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`**
+Camera **`camera`**
+Color **`color`**
+

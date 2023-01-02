@@ -2,24 +2,17 @@
 
 # class `Camera`
 ```csharp
-public class Camera
+public class Camera : Entity
 ```
 
 **Navigate**
-- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
-## Properties
-|Property|Description|
-|---|---|
-|Position||
-|Width||
-|Height||
 ## Constructors
 ### public `Camera`
 ```csharp
-public Camera(int w, int h)
+public Camera(int width, int height) : base(RenderObject.None, new Vec2(), width, height)
 ```
 
 
@@ -28,12 +21,12 @@ Initialize a new Camera.
 
 Parameter|Description
 ---|---
-int **`w`** | The width of the screen.
-int **`h`** | The height of the screen.
+int **`width`** | The width of the screen.
+int **`height`** | The height of the screen.
 
 ### public `Camera`
 ```csharp
-public Camera(Vec2 pos, int w, int h)
+public Camera(Vec2 position, int width, int height) : base(RenderObject.None, position, width, height)
 ```
 
 
@@ -42,32 +35,32 @@ Initialize a new Camera.
 
 Parameter|Description
 ---|---
-Vec2 **`pos`** | The initial position of the Camera.
-int **`w`** | The width of the screen.
-int **`h`** | The height of the screen.
+Vec2 **`position`** | The initial position of the Camera.
+int **`width`** | The width of the screen.
+int **`height`** | The height of the screen.
 
 ## Methods
 ### void `Update`
 ```csharp
-public void Update()
+public override void Update()
 ```
 
 
 Update the Camera, performing any animated effects (such as screen shake).
 
 
-### void `CenterOnEntity`
+### void `CenterOnPoint`
 ```csharp
-public void CenterOnEntity(Entity e)
+public void CenterOnPoint(Vec2 point)
 ```
 
 
-Position the Camera so that the given Entity is in the center of the frame.
+Position the Camera so that the given world point is in the center of the view.
 
 
 Parameter|Description
 ---|---
-Entity **`e`** | The Entity to center on.
+Vec2 **`point`** | The point to center on.
 
 ### Vec2 `ScreenToWorldPos`
 ```csharp
@@ -137,7 +130,7 @@ public Rectangle GetRenderBounds(float x, float y, int w, int h)
 ```
 
 
-Given rectangular dimensions, calculate the Rectangle bounds to render at through the Camera.
+Given rectangular dimensions in world-space, return the rectangle's on-screen bounds.
 
 
 **Returns:** A Rectangle representing the proper rendering bounds for the given coordinates.

@@ -55,3 +55,8 @@ object **`obj`**
 public override int GetHashCode()
 ```
 
+### string `ToString`
+```csharp
+public override string ToString()
+```
+

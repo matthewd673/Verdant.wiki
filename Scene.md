@@ -15,8 +15,10 @@ public class Scene
 |---|---|
 |ID||
 |Manager||
+|Camera||
 |EntityManager||
 |UIManager||
+|DeltaTime||
 ## Constructors
 ### public `Scene`
 ```csharp
@@ -43,10 +45,14 @@ Perform basic initialization of the scene (create an EntityManager and UIManager
 
 ### void `Update`
 ```csharp
-public virtual void Update()
+public virtual void Update(GameTime gameTime)
 ```
 
 
 Perform the basic update loop. Update all managers in the scene, and the InputHandler.
+The MonoGame GameTime
 
+Parameter|Description
+---|---
+GameTime **`gameTime`** | The MonoGame GameTime
 

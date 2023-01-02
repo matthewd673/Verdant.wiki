@@ -7,6 +7,8 @@ internal class Line : Shape
 
 **Navigate**
 - [Constructors](#constructors)
+- [Methods](#methods)
+
 ## Constructors
 ### public `Line`
 ```csharp
@@ -23,4 +25,16 @@ float **`x1`** | The X component of the Line's start position.
 float **`y1`** | The Y component of the Line's start position.
 float **`x2`** | The X component of the Line's end position.
 float **`y2`** | The Y component of the Line's end position.
+
+## Methods
+### void `Draw`
+```csharp
+public override void Draw(SpriteBatch spriteBatch, Camera camera, Color color)
+```
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`**
+Camera **`camera`**
+Color **`color`**
 
