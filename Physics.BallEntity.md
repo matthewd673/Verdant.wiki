@@ -37,7 +37,7 @@ public void SimpleInput()
 ```
 
 
-Move according to WASD input. A basic template.
+Move according to WASD input.
 
 
 ### void `Draw`

@@ -13,9 +13,9 @@ public class Pathfinder
 ## Properties
 |Property|Description|
 |---|---|
-|MaxSeekDistance||
-|MaxSearchCells||
-|LastGoalPosition||
+|MaxSeekDistance|The maximum distance from walker to target that the walker will seek to traverse.|
+|MaxSearchCells|The maximum number of cells that may be searched when pathfinding.|
+|LastGoalPosition|The last goal point that a walker attempted to reach.|
 ## Constructors
 ### public `Pathfinder`
 ```csharp
@@ -35,11 +35,11 @@ int **`maxSeekDistance`** | The maximum distance between a walker and target bef
 ## Methods
 ### List<Vec2> `FindPath`
 ```csharp
-public List<Vec2> FindPath(Entity walker, Entity target, Shape walkerCollider, Shape targetCollider)
+public List<Vec2> FindPath(Entity walker, Entity target, Shape walkerCollider, Shape targetCollider, int maxSeekDistance = -1)
 ```
 
 
-Generate a new path on the current path map with the specified walker and target Entities.
+Generate a new path on the current map with the specified walker and target Entities.
 
 
 **Returns:** A list of Vec2 points on the path (points are at the center of each PathCell, closest point to walker at index 0).
@@ -48,18 +48,26 @@ Parameter|Description
 ---|---
 Entity **`walker`** | The walker Entity.
 Entity **`target`** | The target Entity.
-Shape **`walkerCollider`** | The specific Collider on the walker Entity to check against.
-Shape **`targetCollider`** | The specific Collider on the target Entity to check against.
+Shape **`walkerCollider`** | The specific physics Component on the walker Entity to check against.
+Shape **`targetCollider`** | The specific physics Component on the target Entity to check against.
+int **`maxSeekDistance`** = `-1` | The maximum distance from walker to target that the walker will seek to traverse. If omitted, the default MaxSeekDistance will be used.
 
 ### List<Vec2> `FindPath`
 ```csharp
-public List<Vec2> FindPath(PhysicsEntity walker, PhysicsEntity target)
+public List<Vec2> FindPath(PhysicsEntity walker, PhysicsEntity target, int maxSeekDistance = -1)
 ```
+
+
+Generate a new path on the current map with the specified walker and target Entities.
+
+
+**Returns:** A list of Vec2 points on the path (points are at the center of each PathCell, closest point to walker at index 0).
 
 Parameter|Description
 ---|---
-PhysicsEntity **`walker`**
-PhysicsEntity **`target`**
+PhysicsEntity **`walker`** | The walker Entity.
+PhysicsEntity **`target`** | The target Entity.
+int **`maxSeekDistance`** = `-1` | The maximum distance from walker to target that the walker will seek to traverse. If omitted, the default MaxSeekDistance will be used.
 
 ### List<Vec2> `GeneratePath`
 ```csharp
@@ -131,10 +139,14 @@ EntityManager **`entityManager`** | The EntityManager to search for obstacles wi
 public bool IsOpen(float x, float y)
 ```
 
+
+Check if the cell at a given point is open (can be traversed).
+
+
 Parameter|Description
 ---|---
-float **`x`**
-float **`y`**
+float **`x`** | The x coordinate.
+float **`y`** | The y coordinate.
 
 ### void `Visualize`
 ```csharp

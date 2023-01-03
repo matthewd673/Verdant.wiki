@@ -15,7 +15,7 @@ public class Rectangle : Shape
 |---|---|
 |Length||
 |Width||
-|Angle||
+|Angle|The angle of the Rectangle's rotation.|
 ## Constructors
 ### public `Rectangle`
 ```csharp

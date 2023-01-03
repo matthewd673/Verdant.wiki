@@ -12,23 +12,27 @@ public static class SimpleStats
 ## Properties
 |Property|Description|
 |---|---|
-|TextColor||
-|BackgroundColor||
+|TextColor|The text color stats will be written in.|
+|BackgroundColor|The color of the background behind stats text.|
 ## Methods
 ### void `Render`
 ```csharp
 public static void Render(Scene scene, SpriteBatch spriteBatch, SpriteFont font)
 ```
 
+
+Draw the SimpleStats output
+
+
 Parameter|Description
 ---|---
-Scene **`scene`**
-SpriteBatch **`spriteBatch`**
-SpriteFont **`font`**
+Scene **`scene`** | The current scene.
+SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
+SpriteFont **`font`** | The font to render with.
 
 ### void `WriteToScreen`
 ```csharp
-static void WriteToScreen(string text, SpriteBatch spriteBatch, SpriteFont font)
+private static void WriteToScreen(string text, SpriteBatch spriteBatch, SpriteFont font)
 ```
 
 Parameter|Description
@@ -42,8 +46,12 @@ SpriteFont **`font`**
 public static void UpdateField(string fieldName, object value)
 ```
 
+
+Update the value of a custom field on the SimpleStats output. If the field has not been referenced before, it will be created.
+
+
 Parameter|Description
 ---|---
-string **`fieldName`**
-object **`value`**
+string **`fieldName`** | The name of the field. Updating a field of the same name will overwrite the old value.
+object **`value`** | The value of the field to be output.
 

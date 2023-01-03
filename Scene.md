@@ -22,7 +22,7 @@ public class Scene
 ## Constructors
 ### public `Scene`
 ```csharp
-public Scene(int id)
+public Scene(string id)
 ```
 
 
@@ -31,7 +31,7 @@ Create a new Scene. It will not be initialized immediately.
 
 Parameter|Description
 ---|---
-int **`id`** | The ID of the Scene. Two Scenes in the same Manager cannot have the same ID.
+string **`id`** | The ID of the Scene. Two Scenes in the same Manager cannot have the same ID.
 
 ## Methods
 ### void `Initialize`

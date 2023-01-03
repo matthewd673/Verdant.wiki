@@ -13,12 +13,13 @@ public class Timer
 ## Properties
 |Property|Description|
 |---|---|
-|Time||
-|Duration||
+|Running|Shows if the Timer is currently running.|
+|ElapsedTime|The milliseconds that have elapsed since the Timer has started.|
+|Duration|The duration the Timer runs for.|
 ## Constructors
 ### public `Timer`
 ```csharp
-public Timer(int duration, int startingTime = 0)
+public Timer(float duration, TimerCallback callback, float startingTime = 0)
 ```
 
 
@@ -27,40 +28,59 @@ Initialize a new Timer.
 
 Parameter|Description
 ---|---
-int **`duration`** | The duration of the Timer (number of frames).
-int **`startingTime`** = `0`
+float **`duration`** | The duration of the Timer (milliseconds).
+TimerCallback **`callback`**
+float **`startingTime`** = `0` | The time value to start the Timer at.
 
 ## Methods
+### void `TickAll`
+```csharp
+static internal void TickAll(float deltaTime)
+```
+
+Parameter|Description
+---|---
+float **`deltaTime`**
+
 ### void `Tick`
 ```csharp
-public void Tick()
+internal void Tick(float deltaTime)
 ```
 
 
-Increase the recorded time of the Timer (mark the passage of a frame).
+Increase the recorded time of the Timer. When Timer.Start() is called, the current Scene will tick this timer automatically.
+The Scene's DeltaTime value.
 
+Parameter|Description
+---|---
+float **`deltaTime`** | The Scene's DeltaTime value.
 
-### bool `Check`
+### void `Start`
 ```csharp
-public bool Check()
+public void Start()
 ```
 
 
-Check if the Timer has reached its duration.
+Start the Timer.
 
 
-**Returns:** Returns true if the current time is greater than or equal to the duration.
-
-### bool `Consume`
+### void `Stop`
 ```csharp
-public bool Consume()
+public void Stop()
 ```
 
 
-If the Timer has reached its duration, reset the time and return true.
+Stop the Timer. Its elapsed time will not be reset.
 
 
-**Returns:** Returns true if the Timer has reached its duration. Otherwise, returns false.
+### void `Consume`
+```csharp
+public void Consume()
+```
+
+
+If the Timer has reached its duration, reset the time and trigger the callback.
+
 
 ### void `Reset`
 ```csharp
@@ -68,6 +88,6 @@ public void Reset()
 ```
 
 
-Reset the Timer's current time.
+Reset the Timer's current time. If the Timer is running, it will continue running.
 
 

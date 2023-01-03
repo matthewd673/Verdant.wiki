@@ -13,21 +13,21 @@ public class PhysicsEntity : Entity
 ## Properties
 |Property|Description|
 |---|---|
-|Components||
-|Position||
-|Mass||
+|Components|The Shapes that make up the PhysicsEntity's collider.|
+|Position|The position of the PhysicsEntity (the center of its first Shape component).|
+|Mass|The mass of the PhysicsEntity.|
 |InvMass||
-|Inertia||
+|Inertia|The inertia of the PhysicsEntity, calculated from mass.|
 |InvInertia||
-|Velocity||
-|Acceleration||
-|Speed||
-|Friction||
-|AngleSpeed||
-|AngleFriction||
-|Elasticity||
-|Trigger||
-|BodyColor||
+|Velocity|The velocity of the PhysicsEntity.|
+|Acceleration|The acceleration of the PhysicsEntity.|
+|Speed|The speed multiplier applied to acceleration when the PhysicsEntity moves.|
+|Friction|The friction of the PhysicsEntity.|
+|AngleSpeed|The speed at which the PhysicsEntity is currently rotating.|
+|AngleFriction|The friction of the PhysicsEntity's rotation.|
+|Elasticity|The elasticity of the PhysicsEntity when a collision is resolved.|
+|Trigger|Determines if the PhysicsEntity is a trigger. Collisions with triggers will not be resolved, but will still be registered.|
+|BodyColor|The color to render the PhysicsEntity's Shape components when visualizing bodies.|
 |Colliding||
 ## Constructors
 ### public `PhysicsEntity`
@@ -75,18 +75,22 @@ Type Parameter|Description
 
 Parameter|Description
 ---|---
-bool **`includeTriggers`** = `true` | Check against PhysicsEntities that are triggers.
-bool **`includeSolids`** = `true` | Check against PhysicsEntities that are not triggers.
+bool **`includeTriggers`** = `true` | Include PhysicsEntities that are triggers.
+bool **`includeSolids`** = `true` | Include PhysicsEntities that are not triggers.
 
 ### List<PhysicsEntity> `GetColliding`
 ```csharp
 public List<PhysicsEntity> GetColliding(bool includeTriggers = true, bool includeSolids = true)
 ```
 
+
+Get a list of all PhysicsEntities currently colliding with this Entity.
+
+
 Parameter|Description
 ---|---
-bool **`includeTriggers`** = `true`
-bool **`includeSolids`** = `true`
+bool **`includeTriggers`** = `true` | Include PhysicsEntities that are triggers.
+bool **`includeSolids`** = `true` | Include PhysicsEntities that are not triggers.
 
 ### void `DrawBody`
 ```csharp

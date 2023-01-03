@@ -109,6 +109,8 @@ public static Sprite GenerateCircleSprite(int radius, Color color)
 Generate a (non-filled) circle Sprite with a given radius and color.
 
 
+**Returns:** A Sprite with the circle raster.
+
 Parameter|Description
 ---|---
 int **`radius`** | The radius of the circle.
