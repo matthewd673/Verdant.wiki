@@ -6,7 +6,7 @@ public class BallEntity : PhysicsEntity
 ```
 
 
-An Entity with a Ball body.
+An Entity with a Circle body.
 
 
 **Navigate**

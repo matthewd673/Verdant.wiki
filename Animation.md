@@ -14,7 +14,7 @@ public class Animation : RenderObject
 ## Properties
 |Property|Description|
 |---|---|
-|Looping||
+|Looping|Determines if the Animation should loop indefinitely or only play once.|
 ## Structs
 ### struct `FrameSet`
 ```csharp

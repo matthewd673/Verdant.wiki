@@ -5,6 +5,10 @@
 public static class InputHandler
 ```
 
+
+InputHandler contains current and previous input states, as well as helper functions to read input more easily.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Methods](#methods)
@@ -12,13 +16,13 @@ public static class InputHandler
 ## Properties
 |Property|Description|
 |---|---|
-|KeyboardState||
-|PreviousKeyboardState||
-|MouseState||
-|PreviousMouseState||
-|MouseX||
-|MouseY||
-|MousePosition||
+|KeyboardState|The current KeyboardState.|
+|PreviousKeyboardState|The KeyboardState on the previous frame.|
+|MouseState|The current MouseState.|
+|PreviousMouseState|The MouseState on the previous frame.|
+|MouseX|The X coordinate of the mouse on the screen.|
+|MouseY|The Y coordinate of the mouse on the screen.|
+|MousePosition|The current position of the mouse on the screen.|
 ## Methods
 ### void `Update`
 ```csharp

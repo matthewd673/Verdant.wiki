@@ -12,7 +12,7 @@ public static class GameMath
 ## Properties
 |Property|Description|
 |---|---|
-|Random||
+|Random|The global Random instance, used by any internal random number generation.|
 ## Methods
 ### float `AngleBetweenPoints`
 ```csharp

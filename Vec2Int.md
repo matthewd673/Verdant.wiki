@@ -5,6 +5,10 @@
 public class Vec2Int
 ```
 
+
+A 2D vector data type that stores only integer values.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

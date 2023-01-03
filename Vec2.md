@@ -5,6 +5,10 @@
 public class Vec2
 ```
 
+
+A 2D vector data type.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

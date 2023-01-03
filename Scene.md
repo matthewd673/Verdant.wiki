@@ -13,12 +13,12 @@ public class Scene
 ## Properties
 |Property|Description|
 |---|---|
-|ID||
-|Manager||
-|Camera||
-|EntityManager||
-|UIManager||
-|DeltaTime||
+|ID|The ID of the Scene within its manager.|
+|Manager|The SceneManager that manages the Scene.|
+|Camera|The Camera used to render the Scene.|
+|EntityManager|The EntityManager controlled by the Scene.|
+|UIManager|The UIManager controlled by the Scene.|
+|DeltaTime|The last Update call delta time (based on frame rate). This is not representative of the amount of time the Update call actually took to compute.|
 ## Constructors
 ### public `Scene`
 ```csharp

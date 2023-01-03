@@ -17,9 +17,9 @@ public class Entity
 |Key|The key of the Entity within the manager's hash table.|
 |PreviousKey|The key of the Entity at the end of the last update.|
 |Sprite|The RenderObject used to draw this Entity.|
-|Position||
+|Position|The position (center) of the Entity.|
 |Width|The draw width of the Entity.|
-|Height||
+|Height|The draw height of the Entity.|
 |HalfWidth||
 |HalfHeight||
 |ZIndexMode|The method by which to update the ZIndex.|

@@ -13,12 +13,12 @@ public class EntityManager
 ## Properties
 |Property|Description|
 |---|---|
-|Scene||
-|CellSize||
-|EntityCount||
-|EntityUpdateCount||
-|PhysicsEntityUpdateCount||
-|UpdateDuration||
+|Scene|The Scene that this EntityManager belongs to.|
+|CellSize|The width and height of each cell in the internal Entity table.|
+|EntityCount|The number of Entities currently managed by the EntityManager.|
+|EntityUpdateCount|The number of Entities updated in the last Update call.|
+|PhysicsEntityUpdateCount|The number of PhysicsEntities update in the last physics loop (within the last Update call).|
+|UpdateDuration|The duration (in milliseconds) of the last Update call.|
 ## Constructors
 ### public `EntityManager`
 ```csharp
@@ -305,7 +305,7 @@ Entity **`e`** | The Entity to move.
 
 ### void `PhysicsLoop`
 ```csharp
-protected void PhysicsLoop(List<PhysicsEntity> updateList)
+private void PhysicsLoop(List<PhysicsEntity> updateList)
 ```
 
 Parameter|Description

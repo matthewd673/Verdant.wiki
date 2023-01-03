@@ -30,7 +30,7 @@ Parameter|Description
 ---|---
 int **`cellWidth`** | The width of each cell.
 int **`cellHeight`** | The height of each cell.
-int **`maxSeekDistance`** | The maximum distance between a walker and target before the walker stops trying to pathfind. Checked in UpdatePath.
+int **`maxSeekDistance`** | The maximum distance between a walker and target before the walker stops trying to pathfind.
 
 ## Methods
 ### List<Vec2> `FindPath`

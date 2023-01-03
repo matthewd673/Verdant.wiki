@@ -13,9 +13,9 @@ public class SceneManager
 ## Properties
 |Property|Description|
 |---|---|
-|ActiveScene||
-|HasActive||
-|ActiveID||
+|ActiveScene|The Scene currently active.|
+|HasActive|Determines if the SceneManager has an active Scene currently.|
+|ActiveID|The ID of the Scene currently active.|
 ## Constructors
 ### public `SceneManager`
 ```csharp
