@@ -5,6 +5,10 @@
 public class Rectangle : Shape
 ```
 
+
+A rectangle shape, which can rotate.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

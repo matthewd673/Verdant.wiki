@@ -5,6 +5,10 @@
 public static class GameMath
 ```
 
+
+A collection of helpful math functions.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Methods](#methods)

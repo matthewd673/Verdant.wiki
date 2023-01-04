@@ -5,6 +5,10 @@
 internal class Line : Shape
 ```
 
+
+A line shape.
+
+
 **Navigate**
 - [Constructors](#constructors)
 - [Methods](#methods)

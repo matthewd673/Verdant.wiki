@@ -5,6 +5,10 @@
 public class SpriteSheet : RenderObject
 ```
 
+
+A RenderObject that stores an entire texture sheet, indexed by X,Y coordinates.
+
+
 **Navigate**
 - [Constructors](#constructors)
 - [Methods](#methods)

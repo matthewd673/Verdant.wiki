@@ -5,6 +5,10 @@
 internal class Circle : Shape
 ```
 
+
+A circle shape.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

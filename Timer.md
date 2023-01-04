@@ -5,6 +5,10 @@
 public class Timer
 ```
 
+
+Counts milliseconds and triggers a callback when its finished.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

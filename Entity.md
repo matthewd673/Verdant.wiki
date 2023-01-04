@@ -5,6 +5,10 @@
 public class Entity
 ```
 
+
+An object within the game world, to be extended for every type of object in the game.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

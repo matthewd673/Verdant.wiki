@@ -5,6 +5,10 @@
 public class PhysicsEntity : Entity
 ```
 
+
+An Entity with collider and additional physical properties, which can collide with other PhysicsEntities and be simulated by the EntityManager.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

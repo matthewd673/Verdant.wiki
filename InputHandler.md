@@ -6,7 +6,7 @@ public static class InputHandler
 ```
 
 
-InputHandler contains current and previous input states, as well as helper functions to read input more easily.
+Contains current and previous input states, as well as helper functions to read input more easily.
 
 
 **Navigate**

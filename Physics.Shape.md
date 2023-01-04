@@ -5,6 +5,10 @@
 public class Shape
 ```
 
+
+The foundation of PhysicsEntity colliders.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Methods](#methods)

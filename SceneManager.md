@@ -5,6 +5,10 @@
 public class SceneManager
 ```
 
+
+Manages all Scenes and allows for easy switching between them.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

@@ -5,6 +5,10 @@
 public abstract class RenderObject
 ```
 
+
+An object, attached to an Entity, that determines what texture is used when rendering.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Methods](#methods)

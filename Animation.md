@@ -5,6 +5,10 @@
 public class Animation : RenderObject
 ```
 
+
+A RenderObject that automatically displays different frames of an animation when rendered.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Structs](#structs)

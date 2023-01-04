@@ -5,6 +5,10 @@
 public class EntityManager
 ```
 
+
+Manages the creation, deletion, and update logic of all Entities.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

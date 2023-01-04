@@ -5,6 +5,10 @@
 public class Scene
 ```
 
+
+Contains managers and other game state information, independent from other Scenes.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

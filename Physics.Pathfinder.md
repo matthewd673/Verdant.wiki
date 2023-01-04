@@ -5,6 +5,10 @@
 public class Pathfinder
 ```
 
+
+Generates a path map from the Entities in a given Manager and finds valid paths between Entities that avoid obstacles.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)

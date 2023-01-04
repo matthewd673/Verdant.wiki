@@ -5,6 +5,10 @@
 public class Camera : Entity
 ```
 
+
+Used by the Renderer to render Entities in world space to the screen.
+
+
 **Navigate**
 - [Constructors](#constructors)
 - [Methods](#methods)

@@ -5,6 +5,10 @@
 public static class Renderer
 ```
 
+
+Manages the Rendering of the current Scene and stores relevant information about the game window's graphics.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Methods](#methods)
