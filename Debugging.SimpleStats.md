@@ -5,6 +5,10 @@
 public static class SimpleStats
 ```
 
+
+Display metrics about the current Scene and custom state information.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Methods](#methods)
@@ -14,14 +18,15 @@ public static class SimpleStats
 |---|---|
 |TextColor|The text color stats will be written in.|
 |BackgroundColor|The color of the background behind stats text.|
+|Show|Determines if SimpleStats should be rendered.|
 ## Methods
-### void `Render`
+### void `Draw`
 ```csharp
-public static void Render(Scene scene, SpriteBatch spriteBatch, SpriteFont font)
+public static void Draw(Scene scene, SpriteBatch spriteBatch, SpriteFont font)
 ```
 
 
-Draw the SimpleStats output
+Draw the SimpleStats output.
 
 
 Parameter|Description

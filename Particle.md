@@ -2,17 +2,39 @@
 
 # class `Particle`
 ```csharp
-public class Particle : PhysicsEntity
+public class Particle
 ```
 
+
+A Particle to be simulated within a ParticleSystem. Essentially a simplified Entity.
+
+
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|LifeTimer||
+|System||
+|Sprite||
+|Position||
+|Width||
+|Height||
+|HalfWidth||
+|HalfHeight||
+|Velocity||
+|Acceleration||
+|Friction||
+|Angle||
+|TransformAnimation||
+|Dead||
 ## Constructors
 ### public `Particle`
 ```csharp
-public Particle(RenderObject sprite, Vec2 pos, int w, int h, int lifetime) : base(sprite, pos, w, h, mass: 0)
+public Particle(RenderObject sprite, int width = -1, int height = -1)
 ```
 
 
@@ -22,29 +44,29 @@ Initialize a new Particle.
 Parameter|Description
 ---|---
 RenderObject **`sprite`** | The Particle's sprite.
-Vec2 **`pos`** | The position of the Particle.
-int **`w`** | The width of the Particle.
-int **`h`** | The height of the Particle.
-int **`lifetime`** | The number of frames the Particle should live before being marked as dead.
+int **`width`** = `-1` | The width of the Particle.
+int **`height`** = `-1` | The height of the Particle.
 
 ## Methods
 ### void `Update`
 ```csharp
-public override void Update()
+public void Update()
 ```
 
 
 Update the Particle.
 
 
-### bool `IsDead`
+### void `Draw`
 ```csharp
-public bool IsDead()
+public void Draw(SpriteBatch spriteBatch)
 ```
 
 
-Check if the Particle is dead.
+Draw the Particle.
 
 
-**Returns:** Returns true if the Particle is dead, false otherwise.
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`** | The SpriteBatch to draw with.
 

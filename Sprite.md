@@ -27,19 +27,74 @@ Parameter|Description
 ---|---
 Texture2D **`sprite`** | The Sprite's texture.
 
-## Methods
-### Texture2D `Draw`
+### public `Sprite`
 ```csharp
-public override Texture2D Draw()
+public Sprite(Texture2D sprite, Rectangle crop)
 ```
 
-### Texture2D `DrawIndex`
+
+Initialize a new Sprite.
+
+
+Parameter|Description
+---|---
+Texture2D **`sprite`** | The Sprite's texture.
+Rectangle **`crop`** | The section of the texture to draw.
+
+## Methods
+### void `Draw`
 ```csharp
-public override Texture2D DrawIndex(int i, int j = 0)
+public override void Draw(SpriteBatch spriteBatch, Rectangle bounds)
+```
+
+
+Draw the Sprite's texture at the given screen bounds.
+
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`** | The SpriteBatch to draw with.
+Rectangle **`bounds`** | The screen-space bounds to draw to.
+
+### void `Draw`
+```csharp
+public override void Draw(SpriteBatch spriteBatch, Rectangle bounds, float angle, Vector2 origin)
 ```
 
 Parameter|Description
 ---|---
-int **`i`**
-int **`j`** = `0`
+SpriteBatch **`spriteBatch`**
+Rectangle **`bounds`**
+float **`angle`**
+Vector2 **`origin`**
+
+### void `DrawIndex`
+```csharp
+public override void DrawIndex(SpriteBatch spriteBatch, Rectangle bounds, int x, int y = 0)
+```
+
+
+Sprites do not support DrawIndex, it will be a normal Draw call.
+
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`**
+Rectangle **`bounds`**
+int **`x`**
+int **`y`** = `0`
+
+### void `DrawIndex`
+```csharp
+public override void DrawIndex(SpriteBatch spriteBatch, Rectangle bounds, float angle, Vector2 origin, int x, int y = 0)
+```
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`**
+Rectangle **`bounds`**
+float **`angle`**
+Vector2 **`origin`**
+int **`x`**
+int **`y`** = `0`
 

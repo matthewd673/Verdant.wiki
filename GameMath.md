@@ -109,7 +109,7 @@ int **`h2`** | The height of the second AABB.
 
 ### bool `CheckPointOnRectIntersection`
 ```csharp
-public static bool CheckPointOnRectIntersection(Vec2 point, float x, float y, int w, int h)
+public static bool CheckPointOnRectIntersection(Vec2 point, float x, float y, float w, float h)
 ```
 
 
@@ -123,8 +123,8 @@ Parameter|Description
 Vec2 **`point`** | The point.
 float **`x`** | The x coordinate of the AABB.
 float **`y`** | The y coordinate of the AABB.
-int **`w`** | The width of the AABB.
-int **`h`** | The height of the AABB.
+float **`w`** | The width of the AABB.
+float **`h`** | The height of the AABB.
 
 ### float `RandomFloat`
 ```csharp
@@ -132,7 +132,7 @@ public static float RandomFloat()
 ```
 
 
-Generate a random float value.
+Generate a random float value between 0 and 1.
 
 
 **Returns:** A random float value.
@@ -143,7 +143,7 @@ public static float RandomFloat(float min, float max)
 ```
 
 
-Generate a random float value within a given bounds.
+Generate a random float value within the given bounds.
 
 
 **Returns:** A random float value.
@@ -152,4 +152,20 @@ Parameter|Description
 ---|---
 float **`min`** | The minimum value of the float.
 float **`max`** | The maximum value of the float.
+
+### int `RandomInt`
+```csharp
+public static int RandomInt(int min, int max)
+```
+
+
+Generate a random integer value within the given bounds.
+
+
+**Returns:** A random integer value.
+
+Parameter|Description
+---|---
+int **`min`** | The minimum value of the integer.
+int **`max`** | The maximum value of the integer.
 

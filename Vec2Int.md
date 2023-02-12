@@ -17,9 +17,9 @@ A 2D vector data type that stores only integer values.
 ## Properties
 |Property|Description|
 |---|---|
-|X||
-|Y||
-|Zero||
+|X|The X coordinate.|
+|Y|The Y coordinate.|
+|Zero|A Vec2Int representing (0, 0)|
 ## Constructors
 ### public `Vec2Int`
 ```csharp
@@ -50,9 +50,15 @@ int **`y`** | The y component.
 public override bool Equals(object obj)
 ```
 
+
+Deep equality check.
+
+
+**Returns:** True if the object is equal to this Vec2Int (deep).
+
 Parameter|Description
 ---|---
-object **`obj`**
+object **`obj`** | The object to compare to.
 
 ### int `GetHashCode`
 ```csharp

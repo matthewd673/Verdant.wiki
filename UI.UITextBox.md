@@ -5,6 +5,10 @@
 public class UITextBox : UIElement
 ```
 
+
+A UIElement that accepts text input.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)
@@ -16,20 +20,23 @@ public class UITextBox : UIElement
 |Hovered|Denotes if the UITextBox is hovered.|
 |Focused|Denotes if the UITextBox is focused. If the UITextBox is focused, it is accepting input.|
 |Text|The string contents of the UITextBox.|
-|MaxLength|The maximum number of characters allowed in the text string. Set to 0 or less for infinite length.|
+|MaxLength|The maximum number of characters allowed in the text string. Set to a negative number for infinite length.|
 |Font|The font used to draw the UITextBox.|
 |Color|The color of the text.|
 |BackgroundColor|The color of the background box.|
 |OutlineColor|The color of the focus outline (if DrawFocusOutline is enabled).|
 |Padding|The amount of padding on each side of the box.|
-|DrawFocusOutline|Determines if an outline should be drawn when the UITextBox is focused.|
+|ShowFocusOutline|Determines if an outline should be drawn when the UITextBox is focused.|
+|ShowCaret|Determines if a caret should be drawn when typing.|
+|Numeric|Determines if the UITextBox should only accept numeric (int & real) input.|
+|CaretPosition|The position of the caret within the string.|
 |Width|The width of the UITextBox (may change when the text changes).|
 |MinWidth|The minimum (pixel) width of the UITextBox.|
 |Height|The height of the UITextBox (does not change when the text changes).|
 ## Constructors
 ### public `UITextBox`
 ```csharp
-public UITextBox(Vec2 pos, SpriteFont font, string text = "") : base(pos)
+public UITextBox(Vec2 position, SpriteFont font, string text = "") : base(position, 0, font.LineSpacing)
 ```
 
 
@@ -38,7 +45,7 @@ Initialize a new UITextBox.
 
 Parameter|Description
 ---|---
-Vec2 **`pos`** | The position of the textbox.
+Vec2 **`position`** | The position of the textbox.
 SpriteFont **`font`** | The SpriteFont to draw the text with.
 string **`text`** = `""` | The string to display by default.
 
@@ -91,6 +98,11 @@ Parameter|Description
 ---|---
 Keys **`key`**
 
+### void `OnChanged`
+```csharp
+protected virtual void OnChanged()
+```
+
 ### char `GetKeyChar`
 ```csharp
 private static char GetKeyChar(KeyboardState state, Keys k)
@@ -100,6 +112,15 @@ Parameter|Description
 ---|---
 KeyboardState **`state`**
 Keys **`k`**
+
+### bool `CharIsNumeric`
+```csharp
+private static bool CharIsNumeric(char c)
+```
+
+Parameter|Description
+---|---
+char **`c`**
 
 ---
 

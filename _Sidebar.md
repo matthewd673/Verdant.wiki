@@ -35,6 +35,8 @@
 
 [Timer](Timer)
 
+[TimingFunction](TimingFunction)
+
 [TransformAnimation](TransformAnimation)
 
 [TransformState](TransformState)
@@ -45,6 +47,8 @@
 
 ## Verdant.Debugging
 [Debugging.Log](Debugging.Log)
+
+[Debugging.PerformanceMonitor](Debugging.PerformanceMonitor)
 
 [Debugging.SimpleStats](Debugging.SimpleStats)
 
@@ -80,6 +84,10 @@
 
 [UI.UIElement](UI.UIElement)
 
+[UI.UIGroup](UI.UIGroup)
+
+[UI.UILabel](UI.UILabel)
+
 [UI.UIManager](UI.UIManager)
 
 [UI.UISlider](UI.UISlider)
@@ -87,8 +95,6 @@
 [UI.UISprite](UI.UISprite)
 
 [UI.UIStack](UI.UIStack)
-
-[UI.UIText](UI.UIText)
 
 [UI.UITextBox](UI.UITextBox)
 

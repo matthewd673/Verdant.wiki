@@ -6,7 +6,7 @@ public class Entity
 ```
 
 
-An object within the game world, to be extended for every type of object in the game.
+An object within the game world, to be extended for every unique object in the game.
 
 
 **Navigate**
@@ -28,12 +28,12 @@ An object within the game world, to be extended for every type of object in the 
 |HalfHeight||
 |ZIndexMode|The method by which to update the ZIndex.|
 |ZIndex|The z-index, used for sorting and depth-based rendering.|
+|TransformState|A TransformState that is automatically applied to the Entity when rendering.|
 |ForRemoval|Determines if the Entity should be removed at the end of thenext update loop.|
 ## Constructors
 ### public `Entity`
 ```csharp
-public Entity(RenderObject sprite, Vec2 position, int width = -1, int height = -1) :
-            base()
+public Entity(RenderObject sprite, Vec2 position, int width = -1, int height = -1)
 ```
 
 
@@ -57,26 +57,13 @@ public virtual void Update()
 Perform the Entity's basic update actions - a good place to look for input events. Called in the EntityManager update loop.
 
 
-### void `ApplyTransformState`
-```csharp
-public void ApplyTransformState(TransformState state)
-```
-
-
-Set the Entity's bounds and rotation to be equal to those of a given TransformState.
-
-
-Parameter|Description
----|---
-TransformState **`state`** | The TransformState to mirror.
-
 ### void `Draw`
 ```csharp
 public virtual void Draw(SpriteBatch spriteBatch)
 ```
 
 
-Perfom a basic render of the Entity.
+Draw the Entity.
 
 
 Parameter|Description

@@ -6,7 +6,7 @@ public static class Renderer
 ```
 
 
-Manages the Rendering of the current Scene and stores relevant information about the game window's graphics.
+Manages the rendering of the current Scene and stores relevant information about the game window's graphics.
 
 
 **Navigate**
@@ -21,32 +21,13 @@ Manages the Rendering of the current Scene and stores relevant information about
 |Scale|The scale at which everything will be rendered.|
 |Cursor|A custom cursor Sprite, which will be rendered if ShowCursor is true.|
 |ShowCursor|Determines if the custom cursor Sprite should be rendered.|
-|SortEntities|Determines if Entities should be sorted according to Z index before rendering.|
+|SortEntities|Determines if Entities should be sorted according to z-index before rendering.|
+|SortUIElements|Determines if UIElements should be sorted according to z-index before rendering.|
 |GraphicsDevice|The window's GraphicsDevice.|
 |RenderDuration|The duration (in milliseconds) of the last Render call.|
+|Pixel||
+|PixelSprite||
 ## Methods
-### Texture2D `GetPixel`
-```csharp
-public static Texture2D GetPixel()
-```
-
-
-Get a Texture2D containing a single white pixel.
-
-
-**Returns:** A Texture2D pixel.
-
-### Sprite `GetPixelSprite`
-```csharp
-public static Sprite GetPixelSprite()
-```
-
-
-Get a Sprite containing a single white pixel.
-
-
-**Returns:** A Sprite pixel.
-
 ### void `Initialize`
 ```csharp
 public static void Initialize(GraphicsDevice graphicsDevice, int screenWidth, int screenHeight, int scale)
@@ -65,7 +46,7 @@ int **`scale`** | The render scale.
 
 ### void `Render`
 ```csharp
-public static void Render(SpriteBatch spriteBatch, Scene scene, bool visualizeBodies = false)
+public static void Render(SpriteBatch spriteBatch, Scene scene, bool visualizeBodies = false, bool visualizeUIBounds = false)
 ```
 
 
@@ -75,8 +56,25 @@ Render the current frame containing the elements in the provided managers.
 Parameter|Description
 ---|---
 SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
-Scene **`scene`**
-bool **`visualizeBodies`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible or not.
+Scene **`scene`** | The Scene to render.
+bool **`visualizeBodies`** = `false` | For debugging. Determine if Entities should be drawn with their colliders visible.
+bool **`visualizeUIBounds`** = `false` | For debugging. Determine if UIElements should be drawn with their bounds visible.
+
+### void `DrawLine`
+```csharp
+public static void DrawLine(SpriteBatch spriteBatch, Vec2 start, Vec2 end, Color color)
+```
+
+
+Draw a line on the screen in screen space.
+
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
+Vec2 **`start`** | The start point of the line.
+Vec2 **`end`** | The end point of the line.
+Color **`color`** | The color of the line.
 
 ### void `DrawLine`
 ```csharp
@@ -108,6 +106,22 @@ Parameter|Description
 ---|---
 SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
 Camera **`camera`** | The Camera to render through.
+Vec2 **`topLeft`** | The coordinates of the top left corner of the Rectangle.
+Vec2 **`bottomRight`** | The coordinates of the bottom right corner of the Rectangle.
+Color **`color`** | The color of the Rectangle.
+
+### void `DrawRectangle`
+```csharp
+public static void DrawRectangle(SpriteBatch spriteBatch, Vec2 topLeft, Vec2 bottomRight, Color color)
+```
+
+
+Draw an axis-aligned rectangle in screen space.
+
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
 Vec2 **`topLeft`** | The coordinates of the top left corner of the Rectangle.
 Vec2 **`bottomRight`** | The coordinates of the bottom right corner of the Rectangle.
 Color **`color`** | The color of the Rectangle.

@@ -5,10 +5,22 @@
 public class UIManager
 ```
 
+
+Manages the creation, deletion, and update logic of UIElements
+
+
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|Scene|The Scene that this UIManager belongs to.|
+|UIElementCount|The number of UIElements currently managed by the UIManager.|
+|UpdateDuration|The duration (in milliseconds) of the last Update call.|
+|Updating|Indicates if the UIManager has entered the update loop.|
 ## Constructors
 ### public `UIManager`
 ```csharp
@@ -70,14 +82,10 @@ Get all elements managed by this UIManager.
 
 **Returns:** A list of all elements in the manager.
 
-### void `ForceApplyQueues`
+### void `ApplyQueues`
 ```csharp
-public void ForceApplyQueues()
+private void ApplyQueues()
 ```
-
-
-Force the UIManager to add and remove all queued elements. Use with caution.
-
 
 ### void `Update`
 ```csharp

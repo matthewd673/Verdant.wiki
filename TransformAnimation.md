@@ -5,14 +5,28 @@
 public class TransformAnimation
 ```
 
+
+Smoothly animates between two TransformStates, according to a TimingFunction.
+
+
 **Navigate**
+- [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
 
+## Properties
+|Property|Description|
+|---|---|
+|From|The initial TransformState (it will be filled backwards even if the animation hasn't started).|
+|To|The final TransformState.|
+|Multiply|True if either the starting or ending TransformState are multiplicative.|
+|Running|Indicates if the TransformAnimation is currently running.|
+|Complete|Indicates if the TransformAnimation is complete.|
+|FillForwards|Determines if the final TransformState should fill forwards when the animation is complete.|
 ## Constructors
 ### public `TransformAnimation`
 ```csharp
-public TransformAnimation(TransformState from, TransformState to, int duration)
+public TransformAnimation(TransformState from, TransformState to, float duration)
 ```
 
 
@@ -23,54 +37,75 @@ Parameter|Description
 ---|---
 TransformState **`from`** | The beginning TransformState.
 TransformState **`to`** | The ending TransformState.
-int **`duration`** | The duration of the animation (number of frames).
+float **`duration`** | The duration of the animation (ms).
 
-## Methods
-### TransformState `CalculateIntervals`
+### public `TransformAnimation`
 ```csharp
-TransformState CalculateIntervals(TransformState from, TransformState to, int duration)
+public TransformAnimation(TransformState from, TransformState to, float duration, TimingFunction timingFunction)
 ```
 
 
-Given a beginning and ending TransformState, and a duration, calculate the intervals that each property will change at.
+Initialize a new TransformAnimation.
 
-
-**Returns:** A TransformState containing the intervals that each property should change at.
 
 Parameter|Description
 ---|---
 TransformState **`from`** | The beginning TransformState.
 TransformState **`to`** | The ending TransformState.
-int **`duration`** | The duration of the animation (number of frames).
+float **`duration`** | The duration of the animation (ms).
+TimingFunction **`timingFunction`** | The timing function of the animation.
 
-### TransformState `Animate`
+### public `TransformAnimation`
 ```csharp
-public TransformState Animate()
+private TransformAnimation(TransformState from, TransformState to, float duration, TimingFunction timingFunction, TransformState diff)
+```
+
+Parameter|Description
+---|---
+TransformState **`from`**
+TransformState **`to`**
+float **`duration`**
+TimingFunction **`timingFunction`**
+TransformState **`diff`**
+
+## Methods
+### void `AnimationTimerCallback`
+```csharp
+private void AnimationTimerCallback(Timer t)
+```
+
+Parameter|Description
+---|---
+Timer **`t`**
+
+### void `Start`
+```csharp
+public void Start()
 ```
 
 
-Perform the next step of the animation, and return a TransformState representing the current state.
+Start the TransformAnimation.
 
 
-**Returns:** A TransformState representing the current state of the animation.
-
-### TransformState `GetCurrentFrame`
+### TransformState `GetFrame`
 ```csharp
-public TransformState GetCurrentFrame()
+public TransformState GetFrame()
 ```
 
 
-Get the current state of the animation without performing any animation.
+Get the current state of the TransformAnimation.
 
 
-**Returns:** A TransformState representing the current state of the animation.
+**Returns:** A TransformState with properties representing the current state of the TransformAnimation.
 
-### void `Reset`
+### TransformAnimation `Copy`
 ```csharp
-public void Reset()
+public TransformAnimation Copy()
 ```
 
 
-Reset the animation to its original state.
+Create a new TransformAnimation with the same properties as this one.
 
+
+**Returns:** A new TransformAnimation.
 

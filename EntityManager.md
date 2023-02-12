@@ -6,7 +6,7 @@ public class EntityManager
 ```
 
 
-Manages the creation, deletion, and update logic of all Entities.
+Manages the creation, deletion, and update logic of Entities.
 
 
 **Navigate**
@@ -23,6 +23,7 @@ Manages the creation, deletion, and update logic of all Entities.
 |EntityUpdateCount|The number of Entities updated in the last Update call.|
 |PhysicsEntityUpdateCount|The number of PhysicsEntities update in the last physics loop (within the last Update call).|
 |UpdateDuration|The duration (in milliseconds) of the last Update call.|
+|Updating|Indicates if the EntityManager has entered the update loop.|
 ## Constructors
 ### public `EntityManager`
 ```csharp
@@ -90,12 +91,8 @@ Entity **`e`** | The Entity to remove.
 
 ### void `ApplyQueues`
 ```csharp
-public void ApplyQueues()
+private void ApplyQueues()
 ```
-
-
-Force the Entities in the add and remove queues to be added/removed to the manager. DO NOT USE WITHIN UPDATE LOOP.
-
 
 ### List<T> `GetAllEntities`
 ```csharp
@@ -104,8 +101,7 @@ public List<T> GetAllEntities<T>() where T : Entity
 
 
 Get all Entities of a current type currently in the manager.
-NOTE: This call can be very expensive. Generally, GetEntitiesInBounds() or
-GetNearEntities() will be a better choice.
+NOTE: This can be very expensive. Generally, GetEntitiesInBounds() is a better choice.
 
 
 **Returns:** A list of Entities of the given type in the manager.
@@ -121,8 +117,7 @@ public List<Entity> GetAllEntities()
 
 
 Get a list of all Entities currently in the manager.
-NOTE: This call can be very expensive. Generally, GetEntitiesInBounds() or
-GetNearEntities() will be a better choice.
+NOTE: This can be very expensive. Generally, GetEntitiesInBounds() is a better choice.
 
 
 **Returns:** A list of all managed Entities.

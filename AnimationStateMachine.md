@@ -5,6 +5,10 @@
 public class AnimationStateMachine
 ```
 
+
+NOTE: The AnimationStateMachine API is incomplete and should not be used until it is updated.
+
+
 **Navigate**
 - [Structs](#structs)
 - [Constructors](#constructors)
@@ -110,9 +114,9 @@ public void ClearQueue()
 Clear the Animation queue.
 
 
-### Texture2D `Animate`
+### void `InvokeAnimationStart`
 ```csharp
-public Texture2D Animate()
+void InvokeAnimationStart()
 ```
 
 
@@ -120,11 +124,6 @@ Perform the next step of the current Animation, and switch to the next appropria
 
 
 **Returns:** The current Texture2D frame of the current Animation.
-
-### void `InvokeAnimationStart`
-```csharp
-void InvokeAnimationStart()
-```
 
 ### void `InvokeAnimationEnd`
 ```csharp

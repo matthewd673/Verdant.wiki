@@ -5,6 +5,10 @@
 public class UISprite : UIElement
 ```
 
+
+A UIElement that displays a sprite.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)
@@ -13,14 +17,12 @@ public class UISprite : UIElement
 ## Properties
 |Property|Description|
 |---|---|
-|Width|The width of the sprite.|
-|Height|The height of the sprite.|
 |Sprite|The RenderObject to draw.|
 |SpriteIndex|The index of the RenderObject to draw (only use if it is an Animation or SpriteSheet).|
 ## Constructors
 ### public `UISprite`
 ```csharp
-public UISprite(RenderObject sprite, Vec2 pos) : base(pos)
+public UISprite(RenderObject sprite, Vec2 position) : base(position, sprite.Width, sprite.Height)
 ```
 
 
@@ -30,11 +32,11 @@ Initialize a new UISprite.
 Parameter|Description
 ---|---
 RenderObject **`sprite`** | The sprite to draw.
-Vec2 **`pos`** | The position of the sprite on the UI.
+Vec2 **`position`** | The position of the sprite on the UI.
 
 ### public `UISprite`
 ```csharp
-public UISprite(RenderObject sprite, Vec2 pos, int w, int h) : base(pos)
+public UISprite(RenderObject sprite, Vec2 position, int width, int height) : base(position, width, height)
 ```
 
 
@@ -44,9 +46,9 @@ Initialize a new UISprite.
 Parameter|Description
 ---|---
 RenderObject **`sprite`** | The sprite to draw.
-Vec2 **`pos`** | The position of the sprite on the UI.
-int **`w`** | The width of the sprite.
-int **`h`** | The height of the sprite.
+Vec2 **`position`** | The position of the sprite on the UI.
+int **`width`** | The width of the sprite.
+int **`height`** | The height of the sprite.
 
 ## Methods
 ### void `Draw`

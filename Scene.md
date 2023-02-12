@@ -60,3 +60,16 @@ Parameter|Description
 ---|---
 GameTime **`gameTime`** | The MonoGame GameTime
 
+### void `Draw`
+```csharp
+public virtual void Draw(SpriteBatch spriteBatch)
+```
+
+
+Render the Scene through its Camera.
+
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`** | The SpriteBatch to render with.
+

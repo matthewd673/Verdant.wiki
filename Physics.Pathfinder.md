@@ -39,7 +39,24 @@ int **`maxSeekDistance`** | The maximum distance between a walker and target bef
 ## Methods
 ### List<Vec2> `FindPath`
 ```csharp
-public List<Vec2> FindPath(Entity walker, Entity target, Shape walkerCollider, Shape targetCollider, int maxSeekDistance = -1)
+public List<Vec2> FindPath(Vec2 start, Vec2 end, int maxSeekDistance = -1)
+```
+
+
+Generate a new path on the current map between the two points.
+
+
+**Returns:** A list of Vec2 points on the path (points are at the center of each PathCell, closest point to walker at index 0).
+
+Parameter|Description
+---|---
+Vec2 **`start`** | The start position.
+Vec2 **`end`** | The end position.
+int **`maxSeekDistance`** = `-1` | The maximum distance between points to traverse. If omitted, the default MaxSeekDistance will be used.
+
+### List<Vec2> `FindPath`
+```csharp
+public List<Vec2> FindPath(Shape walkerCollider, Shape targetCollider, int maxSeekDistance = -1)
 ```
 
 
@@ -50,8 +67,6 @@ Generate a new path on the current map with the specified walker and target Enti
 
 Parameter|Description
 ---|---
-Entity **`walker`** | The walker Entity.
-Entity **`target`** | The target Entity.
 Shape **`walkerCollider`** | The specific physics Component on the walker Entity to check against.
 Shape **`targetCollider`** | The specific physics Component on the target Entity to check against.
 int **`maxSeekDistance`** = `-1` | The maximum distance from walker to target that the walker will seek to traverse. If omitted, the default MaxSeekDistance will be used.
@@ -75,7 +90,7 @@ int **`maxSeekDistance`** = `-1` | The maximum distance from walker to target th
 
 ### List<Vec2> `GeneratePath`
 ```csharp
-List<Vec2> GeneratePath(Shape walkerCollider, Shape targetCollider)
+List<Vec2> GeneratePath(Vec2 walkerPosition, Vec2 targetPosition)
 ```
 
 
@@ -86,8 +101,8 @@ Find a path between the origin and the target goal.
 
 Parameter|Description
 ---|---
-Shape **`walkerCollider`**
-Shape **`targetCollider`**
+Vec2 **`walkerPosition`**
+Vec2 **`targetPosition`**
 
 ### int `CalculateH`
 ```csharp
@@ -123,11 +138,11 @@ List<PathCell> **`open`** | The list of currently-open cells.
 
 ### void `BuildPathMap`
 ```csharp
-public void BuildPathMap<T>(EntityManager entityManager) where T : PhysicsEntity
+public void BuildPathMap<T>(EntityManager entityManager, Vec2 topLeft = null, Vec2 bottomRight = null) where T : PhysicsEntity
 ```
 
 
-Build the pathfinder's map of obstacles. Automatically built on construction.
+Build the pathfinder's map of obstacles. Only Entities of a given type will be treated as obstacles.
 
 
 Type Parameter|Description
@@ -137,6 +152,23 @@ Type Parameter|Description
 Parameter|Description
 ---|---
 EntityManager **`entityManager`** | The EntityManager to search for obstacles within.
+Vec2 **`topLeft`** = `null` | The top left corner of the path map's bounds.
+Vec2 **`bottomRight`** = `null` | The bottom right corner of the path map's bounds.
+
+### void `BuildPathMap`
+```csharp
+public void BuildPathMap(EntityManager entityManager, Vec2 topLeft = null, Vec2 bottomRight = null)
+```
+
+
+Build the Pathfinder's map of obstacles.
+
+
+Parameter|Description
+---|---
+EntityManager **`entityManager`** | The EntityManager to search for obstacles within.
+Vec2 **`topLeft`** = `null` | The top left corner of the path map's bounds.
+Vec2 **`bottomRight`** = `null` | The bottom right corner of the path map's bounds.
 
 ### bool `IsOpen`
 ```csharp

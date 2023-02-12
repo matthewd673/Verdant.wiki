@@ -71,7 +71,7 @@ public List<TPhysicsEntity> GetColliding<TPhysicsEntity>(bool includeTriggers = 
 Get a list of all PhysicsEntities of a given type currently colliding with this Entity.
 
 
-**Returns:** A list containing all colliding Entities.
+**Returns:** A list of all PhyiscsEntities currently colliding with this one.
 
 Type Parameter|Description
 ---|---
@@ -90,6 +90,8 @@ public List<PhysicsEntity> GetColliding(bool includeTriggers = true, bool includ
 
 Get a list of all PhysicsEntities currently colliding with this Entity.
 
+
+**Returns:** A list of all PhysicsEntities currently colliding with this one.
 
 Parameter|Description
 ---|---

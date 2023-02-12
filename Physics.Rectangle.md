@@ -6,7 +6,7 @@ public class Rectangle : Shape
 ```
 
 
-A rectangle shape, which can rotate.
+A rectangle shape which can rotate.
 
 
 **Navigate**

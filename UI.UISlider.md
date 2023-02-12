@@ -5,6 +5,10 @@
 public class UISlider : UIElement
 ```
 
+
+A UIElement that accepts numeric input within a given range.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)
@@ -26,7 +30,7 @@ public class UISlider : UIElement
 ## Constructors
 ### public `UISlider`
 ```csharp
-public UISlider(Vec2 pos, int minValue, int maxValue, RenderObject indicatorSprite, RenderObject barSprite, int barWidth) : base(pos)
+public UISlider(Vec2 position, float minValue, float maxValue, RenderObject indicatorSprite, RenderObject barSprite, int barWidth) : base(position, Math.Max(barWidth, indicatorSprite.Width), Math.Max(barSprite.Height, indicatorSprite.Height))
 ```
 
 
@@ -35,9 +39,9 @@ Initialize a new UISlider.
 
 Parameter|Description
 ---|---
-Vec2 **`pos`** | The position of the slider (top-left of slider bar).
-int **`minValue`** | The minimum value of the slider.
-int **`maxValue`** | The maximum value of the slider.
+Vec2 **`position`** | The position of the slider (top-left of slider bar).
+float **`minValue`** | The minimum value of the slider.
+float **`maxValue`** | The maximum value of the slider.
 RenderObject **`indicatorSprite`** | The RenderObject to use when drawing the slider indicator.
 RenderObject **`barSprite`** | The RenderObject to use when drawing the slider bar. The RenderObject will be stretched horizontally to match the bar's width.
 int **`barWidth`** | The visual width of the slider bar.
@@ -66,6 +70,11 @@ protected virtual void OnGrab()
 ### void `OnDrop`
 ```csharp
 protected virtual void OnDrop()
+```
+
+### void `OnChanged`
+```csharp
+protected virtual void OnChanged()
 ```
 
 ### void `Draw`

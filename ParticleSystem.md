@@ -5,6 +5,10 @@
 public class ParticleSystem : Entity
 ```
 
+
+Spawns and simulates a collection of Particles.
+
+
 **Navigate**
 - [Properties](#properties)
 - [Constructors](#constructors)
@@ -13,13 +17,17 @@ public class ParticleSystem : Entity
 ## Properties
 |Property|Description|
 |---|---|
-|SpreadRadius||
-|AutoRemove||
-|Sprites|particle settings|
+|SelfRemove|Determines if the system should remove itself from its EntityManager when every Particle is dead.|
+|Radius|The radius that Particles may spawn within.|
+|DefaultLifetime||
+|DefaultAcceleration||
+|DefaultVelocity||
+|DefaultFriction||
+|DefaultTransformAnimation||
 ## Constructors
 ### public `ParticleSystem`
 ```csharp
-public ParticleSystem(Vec2 pos, int spreadRadius, bool autoRemove = true) : base(Renderer.GetPixelSprite(), pos, 0, 0)
+public ParticleSystem(Vec2 pos) : base(Renderer.PixelSprite, pos, 0, 0)
 ```
 
 
@@ -29,18 +37,24 @@ Initialize a new ParticleSystem.
 Parameter|Description
 ---|---
 Vec2 **`pos`** | The position of the system.
-int **`spreadRadius`** | The radius that GetNewParticlePos will spawn within.
-bool **`autoRemove`** = `true` | Determine if dead particles should be removed automatically.
 
 ## Methods
 ### void `SpawnParticle`
 ```csharp
-public void SpawnParticle()
+public void SpawnParticle(Particle particle)
 ```
 
-### Vec2 `GetNewParticlePos`
+
+Spawn a Particle within the system, according to the system's properties.
+
+
+Parameter|Description
+---|---
+Particle **`particle`** | The Particle to add.
+
+### Vec2 `GenerateParticlePos`
 ```csharp
-public Vec2 GetNewParticlePos()
+private Vec2 GenerateParticlePos()
 ```
 
 
@@ -48,19 +62,6 @@ Get a new, random spawn point within the spawn radius. The spawn position is NOT
 
 
 **Returns:** A Vec2 representing a new possible spawn position.
-
-### void `AddParticle`
-```csharp
-public void AddParticle(Particle particle)
-```
-
-
-Add a Particle to the system.
-
-
-Parameter|Description
----|---
-Particle **`particle`** | The Particle to add.
 
 ### void `Update`
 ```csharp

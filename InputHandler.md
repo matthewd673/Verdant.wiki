@@ -20,8 +20,6 @@ Contains current and previous input states, as well as helper functions to read 
 |PreviousKeyboardState|The KeyboardState on the previous frame.|
 |MouseState|The current MouseState.|
 |PreviousMouseState|The MouseState on the previous frame.|
-|MouseX|The X coordinate of the mouse on the screen.|
-|MouseY|The Y coordinate of the mouse on the screen.|
 |MousePosition|The current position of the mouse on the screen.|
 ## Methods
 ### void `Update`
@@ -46,7 +44,7 @@ Determine if a mouse button is pressed and was released on the previous frame.
 
 Parameter|Description
 ---|---
-MouseButton **`mouseButton`** = `MouseButton.Left` | The mouse button to check. Defaults to LEFT.
+MouseButton **`mouseButton`** = `MouseButton.Left` | The mouse button to check.
 
 ### bool `IsMouseFirstReleased`
 ```csharp

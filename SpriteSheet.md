@@ -6,7 +6,7 @@ public class SpriteSheet : RenderObject
 ```
 
 
-A RenderObject that stores an entire texture sheet, indexed by X,Y coordinates.
+A SpriteSheet is a RenderObject that stores an entire texture sheet, indexed by X,Y coordinates.
 
 
 **Navigate**
@@ -16,141 +16,104 @@ A RenderObject that stores an entire texture sheet, indexed by X,Y coordinates.
 ## Constructors
 ### public `SpriteSheet`
 ```csharp
-public SpriteSheet(Texture2D sheetTexture, int spriteW, GraphicsDevice graphicsDevice)
+public SpriteSheet(Texture2D sheetTexture, int spriteWidth)
 ```
 
 
-Initialize a new SpriteSheet.
+Initialize a new SpriteSheet, indexed by X coordinates.
 
 
 Parameter|Description
 ---|---
 Texture2D **`sheetTexture`** | The Texture2D sheet of sprites. Sprites should be in one row, ordered left to right.
-int **`spriteW`** | The width of each sprite.
-GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping.
+int **`spriteWidth`** | The width of each sprite.
 
 ### public `SpriteSheet`
 ```csharp
-public SpriteSheet(Texture2D sheetTexture, int spriteW, int spriteH, GraphicsDevice graphicsDevice)
+public SpriteSheet(Texture2D sheetTexture, int spriteWidth, int spriteHeight)
 ```
 
 
-Initialize a new 2D SpriteSheet.
+Initialize a new 2D SpriteSheet, indexed by X and Y coordinates.
 
 
 Parameter|Description
 ---|---
 Texture2D **`sheetTexture`** | The Texture2D sheet of sprites. Sprites should be in a 2D grid of uniform rows and columns.
-int **`spriteW`** | The width of each sprite.
-int **`spriteH`** | The height of each sprite.
-GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping.
-
-### public `SpriteSheet`
-```csharp
-public SpriteSheet(Texture2D[,] sprites)
-```
-
-
-Initialize a new SpriteSheet from an existing array of Texture2Ds.
-
-
-Parameter|Description
----|---
-Texture2D[,] **`sprites`** | The array of Texture2Ds to use.
+int **`spriteWidth`** | The width of each sprite.
+int **`spriteHeight`** | The height of each sprite.
 
 ## Methods
-### Texture2D[,] `BuildTexture2DArray`
-```csharp
-public static Texture2D[,] BuildTexture2DArray(Texture2D sheetTexture, int spriteW, int spriteH, GraphicsDevice graphicsDevice)
-```
-
-
-Crop a single Texture2D sheet into a 2D array of sprites.
-
-
-**Returns:** A 2D array of all Texture2D sprites in the sheet.
-
-Parameter|Description
----|---
-Texture2D **`sheetTexture`** | The Texture2D sheet of sprites.
-int **`spriteW`** | The width of each sprite in the sheet.
-int **`spriteH`** | The height of each sprite in the sheet.
-GraphicsDevice **`graphicsDevice`** | The GraphicsDevice to use when cropping.
-
-### Texture2D `DrawIndex`
-```csharp
-public override Texture2D DrawIndex(int x, int y = 0)
-```
-
-
-Get the Texture2D of the sprite at the x position (and optionally y position) on the sheet.
-
-
-**Returns:** The Texture2D sprite located at the given coordinates.
-
-Parameter|Description
----|---
-int **`x`** | The x position of the sprite.
-int **`y`** = `0` | The y position of the sprite. Defaults to 0 (first row).
-
 ### Sprite `GetSprite`
 ```csharp
 public Sprite GetSprite(int x, int y = 0)
 ```
 
 
-Get a Sprite representing the Texture2D at the x position (and optionally y position) on the sheet.
-NOTE: This function creates a new Sprite every time it is called, use DrawIndex() in a loop.
+Get a Sprite of the full sheet cropped at the given x (and optionally y position).
 
 
-**Returns:** A Sprite of the Texture2D located at the given coordinates.
+**Returns:** A Sprite of the sheet cropped at the given coordinates.
 
 Parameter|Description
 ---|---
 int **`x`** | The x position of the sprite.
 int **`y`** = `0` | The y position of the sprite.
 
-### Texture2D `Draw`
+### void `Draw`
 ```csharp
-public override Texture2D Draw()
+public override void Draw(SpriteBatch spriteBatch, Rectangle bounds)
 ```
 
 
-Get the first sprite on the sheet. SpriteSheet is intended to be used with DrawIndex.
+Draw the first sprite on the sheet.
+Use DrawIndex to draw a specific sprite.
 
 
-**Returns:** The Texture2D sprite located at (0, 0) on the sheet.
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`** | The SpriteBatch to draw with.
+Rectangle **`bounds`** | The screen-space bounds to draw to.
 
-### int `GetSheetWidth`
+### void `Draw`
 ```csharp
-public int GetSheetWidth()
+public override void Draw(SpriteBatch spriteBatch, Rectangle bounds, float angle, Vector2 origin)
+```
+
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`**
+Rectangle **`bounds`**
+float **`angle`**
+Vector2 **`origin`**
+
+### void `DrawIndex`
+```csharp
+public override void DrawIndex(SpriteBatch spriteBatch, Rectangle bounds, int x, int y = 0)
 ```
 
 
-Get width of the sheet (the number of columns of sprites).
+Draw the sprite at the given index on the sheet.
 
 
-**Returns:** The width of the sheet.
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`** | The SpriteBatch to draw with.
+Rectangle **`bounds`** | The screen-space bounds to draw to.
+int **`x`** | The x coordinate of the sprite on the sheet.
+int **`y`** = `0` | The y coordinate of the sprite on the sheet. Some sheets are not indexed with y coordinates.
 
-### int `GetSheetHeight`
+### void `DrawIndex`
 ```csharp
-public int GetSheetHeight()
+public override void DrawIndex(SpriteBatch spriteBatch, Rectangle bounds, float angle, Vector2 origin, int x, int y = 0)
 ```
 
-
-Get the height of the sheet (the number of rows of sprites).
-
-
-**Returns:** The height of the sheet.
-
-### Texture2D[,] `GetFullSheet`
-```csharp
-public Texture2D[,] GetFullSheet()
-```
-
-
-Get a 2D array containing all sprites in the sheet.
-
-
-**Returns:** A 2D array of Texture2D sprites.
+Parameter|Description
+---|---
+SpriteBatch **`spriteBatch`**
+Rectangle **`bounds`**
+float **`angle`**
+Vector2 **`origin`**
+int **`x`**
+int **`y`** = `0`
 
