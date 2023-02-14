@@ -6,7 +6,7 @@ public class UIStack : UIGroup
 ```
 
 
-A UIGroup that automatically arranges its children in a stack.
+A UIGroup that automatically positions its children in a stack.
 
 
 **Navigate**
@@ -17,8 +17,8 @@ A UIGroup that automatically arranges its children in a stack.
 ## Properties
 |Property|Description|
 |---|---|
-|Vertical|Determines if the UIStack is aligned vertically or horizontally|
-|Gap|The minimum padding between all elements in the stack.|
+|Vertical|Indicates if the UIStack is aligned vertically or horizontally|
+|Gap|The minimum margin between all elements in the stack.|
 |Position||
 ## Constructors
 ### public `UIStack`
@@ -32,30 +32,25 @@ Initialize a new UIStack.
 
 Parameter|Description
 ---|---
-Vec2 **`position`** | The position of the UIStack (and its first element).
+Vec2 **`position`** | The position of the UIStack.
 bool **`vertical`** = `true` | Determines if the UIStack is aligned vertically or horizontally.
 
 ## Methods
-### void `AddElement`
+### void `AddGap`
 ```csharp
-public override void AddElement(UIElement element)
+public void AddGap(float gap)
 ```
 
 
-Add an element onto the UIStack.
-The element will be repositioned but will otherwise remain unchanged.
+Add an additional gap after the last element in the stack.
 
 
 Parameter|Description
 ---|---
-UIElement **`element`** | The element to add to the stack.
+float **`gap`** | The size of the gap.
 
-### void `AddPadding`
+### void `Update`
 ```csharp
-public void AddPadding(float padding)
+public override void Update()
 ```
-
-Parameter|Description
----|---
-float **`padding`**
 

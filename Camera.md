@@ -130,7 +130,7 @@ Vec2 **`worldPos`** | The position in the world.
 
 ### Rectangle `GetRenderBounds`
 ```csharp
-public Rectangle GetRenderBounds(float x, float y, int w, int h)
+public Rectangle GetRenderBounds(float x, float y, float width, float height)
 ```
 
 
@@ -143,12 +143,12 @@ Parameter|Description
 ---|---
 float **`x`** | The x coordinate.
 float **`y`** | The y coordinate.
-int **`w`** | The width.
-int **`h`** | The height.
+float **`width`** | The width.
+float **`height`** | The height.
 
 ### Rectangle `GetRenderBounds`
 ```csharp
-public Rectangle GetRenderBounds(Vec2 pos, int w, int h)
+public Rectangle GetRenderBounds(Vec2 pos, float width, float height)
 ```
 
 
@@ -160,8 +160,8 @@ Given rectangular dimensions, calculate the Rectangle bounds to render at throug
 Parameter|Description
 ---|---
 Vec2 **`pos`** | The position.
-int **`w`** | The width.
-int **`h`** | The height.
+float **`width`** | The width.
+float **`height`** | The height.
 
 ### Rectangle `GetRenderBounds`
 ```csharp

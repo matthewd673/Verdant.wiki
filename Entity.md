@@ -33,7 +33,7 @@ An object within the game world, to be extended for every unique object in the g
 ## Constructors
 ### public `Entity`
 ```csharp
-public Entity(RenderObject sprite, Vec2 position, int width = -1, int height = -1)
+public Entity(RenderObject sprite, Vec2 position, float width = -1, float height = -1)
 ```
 
 
@@ -44,8 +44,8 @@ Parameter|Description
 ---|---
 RenderObject **`sprite`** | The Entity's sprite.
 Vec2 **`position`** | The position of the center of the Entity.
-int **`width`** = `-1` | The width of the Entity. Defaults to the width of the RenderObject.
-int **`height`** = `-1` | The height of the Entity. Defaults to the height of the RenderObject.
+float **`width`** = `-1` | The width of the Entity. Defaults to the width of the RenderObject.
+float **`height`** = `-1` | The height of the Entity. Defaults to the height of the RenderObject.
 
 ## Methods
 ### void `Update`

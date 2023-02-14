@@ -24,15 +24,15 @@ A UIElement that accepts text input.
 |Font|The font used to draw the UITextBox.|
 |Color|The color of the text.|
 |BackgroundColor|The color of the background box.|
-|OutlineColor|The color of the focus outline (if DrawFocusOutline is enabled).|
-|Padding|The amount of padding on each side of the box.|
+|OutlineColor|The color of the focus outline (if enabled).|
+|OutlineThickness|The thickness of the focus outline (if enabled).|
 |ShowFocusOutline|Determines if an outline should be drawn when the UITextBox is focused.|
 |ShowCaret|Determines if a caret should be drawn when typing.|
 |Numeric|Determines if the UITextBox should only accept numeric (int & real) input.|
 |CaretPosition|The position of the caret within the string.|
-|Width|The width of the UITextBox (may change when the text changes).|
+|AbsoluteWidth|The width of the UITextBox (may change when the text changes).|
 |MinWidth|The minimum (pixel) width of the UITextBox.|
-|Height|The height of the UITextBox (does not change when the text changes).|
+|AbsoluteHeight|The height of the UITextBox (does not change when the text changes).|
 ## Constructors
 ### public `UITextBox`
 ```csharp

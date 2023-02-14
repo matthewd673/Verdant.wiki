@@ -22,6 +22,8 @@ A RenderObject that automatically displays different frames of an animation when
 |Complete|Is true after a non-looping Animation has completed or a looping Animation has completed at least one loop.|
 |FrameIndex|The current frame of Animation, relative to the FrameSet's start frame.|
 |Count|The number of frames in the Animation|
+|Loops|The number of loops the Animation has completed.|
+|Callback|A callback that will be called every time an Animation complete a loop.|
 ## Structs
 ### struct `FrameSet`
 ```csharp

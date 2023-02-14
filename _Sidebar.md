@@ -80,6 +80,10 @@
 [Physics.WallEntity](Physics.WallEntity)
 
 ## Verdant.UI
+[UI.Alignment](UI.Alignment)
+
+[UI.BoxDimensions](UI.BoxDimensions)
+
 [UI.UIButton](UI.UIButton)
 
 [UI.UIElement](UI.UIElement)
